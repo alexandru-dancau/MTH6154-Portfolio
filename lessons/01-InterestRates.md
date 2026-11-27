@@ -4,7 +4,7 @@
 >**In short**: £100 today is usually worth more than £100 next year. Understanding compounding, nominal and effective interest rates, how rates change over time, and inflation allows us to compare financial opportunities on a consistent basis and understand the true value of money over time.
 
 ## Summary
-### Principal interest and compounding
+### Principal, interest rates and compounding
 
 
 
