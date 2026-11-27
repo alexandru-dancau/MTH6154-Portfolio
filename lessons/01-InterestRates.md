@@ -4,6 +4,12 @@
 
 ## Summary
 
+
+
+
+
+
+
 In your own words, the main ideas of the lesson. Short sentences are fine.
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
