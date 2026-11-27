@@ -1,6 +1,7 @@
 # 1. Interest rates
 
-[Back to contents](../README.md)
+[Back to contents](../README.md) &middot; [Next: Present Value &rarr;](02-PresentValue.md)
+>**In short** [£100 today is usually worth more than £100 next year. Understanding compounding, nominal and effective interest rates, how rates change over time, and inflation allows us to comapare financial oppotunities on a consistent basis and understand the true value of money over time.]
 
 ## Summary
 
