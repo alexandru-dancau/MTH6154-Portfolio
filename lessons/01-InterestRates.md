@@ -21,6 +21,7 @@ Because interest is also earned (or paid) on previously accumulated interest, ho
 $$
 r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1
 $$
+
 -Where amount after one year is $P(1+r/n)^n$ 
 
 
