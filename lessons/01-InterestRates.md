@@ -45,6 +45,7 @@ The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $
 
 ### Inflation 
 Over time the purchasing power of money decreases due to inflation eroding the value of money, hence pices increasing. So we factor this in through **inflation adjusted interest rate**
+
 $$
 r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}
 $$
