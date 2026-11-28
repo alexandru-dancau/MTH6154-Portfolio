@@ -11,6 +11,9 @@ Lets say we borrow an amount $$P$$ $$(Principal)$$, at a nominal annual innteres
 ### Compounding 
 Sometimes interest can be added more than once in a year, this can be compounded $n$ times a year, then every $1/n$ of a year I am charged $r/n$ on everything owned so far, including interest already added. 
 
+$$P(1+r/n)^n$$
+
+
 
 ## My example
 
