@@ -39,7 +39,7 @@ Interest rates may change over time, so instead of treating the interest rates a
 $$
 P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)
 $$
-
+where $P(0)$ is the inital amount deposited.
 
 
 ## My example
