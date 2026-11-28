@@ -40,7 +40,7 @@ $$
 P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)
 $$
 
-where $P(0)$ is the inital amount deposited. The function $ \bar{r}{t}=\frac{1}{t}\int_0^t r(u)\, du $
+where $P(0)$ is the inital amount deposited. The function $$ \bar{r}{t}=\frac{1}{t}\int_0^t r(u)\, du $$
 
 
 ## My example
