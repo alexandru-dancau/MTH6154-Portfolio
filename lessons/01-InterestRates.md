@@ -15,7 +15,8 @@ $$P\left(1+\frac{r}{n}\right)^{n}$$
 
 Some other common cases include: $n=1$ yearly, $n=2$ semi-annual, $n=4$ quartely, $n=12$ monthly, $n=365$ yearly. Also after $T$ years $P\left(1+\frac{r}{n}\right)^{nT}$.
 
-### Normal vs Effective interest rates 
+### Normal vs Effective interest rates
+
 
 
 
