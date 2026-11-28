@@ -41,8 +41,7 @@ P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)
 $$
 
 where $P(0)$ is the inital amount deposited. 
-The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ 
-
+The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The efffective rate now depends on time T, how long you deposited/loaned, and this is equal to $ r_{\text{eff}}(T)=e^{\bar{r}(T)}-1 $.
 
 ## My example
 
