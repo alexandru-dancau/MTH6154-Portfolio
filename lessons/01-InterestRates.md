@@ -31,7 +31,7 @@ If interest is compounded infinitely then in the limiting case we have $n \to \i
 $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 
 Effective rate for continously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1
-$. Therefore if interest is continously compounded n times a year, $$ P(e^r)^T = Pe^{rT} $$. The doubling time follows $ T = In(2)\r $.
+$. Therefore if interest is continously compounded n times a year, $$ P(e^r)^T = Pe^{rT} $$. The doubling time follows $T = In(2)\r$.
 
 ## My example
 
