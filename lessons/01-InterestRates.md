@@ -18,7 +18,7 @@ Some other common cases include: $n=1$ yearly, $n=2$ semi-annual, $n=4$ quartely
 ### Normal vs Effective interest rates
 Because interest is also earned (or paid) on previously accumulated interest, how often interest is added affects how much money actually grows. Therefore, the **nominal interest rate** (the quoted annual rate) alone can be misleading. To compare interest fairly, we convert them into **effective interest rates**, whihc measures the actual percentage growth over one year, taking compounding into account.
 
-$$r_{\text{eff}} = \frac{\text{amount after one year} - P}{P}} = \left(1+\frac{r}{n}\right)^{n} - 1$$
+$$r_{\text{eff}} = \frac{\text{amount after one year} - P}\{P}} = \left(1+\frac{r}{n}\right)^{n} - 1$$
 
 
 
