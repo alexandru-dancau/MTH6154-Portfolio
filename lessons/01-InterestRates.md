@@ -19,7 +19,7 @@ Some other common cases include: $n=1$ yearly, $n=2$ semi-annual, $n=4$ quartely
 Because interest is also earned (or paid) on previously accumulated interest, how often interest is added affects how much money actually grows. Therefore, the **nominal interest rate** (the quoted annual rate) alone can be misleading. To compare interest fairly, we convert them into **effective interest rates**, whihc measures the actual percentage growth over one year, taking compounding into account.
 
 $$
-r_{\text{eff}} = \left(1+\frac{r}{n}\right)^{n} - 1
+r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1
 $$
 
 
