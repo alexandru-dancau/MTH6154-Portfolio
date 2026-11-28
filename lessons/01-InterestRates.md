@@ -43,6 +43,12 @@ $$
 where $P(0)$ is the inital amount deposited. 
 The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The efffective rate now depends on time T, how long you deposited/loaned, and this is equal to $r_{\text{eff}}(T)=e^{\bar{r}(T)}-1$.
 
+### Inflation 
+Over time the purchasing power of money decreases due to inflation eroding the value of money, hence pices increasing. So we factor this in through **inflation adjusted interest rate**
+$$
+r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}
+$$
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
