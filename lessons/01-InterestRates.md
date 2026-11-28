@@ -8,21 +8,8 @@
 
 Lets say we borrow an amount P (Principal), at a nominal annual innterest rate r. If interest is added once a year, we would have to repay our lender P(1+r) after one year, where rP is the interest charged. The same principle applies when making a deposit, except that we can earn interest rather than pay it.  
 
+### Compounding 
 
-
-
-
-
-
-
-In your own words, the main ideas of the lesson. Short sentences are fine.
-
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
-
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
 
 ## My example
 
