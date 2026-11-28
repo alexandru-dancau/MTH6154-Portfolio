@@ -27,10 +27,7 @@ The effective rate measures the overall effect of interest over one year. This i
 
 ### Continous Compounding
 If interest is compounded infinitely then in the limiting case we have $n \to \infty$.
-$$
-\lim{n\to\infty}\left(1+\frac{r}{n}\right)^{n} = e^{r},
-\qquad\text{so}\qquad r{\text{eff}} = e^{r}-1 ,
-$$
+$$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^right)^n = Pe^r $$
 
 
 ## My example
