@@ -7,7 +7,6 @@
 ### Principal, interest rates and compounding
 
 Lets say we borrow an amount P (Principal), at a nominal annual innterest rate r. If interest is added once a year, we would have to repay our lender P(1+r) after one year, where rP is the interest charged. The same principle applies when making a deposit, except that we can earn interest rather than pay it.  
-
 ### Compounding 
 
 
