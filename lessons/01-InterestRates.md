@@ -68,7 +68,7 @@ Assuming inflation of 2.9%, caculate:
 2. Total balance at the end of the 3 years. 
 3. The **inflation adjusted interest rate** for each account.
 
-### Question 1
+#### Question 1
 
 A) $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
 
@@ -76,7 +76,7 @@ B) $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
 
 C) $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
 
-### Question 2
+#### Question 2
 
 A) $P(1+r)^T=100,000(1+0.048)^3 = £115,102.26$
 
