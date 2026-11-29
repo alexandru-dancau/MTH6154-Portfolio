@@ -69,6 +69,7 @@ Assuming inflation of 2.9%, caculate:
 3. The **inflation adjusted interest rate** for each account.
 
 ###Question 1
+
 A: $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
 
 B: $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
