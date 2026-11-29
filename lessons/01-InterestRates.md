@@ -101,9 +101,15 @@ This example demonstrates why comparing nominal interest rates alone can be misl
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 3 
+Suppose $P$ is deposited in a bank account with interest continuously compounded at rate $r(t)$.
 
-Question, then your solution.
+Write down an expression, in terms of $r(t)$, for:
+
+(a) The yield curve $\bar{r}(t)$.
+
+(b) The bank balance at time $t$.
+
 
 ## Spreadsheet
 
