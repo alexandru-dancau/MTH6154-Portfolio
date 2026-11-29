@@ -50,7 +50,7 @@ $$
 r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}
 $$
 
-Depending on the question asked we either use the effective interest rate (r_{\text{eff}}) or the nominal interest rate ($r$) to calculate inflation adjusted interest rate. 
+Depending on the question asked we either use the effective interest rate ($r_{\text{eff}}$) or the nominal interest rate ($r$) to calculate inflation adjusted interest rate. 
 
 ## My example
 
