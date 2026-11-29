@@ -114,6 +114,13 @@ The yield curve represents the average instatenous interest rate between time (0
 
 (b) The bank balance at time $t$.
 
+Using the yield curve, the accumulated bank balance at time $t$ is:
+
+$$
+P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s)\,ds\right)
+$$
+
+where $P$ is the initial amount deposited.
 
 
 ## Spreadsheet
