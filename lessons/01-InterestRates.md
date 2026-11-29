@@ -70,17 +70,19 @@ Assuming inflation of 2.9%, caculate:
 
 ### Question 1
 
-A: $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
+A) $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
 
-B: $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
+B) $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
 
-C: $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
+C) $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
 
 ### Question 2
 
-A: $P(1+r)^T=100,000(1+0.048)^3 = £115,102.26$
+A) $P(1+r)^T=100,000(1+0.048)^3 = £115,102.26$
 
-B: $P\left(1+\frac{r}{n}\right)^{nT}=100,000\left(1+\frac{0.0475}{12}\right)^{36}$
+B) $P\left(1+\frac{r}{n}\right)^{nT}=100,000\left(1+\frac{0.0475}{12}\right)^{36} = £115,282.88$
+
+C) $Pe^{rT}=100,000e^{0.047*3} = £115,142.46$
 
 
 ### Question 3 
