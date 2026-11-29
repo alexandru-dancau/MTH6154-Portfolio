@@ -128,19 +128,19 @@ Credit card company A charges a $23.4%$ nominal rate compounded daily, credit ca
 **Company A — Daily compounding**
 
 $$
-r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\%
+r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\\%
 $$
 
 **Company B — Monthly compounding**
 
 $$
-r_{\text{eff}}=\left(1+\frac{0.235}{12}\right)^{12}-1= 26.2\%
+r_{\text{eff}}=\left(1+\frac{0.235}{12}\right)^{12}-1= 26.2\\%
 $$
 
 **Company C — Annual compounding**
 
 $$
-r_{\text{eff}}=(1+0.242)-1=24.2\%
+r_{\text{eff}}=(1+0.242)-1=24.2\\%
 $$
 
 
