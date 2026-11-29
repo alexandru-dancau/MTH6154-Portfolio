@@ -85,7 +85,7 @@ B) $P\left(1+\frac{r}{n}\right)^{nT}=100,000\left(1+\frac{0.0475}{12}\right)^{36
 C) $Pe^{rT}=100,000e^{0.047\times3} = £115,142.46$
 
 
-### Question 3 
+#### Question 3 
 
 
 ## Solved exercises
