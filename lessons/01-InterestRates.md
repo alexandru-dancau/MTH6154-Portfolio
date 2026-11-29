@@ -68,7 +68,7 @@ Assuming inflation of 2.9%, caculate:
 2. Total balance at the end of the 3 years. 
 3. The inflation adjusted interest rate for each account.
 
-1. A: $r_{\text{eff}}= (1+0.048)^1 -1 = 4.8%
+1. A: $r_{\text{eff}}= (1+0.048)^1 -1$ = 4.8%
 
 ## Solved exercises
 
