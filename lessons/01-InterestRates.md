@@ -70,8 +70,10 @@ Assuming inflation of 2.9%, caculate:
 
 1.
 A: $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
+
 B: $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
-c: $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
+
+C: $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
 
 
 ## Solved exercises
