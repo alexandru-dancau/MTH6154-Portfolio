@@ -108,9 +108,12 @@ Write down an expression, in terms of $r(t)$, for:
 
 (a) The yield curve $\bar{r}(t)$.
 
-$$\bar{r}{t} = \frac{1}{t}\int_0^t r(s)\,ds$$
+$$\bar{r}(t) = \frac{1}{t}\int_0^t r(s)\,ds$$
+
+The yield curve represents the average instatenous interest rate between time (0,t).       
 
 (b) The bank balance at time $t$.
+
 
 
 ## Spreadsheet
