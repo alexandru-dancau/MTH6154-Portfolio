@@ -93,6 +93,12 @@ B) $r_a=\frac{0.04854788-0.029}{1+0.029}\approx1.8997\%$
 
 C) $r_a=\frac{0.04812201-0.029}{1+0.029}\approx1.8583\%$
 
+Despite Account A offering the highest nominal interest rate, Account B provides the highest effective interest rate and accumulated balance after three years, earning an additional £180.62 compared to Account A.
+
+All three accounts have positive inflation-adjusted interest rates, meaning the purchasing power of the student's savings increases over time.
+
+This example demonstrates why comparing nominal interest rates alone can be misleading and highlights the importance of accounting for both compounding frequency and inflation.
+
 ## Solved exercises
 
 ### Exercise 1.x (from Exercise Sheet 1)
