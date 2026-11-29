@@ -108,6 +108,8 @@ Write down an expression, in terms of $r(t)$, for:
 
 (a) The yield curve $\bar{r}(t)$.
 
+$$\bar{r}{t} = \frac{1}{t}\int_0^t r(s)\,ds$$
+
 (b) The bank balance at time $t$.
 
 
