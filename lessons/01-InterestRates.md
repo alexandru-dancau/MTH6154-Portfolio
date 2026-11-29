@@ -56,7 +56,7 @@ Depending on the question asked we either use the effective interest rate ($r_{\
 
 ## My example
 
-A student has £100,000 to deposit for five years and is considering three saving accounts to choose from. 
+A student has £100,000 to deposit for three years and is considering three saving accounts to choose from. 
 | Account | Nominal annual rate | Compounding |
 |---|---|---|
 | A | 4.80% | Annually |
@@ -65,7 +65,7 @@ A student has £100,000 to deposit for five years and is considering three savin
 
 Assuming inflation of 2.9%, caculate: 
 1. The effective annual interest rate for each account.
-2. Total balance at the end of the 5 years. 
+2. Total balance at the end of the 3 years. 
 3. The inflation adjusted interest rate for each account.
 
 ## Solved exercises
