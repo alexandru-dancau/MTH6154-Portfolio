@@ -143,7 +143,7 @@ $$
 r_{\text{eff}}=(1+0.242)-1=24.2\\%
 $$
 
-
+>Therefore Company C offers the best credit card since it has the lowest effective interest rate.
 
 ## Spreadsheet
 
