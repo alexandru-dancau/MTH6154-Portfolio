@@ -52,7 +52,7 @@ $$
 
 Depending on the question asked we either use the effective interest rate ($r_{\text{eff}}$) or the nominal interest rate ($r$) to calculate inflation adjusted interest rate. 
 
->**Common mistakakes to avoid** Comparing two nominal rates with different compounding >frequencies directly; forgetting to convert nominal rate into the effective rate before >adjusting for inflation. Also confusing the number of year $T$ with the total number of >compounding periods $nT$, when using the interest rate per period $r/n$.
+>**Common mistakakes to avoid** Comparing two nominal rates with different compounding frequencies directly; forgetting to convert nominal rate into the effective rate before adjusting for inflation. Also confusing the number of year $T$ with the total number of compounding periods $nT$, when using the interest rate per period $r/n$.
 
 ## My example
 
