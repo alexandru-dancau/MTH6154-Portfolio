@@ -87,6 +87,11 @@ C) $Pe^{rT}=100,000e^{0.047\times3} = £115,142.46$
 
 #### Question 3 
 
+A) 
+
+B)
+
+C)
 
 ## Solved exercises
 
