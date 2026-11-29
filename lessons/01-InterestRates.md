@@ -64,11 +64,15 @@ A student has £100,000 to deposit for three years and is considering three savi
 | C | 4.70% | Continuously |
 
 Assuming inflation of 2.9%, caculate: 
-1. The effective annual interest rate for each account.
+1. The **effective annual interest rate** for each account.
 2. Total balance at the end of the 3 years. 
-3. The inflation adjusted interest rate for each account.
+3. The **inflation adjusted interest rate** for each account.
 
-1. A: $r_{\text{eff}}= (1+0.048)^1 -1$ = 4.8%
+1.
+A: $$r_{\text{eff}}= (1+0.048)^1 -1$$ = 4.8000%
+B: $$r_{\text{eff}}= \left(1+\frac{0.0475}{12}\right)^{12}-1$$ = 4.8548%
+c: $$r_{\text{eff}}= e^{0.47}-1$$ = 4.8122%
+
 
 ## Solved exercises
 
