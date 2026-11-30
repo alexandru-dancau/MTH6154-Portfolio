@@ -239,11 +239,19 @@ c) the first payement is in 10 years.
 The Present Value of A perpetuity is $C/r$ as there is infinite payements.
 
 $$
-PV=\frac{a}{r}=\frac{2500}{0.04}=62500
+PV=\frac{C}{r}=\frac{2500}{0.04}=62500
 $$
 
 Therefore, the present value is **£62,500**.
 
+#### b)
+ Since the first payement is today $(t=0)$ so we already have £2500 therefore the present value is: 
+
+ $$
+ PV = 2,500+62,5000 = £65,000
+ $$
+
+#### c)
 
 
 
