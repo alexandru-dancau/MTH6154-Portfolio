@@ -3,7 +3,13 @@
 >**In short**: Present values is a key topic in our studies it allows us to express future payements(cashflows) in todays money, enabling us to compare cash flows occuring at different times and determine whether financial investments are benefitial.
 
 ## Summary 
-### Present Value
+### Present Value and Cashflows: 
+**Cash Flow**= This is a payement received or made at a particular point in time, whereas a **cash flow stream** is a sequence of payements (for instance twice per year).
+
+
+
+
+
 
 ## My Example 
 
