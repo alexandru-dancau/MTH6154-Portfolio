@@ -36,7 +36,10 @@ A **Perpetuity** pays its owner an amount $a>0$ at the end of every year indefin
 $$ PV(a)=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i} $$
 $$ \boxed{PV(a)=\frac{a}{r}} $$
 
-As we can see using the infinite sum of a gemoetric series we get the Present value of a **perpetuity** $\boxed{PV(a)=\frac{a}{r}}$.
+As we can see using the infinite sum of a gemoetric series we get the Present value of a **perpetuity** $\boxed{PV(a)=\frac{a}{r}}$. One key thing to note is that even though pereptuities last forever their present value can still be finite due to future payements are worth less today. 
+
+### Discount Factors
+
 
 
 ### Discount Factors 
