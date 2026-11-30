@@ -18,6 +18,7 @@ $$PV(V)= \frac{V}{(1+r)^t}$$
 
 $$PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$$
 
+This represents the present value of a single future payement being made but this interest is compounded n times denoted by $n/t$. 
 
 
 
