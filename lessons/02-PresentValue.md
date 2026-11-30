@@ -63,7 +63,15 @@ This is particularly useful when calculating how much we need to borrow, repay o
 
 ### Rates of Return and IRR 
 
-Suppose we have an investment of $P$ after T years it becomes $P_{final}$
+Suppose we have an investment of $P$ after T years it becomes $P_{final}$. We can then measure the quality of this investment by three different methods: calculate the **rate of return** of this investment, **Return**, **Profit**.  
+
+| Measure | Formula |
+|---|---|
+| Return(final) | $P_{final}$ |
+| Profit | $P_{final} - P$ |
+| Rate of Return | $R=\frac{P_{final}-P}{P}$ |
+
+
 
 
 ## My Example 
