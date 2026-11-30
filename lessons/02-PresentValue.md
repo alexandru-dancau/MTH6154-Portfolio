@@ -149,25 +149,13 @@ $$
 20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}
 $$
 
-Multiplying both sides by $(1+r)^2$:
-
-$$
-20000(1+r)^2=15000(1+r)+13000
-$$
-
-Expanding and rearranging:
-
-$$
-20000r^2+25000r-8000=0
-$$
-
-Dividing by 1000 to simplify:
+Rearraging and simplifying gives:
 
 $$
 20r^2+25r-8=0
 $$
 
-Using the quadratic formula:
+Solving:
 
 $$
 r=\frac{-25\pm\sqrt{25^2-4(20)(-8)}}{2(20)}
