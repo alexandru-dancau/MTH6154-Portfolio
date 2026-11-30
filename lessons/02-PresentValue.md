@@ -179,6 +179,7 @@ Since the NPV is positive and the IRR exceeds the effective market interest rate
 
 ## Solved Exercises 
 
+#### Exercise 1
 Calculate the internal rate of return of an investment that, for an initial £1,000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
 
 **Remark:** In general you cannot find the IRR with a closed formula, but in this case you can.
