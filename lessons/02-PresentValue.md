@@ -24,7 +24,9 @@ This represents the present value of a single future payement received in t year
 
 $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
+-$a_i$ is the payement received at the end of each year i. 
 
++ hishd
 
 
 
