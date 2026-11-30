@@ -179,5 +179,53 @@ Since the NPV is positive and the IRR exceeds the effective market interest rate
 
 ## Solved Exercises 
 
+Calculate the internal rate of return of an investment that, for an initial £1,000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
+
+**Remark:** In general you cannot find the IRR with a closed formula, but in this case you can.
+
+Using the IRR equation:
+
+$$
+P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}
+$$
+
+Substituting the initial investment and future cash flows:
+
+$$
+1000=\frac{500}{(1+r)^2}+\frac{750}{(1+r)^4}
+$$
+
+Let $x=(1+r)^2$. Therefore:
+
+$$
+1000=\frac{500}{x}+\frac{750}{x^2}
+$$
+
+Simplifying and rearranging gives:
+
+$$
+x^2-0.5x-0.75=0
+$$
+
+Using the quadratic formula:
+
+$$
+x\approx-0.651388 \quad \text{or} \quad x\approx1.151388
+$$
+
+Since $x=(1+r)^2>0$, we reject the negative solution.
+
+Substituting back:
+
+$$
+(1+r)^2=1.151388
+$$
+
+$$
+r=\sqrt{1.151388}-1
+$$
+
+Therefore, the **IRR is approximately 7.30%**.
+
 ## Spreadsheet
 
