@@ -63,7 +63,7 @@ This is particularly useful when calculating how much we need to borrow, repay o
 
 ### Rates of Return and IRR 
 
-Suppose we have an investment of $P$ after T years it becomes $P_final$
+Suppose we have an investment of $P$ after T years it becomes $ P_final $
 
 
 ## My Example 
