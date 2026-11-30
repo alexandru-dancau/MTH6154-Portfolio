@@ -229,7 +229,8 @@ $$
 Therefore, the **IRR is approximately 7.30%**.
 
 ### Exercise 4
-A perpetuity pay £2500 every year. The effective annual interest rate is 4%. Calculate its Present Value if
+A perpetuity pay £2500 every year. The effective annual interest rate is 4%. Calculate its Present Value if:
+
 a) the first payement is in one years time. 
 b) the first payement is today.
 c) the first payement is in 10 years.
