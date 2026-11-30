@@ -42,9 +42,6 @@ As we can see using the infinite sum of a gemoetric series we get the Present va
 
 
 
-### Discount Factors 
-
-
 ### Balancing present values 
 
 
