@@ -92,6 +92,21 @@ This tells us the effective interest rate at which the PV of the future cashflow
 
 ## My Example 
 
+A fast food chicken shop is considering purchasing a new machine for £20,000. The machine is expected to generate the following net cash flows over two years:
+
+| Year | Cash flow |
+|---|---|
+| 0 | -£20,000 |
+| 1 | £15,000 |
+| 2 | £13,000 |
+
+Assuming an effective market interest rate of 5%:
+
+1. Calculate the present value (PV) of the future cash flows 
+   and the net present value (NPV).
+2. Calculate the internal rate of return (IRR).
+3. Determine whether the investment is worthwhile.
+
 ## Solved Exercises 
 
 ## Spreadsheet
