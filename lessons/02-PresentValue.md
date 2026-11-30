@@ -10,11 +10,11 @@
 
 $$PV(V)= \frac{V}{(1+r)^t}$$
 
-- $t$ is the number of years until payement is received
++ $t$ is the number of years until payement is received
 
-- $r$ is the annual interest rate (assuming compounded annually)
++ $r$ is the annual interest rate (assuming compounded annually)
 
-- $V$ is the amount received in the future  
++ $V$ is the amount received in the future  
 
 $$PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$$
 
@@ -24,9 +24,9 @@ This represents the present value of a single future payement received in t year
 
 $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
--$a_i$ is the payement received at the end of each year i. 
++ $a_i$ is the payement received at the end of each year i. 
 
-+ hishd
++ 
 
 
 
