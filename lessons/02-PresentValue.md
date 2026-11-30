@@ -6,11 +6,13 @@
 ### Present Value and Cashflows: 
 **Cash Flow**= This is a payement received or made at a particular point in time, whereas a **cash flow stream** is a sequence of payements (for instance twice per year).
 
-**Present Value** is defined by 
+**Present Value** of a single future payement V is defined by 
 
 $$PV(V)= \frac{V}{(1+r)^t}$$
 
-
+-t is the number of years until payement is received
+-r is the annual interest rate
+-V is the amount received today 
 
 
 
