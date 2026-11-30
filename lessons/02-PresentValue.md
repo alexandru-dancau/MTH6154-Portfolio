@@ -252,9 +252,22 @@ Therefore, the present value is **£62,500**.
  $$
 
 #### c)
+The first payment of the perpetuity is in year 10, followed by another 2500 every year. 
 
+The perpetuity formula assumes the first payment is received one year after the valuation date. Therefore, since payments begin in year 10, we first calculate the value of the perpetuity in year 9:
 
+$$
+V_9=\frac{2500}{0.04}=62500
+$$
 
+To find what this amount is worth today, we discount 
+it back 9 years using the present value formula:
+
+$$
+PV=\frac{62500}{(1.04)^9}\approx43911.67
+$$
+
+Therefore, the present value is **£43,911.67**.
 
 ## Spreadsheet
 
