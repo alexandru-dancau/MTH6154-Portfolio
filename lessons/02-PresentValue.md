@@ -78,6 +78,7 @@ $$
 r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
 $$
 
+This allows for fairer comparisons between investments by accounting for compounding.
 
 ## My Example 
 
