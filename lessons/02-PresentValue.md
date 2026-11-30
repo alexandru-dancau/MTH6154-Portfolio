@@ -48,7 +48,7 @@ This allows us to simplify our calulation when writing the Present Value of a ca
 | $n$ times per year | $D(T)=\left(1+\frac{r}{n}\right)^{-nT}$ |
 | Continuously | $D(T)=e^{-rT}$ |
 | Variable (instantaneous) interest rates | $D(T)=e^{-\bar{r}(T)T}$ |
-
+| Using the effective rate | $D(T)=\frac{1}{(1+r_{\text{eff}})^T}$ |
 
 
 
