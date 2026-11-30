@@ -20,6 +20,14 @@ $$PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$$
 
 This represents the present value of a single future payement received in t years, where interest is compounded n times per year, denoted by $n/t$. 
 
+**PV of a cash-flow stream** 
+
+
+
+
+
+
+
 
 
 Exchanging the amount received in the future $V$ with the PV is called **discounting**. 
