@@ -171,7 +171,7 @@ $$
 r\approx0.26417 \quad \text{or} \quad r\approx-1.51417
 $$
 
-We discard the negative solution. Therefore, the IRR is approximately **26.42%**.
+We discard the negative solution since the effective interest rate must be $r>-1$ and so -151.42% is below -100%. Therefore, the IRR is approximately **26.42%**.
 
 #### 3. Is the investment worthwhile?
 
