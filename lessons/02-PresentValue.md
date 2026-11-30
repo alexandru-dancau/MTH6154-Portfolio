@@ -40,6 +40,17 @@ As we can see using the infinite sum of a gemoetric series we get the Present va
 
 ### Discount Factors
 
+This allows us to simplify our calulation when writing the Present Value of a cash flow stream using a **discount factor $(D(T)$)**. 
+
+| Coumpounding method | Discount factor |
+|---|---|
+| Annually | $D(T)=\frac{1}{(1+r)^T}$ |
+| $n$ times per year | $D(T)=\left(1+\frac{r}{n}\right)^{-nT}$ |
+| Continuously | $D(T)=e^{-rT}$ |
+| Variable interest rates | $D(T)=e^{-\bar{r}(T)T}$ |
+
+
+
 
 
 ### Balancing present values 
