@@ -236,19 +236,7 @@ b) the first payement is today.
 c) the first payement is in 10 years.
 
 #### a)
-Using the present value formula:
-
-$$
-PV=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i}
-$$
-
-Substituting our values:
-
-$$
-PV=\sum_{i=1}^{\infty}\frac{2500}{(1.04)^i}
-$$
-
-Since this is an infinite geometric series, we can simplify:
+The Present Value of A perpetuity is $C/r$ as there is infinite payements.
 
 $$
 PV=\frac{a}{r}=\frac{2500}{0.04}=62500
