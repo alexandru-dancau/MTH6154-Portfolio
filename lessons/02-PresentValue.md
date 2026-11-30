@@ -189,18 +189,8 @@ Therefore, the IRR is approximately **26.42%**.
 
 #### 3. Is the investment worthwhile?
 
-Since the NPV is positive and the IRR of 26.42% exceeds the effective market interest rate of 5%, the investment is considered worthwhile under the given assumptions.
+Since the NPV is positive and the IRR exceeds the effective market interest rate of 5%, the investment is considered worthwhile under the given assumptions.
 
-#### Summary of results
-
-| Measure | Result |
-|---|---:|
-| Initial investment | £20,000 |
-| Present value (PV) | £26,077.10 |
-| Net present value (NPV) | £6,077.10 |
-| Internal rate of return (IRR) | 26.42% |
-| Effective market interest rate | 5% |
-| Investment decision | Accept |
 
 ## Solved Exercises 
 
