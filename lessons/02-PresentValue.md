@@ -72,6 +72,11 @@ Suppose we have an investment of $P$ after T years it becomes $P_{final}$. We ca
 | Rate of Return | $R=\frac{P_{final}-P}{P}$ |
 | Annualised rate of return | $\bar{r}=\frac{R}{T}$ |
 
+The one thing that the Rate of Return doesnt account for is how much time it took for the investment to accrue its value, therefore we can use Annualised rate of return to figure the returns in a year but a more standardised result is the **equivalent effective interest rate**.
+
+$$
+r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
+$$
 
 
 ## My Example 
