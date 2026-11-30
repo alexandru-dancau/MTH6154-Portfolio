@@ -107,6 +107,101 @@ Assuming an effective market interest rate of 5%:
 2. Calculate the internal rate of return (IRR).
 3. Determine whether the investment is worthwhile.
 
+#### 1.(PV) and (NPV)
+
+$$
+PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}
+$$
+
+Substituting our values:
+
+$$
+PV=\frac{15000}{1.05}+\frac{13000}{(1.05)^2}
+$$
+
+$$
+PV\approx 26077.10
+$$
+
+Therefore, the present value of the future cash flows is £26,077.10.
+
+To calculate the NPV, we subtract the initial investment from the present value of the future cash flows.
+
+$$
+NPV=PV-P
+$$
+
+$$
+NPV=26077.10-20000
+$$
+
+$$
+NPV=6077.10
+$$
+
+Therefore, the net present value is £6,077.10.
+
+#### 2. Internal rate of return (IRR)
+
+To calculate the IRR, we need to find the interest rate at which the present value of the future cash flows equals the initial investment.
+
+$$
+20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}
+$$
+
+Multiplying both sides by $(1+r)^2$:
+
+$$
+20000(1+r)^2=15000(1+r)+13000
+$$
+
+Expanding and rearranging:
+
+$$
+20000r^2+25000r-8000=0
+$$
+
+Dividing by 1000 to simplify:
+
+$$
+20r^2+25r-8=0
+$$
+
+Using the quadratic formula:
+
+$$
+r=\frac{-25\pm\sqrt{25^2-4(20)(-8)}}{2(20)}
+$$
+
+$$
+r=\frac{-25\pm\sqrt{1265}}{40}
+$$
+
+This gives us two solutions:
+
+$$
+r\approx0.26417 \quad \text{or} \quad r\approx-1.51417
+$$
+
+We discard the negative solution because an effective interest rate must be greater than -100%.
+
+Therefore, the IRR is approximately **26.42%**.
+
+#### 3. Is the investment worthwhile?
+
+Since the NPV is positive and the IRR of 26.42% exceeds the effective market interest rate of 5%, the investment is considered worthwhile under the given assumptions.
+
+#### Summary of results
+
+| Measure | Result |
+|---|---:|
+| Initial investment | £20,000 |
+| Present value (PV) | £26,077.10 |
+| Net present value (NPV) | £6,077.10 |
+| Internal rate of return (IRR) | 26.42% |
+| Effective market interest rate | 5% |
+| Investment decision | Accept |
+
 ## Solved Exercises 
 
 ## Spreadsheet
