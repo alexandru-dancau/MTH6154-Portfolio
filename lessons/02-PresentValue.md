@@ -69,7 +69,7 @@ Suppose we have an investment of $P$ after T years it becomes $P_{final}$. We ca
 |---|---|
 | Return(final) | $P_{final}$ |
 | Profit | $P_{final} - P$ |
-| Rate of Return | R=\frac{P_{\text{final}}-P}{P} |
+| Rate of Return | $R=\frac{P_{\text{final}}-P}{P}$ |
 
 
 
