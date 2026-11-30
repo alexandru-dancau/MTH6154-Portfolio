@@ -26,16 +26,17 @@ $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
 + $a_i$ is the payement received at the end of each year i. 
 
-+ 
++ r is the annual interest rate assuming its compounded annually.
+
++ n is the total amounts of payements
+ 
+### Perpetuities and Geometric Series
 
 
 
 
 
-
-
-Exchanging the amount received in the future $V$ with the PV is called **discounting**. 
-
+### Discount Factors 
 
 
 
