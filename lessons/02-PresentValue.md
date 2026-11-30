@@ -245,13 +245,14 @@ $$
 Therefore, the present value is **£62,500**.
 
 #### b)
- Since the first payement is today $(t=0)$ so we already have £2500 therefore the present value is: 
+ Since the first payment is today $(t=0)$ so we already have £2500 therefore the present value is: 
 
  $$
  PV = 2,500+62,5000 = £65,000
  $$
 
 #### c)
+
 
 
 
