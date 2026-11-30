@@ -16,7 +16,12 @@ $$PV(V)= \frac{V}{(1+r)^t}$$
 
 - $V$ is the amount received in the future  
 
-Exchanging the amount received in the future $V$ 
+Also $PV(V)= \left(1+ \frac{r}{n}\right)^{-in} V}$
+
+
+
+
+Exchanging the amount received in the future $V$ with the PV is called **discounting**. 
 
 
 
