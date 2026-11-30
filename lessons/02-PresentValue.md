@@ -55,6 +55,9 @@ If a cash-flow stream consists of payements $a1,a2,...,an$ occuring at different
 
 ### Balancing present values 
 
+This topic introduces an important pratical application of present values in financial mathematics. It introduces the fact that Present value of assets and liabilities should be equal. Assets: is cash flows that is incoming and Liabilities: is cash flows that is outgoing.
+
+$$ PV(D)= PV(L) $$
 
 ### Rates of Return and IRR 
 
