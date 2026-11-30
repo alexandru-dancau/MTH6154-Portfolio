@@ -82,7 +82,7 @@ This allows for fairer comparisons between investments by accounting for compoun
 
 $$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
-This tells us the effective interest rate at which the PV of future cashflows equal the initial investment. An investment is worthwile if the IRR exceeds the base market rate.
+This tells us the effective interest rate at which the PV of the future cashflows equals the initial investment. An investment is worthwhile if the IRR exceeds the base market rate (effective interest rate).
 
 ## My Example 
 
