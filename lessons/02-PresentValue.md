@@ -146,7 +146,7 @@ Therefore, the net present value is £6,077.10.
 To calculate the IRR, we need to find the interest rate at which the present value of the future cash flows equals the initial investment.
 
 $$
-20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}
+20000=\frac{15000}{1+r\vphantom{(1+r)^2}}+\frac{13000}{(1+r)^2}
 $$
 
 Multiplying both sides by $(1+r)^2$:
@@ -183,14 +183,11 @@ $$
 r\approx0.26417 \quad \text{or} \quad r\approx-1.51417
 $$
 
-We discard the negative solution because an effective interest rate must be greater than -100%.
-
-Therefore, the IRR is approximately **26.42%**.
+We discard the negative solution. Therefore, the IRR is approximately **26.42%**.
 
 #### 3. Is the investment worthwhile?
 
 Since the NPV is positive and the IRR exceeds the effective market interest rate of 5%, the investment is considered worthwhile under the given assumptions.
-
 
 ## Solved Exercises 
 
