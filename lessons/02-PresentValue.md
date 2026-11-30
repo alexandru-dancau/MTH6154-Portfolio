@@ -30,14 +30,18 @@ $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
 + n is the total amounts of payements
  
-### Perpetuities and Geometric Series
+### Perpetuities
+A **Perpetuity** pays its owner an amount $a>0$ at the end of every year indefinitely which means that the sequence of payements continues forever.
 
-
-
-
+$$ PV=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i} = \boxed{PV=\frac{a}{r}} $$
 
 ### Discount Factors 
 
+
+### Balancing present values 
+
+
+### Rates of Return and IRR 
 
 
 ## My Example 
