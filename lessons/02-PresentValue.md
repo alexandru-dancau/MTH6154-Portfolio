@@ -16,7 +16,7 @@ $$PV(V)= \frac{V}{(1+r)^t}$$
 
 - $V$ is the amount received in the future  
 
-Also $ PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}} $
+Also $PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$
 
 
 
