@@ -10,11 +10,11 @@
 
 $$PV(V)= \frac{V}{(1+r)^t}$$
 
--$t$ is the number of years until payement is received
+- $t$ is the number of years until payement is received
 
--$r$ is the annual interest rate (assuming compounded annually)
+- $r$ is the annual interest rate (assuming compounded annually)
 
--$V$ is the amount received in the future  
+- $V$ is the amount received in the future  
 
 Exchanging the amount received in the future $V$ 
 
