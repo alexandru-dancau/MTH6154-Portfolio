@@ -78,7 +78,11 @@ $$
 r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
 $$
 
-This allows for fairer comparisons between investments by accounting for compounding.
+This allows for fairer comparisons between investments by accounting for compounding. When an investment pays back in several instalments $a_i$ at times $t_i$, the internal rate of return helps us track the performance. 
+
+$$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
+
+This tells us the effective interest rate at which the PV of future cashflows equal the initial investment. An investment is worthwile if the IRR exceeds the base market rate.
 
 ## My Example 
 
