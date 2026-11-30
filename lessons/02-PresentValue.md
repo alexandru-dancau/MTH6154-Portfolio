@@ -50,7 +50,7 @@ This allows us to simplify our calulation when writing the Present Value of a ca
 | Variable (instantaneous) interest rates | $D(T)=e^{-\bar{r}(T)T}$ |
 | Using the effective rate | $D(T)=\frac{1}{(1+r_{\text{eff}})^T}$ |
 
-If a cash-flow stream consists of payements $a1,a2,...,an$ occuring at different times $t1,t2,....tn$, we can calculate their total present value by $PV=\sum_{i=1}^{n}D(t_i)a_i$.
+If a cash-flow stream consists of payements $a1,a2,...,an$ occuring at different times $t1,t2,...tn$, we can calculate their total present value by $PV=\sum_{i=1}^{n}D(t_i)a_i$.
 
 
 ### Balancing present values 
