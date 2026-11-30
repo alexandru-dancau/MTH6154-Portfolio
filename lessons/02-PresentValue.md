@@ -82,7 +82,7 @@ This allows for fairer comparisons between investments by accounting for compoun
 
 $$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
-+ P is the initial investment
++ $P$ is the initial investment
 + $a_i$ is the ith payment received.
 + $t_i$ is the time in years at which the payment is received.
 + $n$ is the total number of payments.
