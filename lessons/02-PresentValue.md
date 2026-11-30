@@ -78,9 +78,15 @@ $$
 r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
 $$
 
-This allows for fairer comparisons between investments by accounting for compounding. When an investment pays back in several instalments $a_i$ at times $t_i$, the internal rate of return helps us track the performance. 
+This allows for fairer comparisons between investments by accounting for compounding. When an investment pays back in several instalments $a_i$ at times $t_i$, the **internal rate of return** helps us track the performance. 
 
 $$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
+
++ P is the initial investment
++ $a_i$ is the ith payment received.
++ $t_i$ is the time in years at which the payment is received.
++ $n$ is the total number of payments.
++ $r$ is the internal rate of return (IRR) that satisfies the equation.
 
 This tells us the effective interest rate at which the PV of the future cashflows equals the initial investment. An investment is worthwhile if the IRR exceeds the base market rate (effective interest rate).
 
