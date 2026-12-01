@@ -17,7 +17,7 @@ $$
 + $D(t_i;r)$ is the discount factor for time t_i at interest rate r
 + m is the total number of cashflows
 
-This means that if interest rates rise then both cash flow streams present values fall. The danger is that both cashflows may fall by different amounts, so if liabilities fall less than assets, the individual has a negative net cash flow. Managing this is called hedging. To measure how sensitive present values are to changes in interest rates we introduce duration and convexity. 
+This means that if interest rates rise then both cash flow streams present values fall. The danger is that both cashflows may fall by different amounts, so if liabilities fall less than assets, the individual has a negative net cash flow. Managing this is called hedging. To measure how sensitive present values are to changes in interest rates we introduce **duration** and **convexity**. 
 
 
 ### 
