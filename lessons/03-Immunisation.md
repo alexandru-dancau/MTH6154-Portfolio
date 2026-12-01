@@ -36,7 +36,7 @@ $$
 {\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-
+**Duration** is the average time it takes to receive future cash flows, weighted by their present values. 
 
 ### 
 
