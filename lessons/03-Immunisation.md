@@ -21,7 +21,7 @@ This means that when interest rates rise, the present values of both assets and 
 
 ### Effective duration and duration 
 
-**Effective Duration** measures how sensitive the present value of a cash flow stream is to changes in interest rates.
+**Effective Duration** measures how sensitive the present value of a cash flow stream is to changes in interest rates. The slope $V'(r)$ tells us how fast $V$ changes. 
 
 $$
 \nu=-\frac{V'(r)}{V(r)}
