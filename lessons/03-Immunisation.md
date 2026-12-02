@@ -560,8 +560,6 @@ However, if interest rates decrease slightly, the present value of the liabiliti
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
 
-We calculate the new present values using the increased interest rate of 8%.
-
 **Present value of assets**
 
 $$
