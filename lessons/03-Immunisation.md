@@ -128,8 +128,7 @@ Assuming an interest rate of 4% per annum, compounded continuously:
 
 #### 1. Present value and duration of the liability
 
-Since interest is continuously compounded, we use the 
-present value formula:
+Since interest is continuously compounded, we use the present value formula:
 
 $$
 V_L(r)=Le^{-rt}
@@ -145,11 +144,9 @@ $$
 V_L(0.04)\approx7866278.61
 $$
 
-Therefore, the present value of the liability is 
-**£7,866,278.61**.
+Therefore, the present value of the liability is **£7,866,278.61**.
 
-Since the liability consists of a single payment in six 
-years' time, its duration is simply:
+Since the liability consists of a single payment in six years' time, its duration is simply:
 
 $$
 \tau_L=6
@@ -166,8 +163,7 @@ $$
 
 **Zero-order immunisation**
 
-To achieve zero-order immunisation, the present value 
-of the assets must equal the present value of the liability.
+To achieve zero-order immunisation, the present value of the assets must equal the present value of the liability.
 
 $$
 V_A(r_0)=V_L(r_0)
@@ -187,8 +183,7 @@ $$
 
 **First-order immunisation**
 
-To achieve first-order immunisation, the durations of 
-the assets and liability must also be equal.
+To achieve first-order immunisation, the durations of the assets and liability must also be equal.
 
 $$
 \tau_A=\tau_L
@@ -200,8 +195,7 @@ $$
 \frac{3Xe^{-0.12}+10Ye^{-0.40}}{Xe^{-0.12}+Ye^{-0.40}}=6
 $$
 
-Since we already know the present value of the assets 
-from zero-order immunisation:
+Since we already know the present value of the assets from zero-order immunisation:
 
 $$
 3Xe^{-0.12}+10Ye^{-0.40}=6(7866278.61)
@@ -239,9 +233,7 @@ first-order immunisation are achieved.
 
 #### 3. Convexity and Redington immunisation
 
-The final condition for Redington immunisation requires 
-the convexity of the assets to be greater than or equal 
-to the convexity of the liability.
+The final condition for Redington immunisation requires the convexity of the assets to be greater than or equal to the convexity of the liability.
 
 $$
 c_A\geq c_L
@@ -267,14 +259,13 @@ $$
 **Convexity of the assets**
 
 $$
-c_A=\frac{3^2Xe^{-0.12}+10^2Ye^{-0.40}}
-{Xe^{-0.12}+Ye^{-0.40}}
+c_A=\frac{3^2Xe^{-0.12}+10^2Ye^{-0.40}}{Xe^{-0.12}+Ye^{-0.40}}
 $$
 
 Substituting the calculated values of $X$ and $Y$:
 
 $$
-c_A\approx48
+c_A=48
 $$
 
 Comparing the two convexities:
@@ -283,17 +274,13 @@ $$
 48>36
 $$
 
-Since the convexity of the assets is greater than that 
-of the liability, all three conditions are satisfied.
+Since the convexity of the assets is greater than that of the liability, all three conditions are satisfied.
 
 Therefore, **Redington immunisation is achieved**.
 
 #### 4. Effect of changes in interest rates
 
-To test whether immunisation protects the team's financial 
-position, we calculate the net present value of the assets 
-and liability at different interest rates, keeping the 
-bond payments fixed.
+To test whether immunisation protects the team's financial position, we calculate the net present value of the assets and liability at different interest rates, keeping the bond payments fixed.
 
 $$
 V(r)=V_A(r)-V_L(r)
@@ -306,7 +293,7 @@ V_A(0.05)=Xe^{-0.05(3)}+Ye^{-0.05(10)}
 $$
 
 $$
-V_A(0.05)\approx7412612.78
+V_A(0.05)=7412612.78
 $$
 
 $$
@@ -314,7 +301,7 @@ V_L(0.05)=10000000e^{-0.05(6)}
 $$
 
 $$
-V_L(0.05)\approx7408182.21
+V_L(0.05)=7408182.21
 $$
 
 Therefore:
@@ -324,11 +311,10 @@ V(0.05)=7412612.78-7408182.21
 $$
 
 $$
-V(0.05)\approx4430.57
+V(0.05)=4430.57
 $$
 
-The team has a positive net financial position of 
-**£4,430.57**.
+The team has a positive net financial position of **£4,430.57**.
 
 **Interest rate decreases to 3%**
 
@@ -337,7 +323,7 @@ V_A(0.03)=Xe^{-0.03(3)}+Ye^{-0.03(10)}
 $$
 
 $$
-V_A(0.03)\approx8357730.99
+V_A(0.03)=8357730.99
 $$
 
 $$
@@ -345,17 +331,16 @@ V_L(0.03)=10000000e^{-0.03(6)}
 $$
 
 $$
-V_L(0.03)\approx8352702.11
+V_L(0.03)=8352702.11
 $$
 
 Using unrounded values:
 
 $$
-V(0.03)\approx5028.87
+V(0.03)=5028.87
 $$
 
-The team has a positive net financial position of 
-**£5,028.87**.
+The team has a positive net financial position of **£5,028.87**.
 
 **Summary of results**
 
@@ -369,8 +354,7 @@ The team has a positive net financial position of
 
 ### Exercise 2
 
-Suppose the nominal interest rate is 4% and is continuously 
-compounded. Compute the:
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the:
 
 - Present value
 - Duration
@@ -397,37 +381,32 @@ V(0.04)=1000e^{-0.04(2)}+500e^{-0.04(3)}
 $$
 
 $$
-V(0.04)\approx1366.58
+V(0.04)=1366.58
 $$
 
 Therefore, the present value is **£1,366.58**.
 
 **Duration**
 
-Using the duration formula:
-
 $$
-\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}
-{\sum_{i=1}^{m}C_iD(t_i)}
+\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}{\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
 Substituting our values:
 
 $$
-\tau=\frac{2(1000)e^{-0.08}+3(500)e^{-0.12}}
-{1000e^{-0.08}+500e^{-0.12}}
+\tau=\frac{2(1000)e^{-0.08}+3(500)e^{-0.12}}{1000e^{-0.08}+500e^{-0.12}}
 $$
 
 $$
-\tau\approx2.3245
+\tau=2.32(2dp)
 $$
 
-Therefore, the duration is approximately **2.3245 years**.
+Therefore, the duration is approximately **2.32 years**.
 
 **Effective Duration**
 
-Under continuous compounding, duration and effective 
-duration are equal.
+Under continuous compounding, duration and effective duration are equal.
 
 $$
 \nu=\tau\approx2.3245
@@ -442,21 +421,17 @@ c=\frac{\sum_{i=1}^{m}t_i^2C_iD(t_i)}
 {\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-Substituting our values:
-
 $$
-c=\frac{2^2(1000)e^{-0.08}+3^2(500)e^{-0.12}}
-{1000e^{-0.08}+500e^{-0.12}}
+c=\frac{2^2(1000)e^{-0.08}+3^2(500)e^{-0.12}}{1000e^{-0.08}+500e^{-0.12}}
 $$
 
 $$
-c\approx5.6225
+c=5.62(2dp)
 $$
 
 #### (b) A liability that requires you to pay £1,500 at the end of years 3 and 4.
 
-We treat the liability payments as positive amounts when 
-calculating the present value of the liability.
+We treat the liability payments as positive amounts when calculating the present value of the liability.
 
 **Present Value**
 
@@ -465,7 +440,7 @@ V_L(0.04)=1500e^{-0.04(3)}+1500e^{-0.04(4)}
 $$
 
 $$
-V_L(0.04)\approx2608.60
+V_L(0.04)=2608.60
 $$
 
 Therefore, the present value of the liability is 
@@ -474,33 +449,29 @@ Therefore, the present value of the liability is
 **Duration**
 
 $$
-\tau_L=\frac{3(1500)e^{-0.12}+4(1500)e^{-0.16}}
-{1500e^{-0.12}+1500e^{-0.16}}
+\tau_L=\frac{3(1500)e^{-0.12}+4(1500)e^{-0.16}}{1500e^{-0.12}+1500e^{-0.16}}
 $$
 
 $$
-\tau_L\approx3.4900
+\tau_L=3.49 
 $$
 
-Therefore, the duration is approximately **3.4900 years**.
+Therefore, the duration is approximately **3.49 years**.
 
-**Effective Duration**
-
-Since interest is continuously compounded:
+**Effective Duration** (Countinously compounded so equal to duration)
 
 $$
-\nu_L=\tau_L\approx3.4900
+\nu_L=\tau_L=3.49 (2dp)
 $$
 
 **Convexity**
 
 $$
-c_L=\frac{3^2(1500)e^{-0.12}+4^2(1500)e^{-0.16}}
-{1500e^{-0.12}+1500e^{-0.16}}
+c_L=\frac{3^2(1500)e^{-0.12}+4^2(1500)e^{-0.16}}{1500e^{-0.12}+1500e^{-0.16}}
 $$
 
 $$
-c_L\approx12.4300
+c_L=12.43 (2dp)
 $$
 
 
