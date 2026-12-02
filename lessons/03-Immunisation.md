@@ -56,6 +56,18 @@ $$
 c=\frac{V''(r)}{V(r)}
 $$
 
+$V''(r)$ is the second derivative of the present value with respect to the interest rate, measuring how the slope changes. Dividing by V(r) removes the monetary units, allowing us to measure convexity relative to PV. Therefore by including convexity, we obtain a more accurate approximation of present value following a small change in interest rates:
+
+$$
+V(r+\epsilon)\approx V(r)\left(1-\nu\epsilon+\frac{1}{2}c\epsilon^2\right)
+$$
+
+Where:
+
+- $\epsilon$ is the change in interest rate.
+- $-\nu\epsilon$ is the first-order correction (effective duration).
+- $\frac{1}{2}c\epsilon^2$ is the second-order correction (convexity).
+
 
 
 
