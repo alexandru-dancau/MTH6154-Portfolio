@@ -89,9 +89,19 @@ $$
 c=\frac{1}{(1+r/n)^2}\frac{\sum_{i=1}^{m}t_i(t_i+1/n)C_iD(t_i)}{\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-#### Reddington Immunisation 
+#### Redington Immunisation 
 
-#### Reddington Immunisation ####
+**Redington Immunisation** is a risk management technique that involves structuring assets and liabilities to protect  a company's net financial position against small fluctuations in interest rates. 
+
+To achieve Redington Immunisation three conditions must hold: 
+
+To achieve Redington immunisation, three conditions must be satisfied:
+
+| Condition | Formula | Description |
+|---|---|---|
+| Zero-order immunisation | $V_A(r_0)=V_L(r_0)$ | The present value of assets must equal the present value of liabilities at the current interest rate. |
+| First-order immunisation | $\nu_A=\nu_L$ | The effective durations of assets and liabilities must be equal, so they have the same sensitivity to small changes in interest rates. |
+| Convexity condition | $c_A\geq c_L$ | The convexity of assets must be greater than or equal to that of liabilities, providing second-order protection against interest rate changes. |
 
 
 
