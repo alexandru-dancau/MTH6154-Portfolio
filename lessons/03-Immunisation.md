@@ -38,11 +38,11 @@ $$
 
 **Duration** is the average time it takes to receive future cash flows measured in years, weighted by their present values. Their respective weights are given by $w_i=C_iD(t_i)$, which explains the present values of each payment. Since weights are positive the duration lies between the first and last payment dates. The relationship between the effective duration $nu$ and duration $tau$ are essentially the same thing when continuously compounded $tau$=$nu$, this can change for different compounding: 
 
--Annual 
+- Annual compounding 
 
 $$\nu=\frac{\tau}{1+r}$$ 
 
--$n$ times per year 
+- $n$ times per year 
 
 $$\nu=\frac{\tau}{1+r/n}$$. 
 
