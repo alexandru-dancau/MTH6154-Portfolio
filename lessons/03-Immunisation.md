@@ -68,6 +68,13 @@ Where:
 - $\nu\epsilon$ is the first-order correction (effective duration).
 - $\frac{1}{2}c\epsilon^2$ is the second-order correction (convexity).
 
+When interest is continuously compounded we have: 
+
+$$
+c=\frac{\sum_{i=1}^{m}t_i^2C_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
 
 
 
