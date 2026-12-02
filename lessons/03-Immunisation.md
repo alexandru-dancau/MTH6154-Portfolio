@@ -365,10 +365,143 @@ The team has a positive net financial position of
 | 4% | £7,866,278.61 | £7,866,278.61 | £0.00 |
 | 5% | £7,412,612.78 | £7,408,182.21 | £4,430.57 |
 
-
-
-
-
 ## Solved Exercises 
+
+### Exercise 2
+
+Suppose the nominal interest rate is 4% and is continuously 
+compounded. Compute the:
+
+- Present value
+- Duration
+- Effective duration
+- Convexity
+
+of the following cash flow streams.
+
+#### (a) An investment that pays £1,000 at the end of year 2 and £500 at the end of year 3.
+
+**Present Value**
+
+Since interest is continuously compounded, we use the 
+discount factor $D(t)=e^{-rt}$.
+
+$$
+V(r)=\sum_{i=1}^{m}C_ie^{-rt_i}
+$$
+
+Substituting our values:
+
+$$
+V(0.04)=1000e^{-0.04(2)}+500e^{-0.04(3)}
+$$
+
+$$
+V(0.04)\approx1366.58
+$$
+
+Therefore, the present value is **£1,366.58**.
+
+**Duration**
+
+Using the duration formula:
+
+$$
+\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
+Substituting our values:
+
+$$
+\tau=\frac{2(1000)e^{-0.08}+3(500)e^{-0.12}}
+{1000e^{-0.08}+500e^{-0.12}}
+$$
+
+$$
+\tau\approx2.3245
+$$
+
+Therefore, the duration is approximately **2.3245 years**.
+
+**Effective Duration**
+
+Under continuous compounding, duration and effective 
+duration are equal.
+
+$$
+\nu=\tau\approx2.3245
+$$
+
+**Convexity**
+
+Using the convexity formula for continuous compounding:
+
+$$
+c=\frac{\sum_{i=1}^{m}t_i^2C_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
+Substituting our values:
+
+$$
+c=\frac{2^2(1000)e^{-0.08}+3^2(500)e^{-0.12}}
+{1000e^{-0.08}+500e^{-0.12}}
+$$
+
+$$
+c\approx5.6225
+$$
+
+#### (b) A liability that requires you to pay £1,500 at the end of years 3 and 4.
+
+We treat the liability payments as positive amounts when 
+calculating the present value of the liability.
+
+**Present Value**
+
+$$
+V_L(0.04)=1500e^{-0.04(3)}+1500e^{-0.04(4)}
+$$
+
+$$
+V_L(0.04)\approx2608.60
+$$
+
+Therefore, the present value of the liability is 
+**£2,608.60**.
+
+**Duration**
+
+$$
+\tau_L=\frac{3(1500)e^{-0.12}+4(1500)e^{-0.16}}
+{1500e^{-0.12}+1500e^{-0.16}}
+$$
+
+$$
+\tau_L\approx3.4900
+$$
+
+Therefore, the duration is approximately **3.4900 years**.
+
+**Effective Duration**
+
+Since interest is continuously compounded:
+
+$$
+\nu_L=\tau_L\approx3.4900
+$$
+
+**Convexity**
+
+$$
+c_L=\frac{3^2(1500)e^{-0.12}+4^2(1500)e^{-0.16}}
+{1500e^{-0.12}+1500e^{-0.16}}
+$$
+
+$$
+c_L\approx12.4300
+$$
+
 
 ## Spreadsheet
