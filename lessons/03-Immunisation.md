@@ -126,6 +126,246 @@ Assuming an interest rate of 4% per annum, compounded continuously:
 
 4. Calculate the team's net financial position (PV of assets minus PV of liability) if the interest rate increases to 5% or decreases to 3%, keeping the bond payments fixed. Comment on your results.
 
+#### 1. Present value and duration of the liability
+
+Since interest is continuously compounded, we use the 
+present value formula:
+
+$$
+V_L(r)=Le^{-rt}
+$$
+
+Substituting our values:
+
+$$
+V_L(0.04)=10000000e^{-0.04(6)}
+$$
+
+$$
+V_L(0.04)\approx7866278.61
+$$
+
+Therefore, the present value of the liability is 
+**£7,866,278.61**.
+
+Since the liability consists of a single payment in six 
+years' time, its duration is simply:
+
+$$
+\tau_L=6
+$$
+
+Under continuous compounding, duration and effective 
+duration are equal:
+
+$$
+\nu_L=\tau_L=6
+$$
+
+#### 2. Zero-order and first-order immunisation
+
+**Zero-order immunisation**
+
+To achieve zero-order immunisation, the present value 
+of the assets must equal the present value of the liability.
+
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+Discounting the payments from both zero-coupon bonds:
+
+$$
+Xe^{-0.04(3)}+Ye^{-0.04(10)}=10000000e^{-0.04(6)}
+$$
+
+Simplifying gives:
+
+$$
+Xe^{-0.12}+Ye^{-0.40}=7866278.61
+$$
+
+**First-order immunisation**
+
+To achieve first-order immunisation, the durations of 
+the assets and liability must also be equal.
+
+$$
+\tau_A=\tau_L
+$$
+
+Using the duration formula:
+
+$$
+\frac{3Xe^{-0.12}+10Ye^{-0.40}}{Xe^{-0.12}+Ye^{-0.40}}=6
+$$
+
+Since we already know the present value of the assets 
+from zero-order immunisation:
+
+$$
+3Xe^{-0.12}+10Ye^{-0.40}=6(7866278.61)
+$$
+
+We now have two simultaneous equations:
+
+$$
+Xe^{-0.12}+Ye^{-0.40}=7866278.61
+$$
+
+$$
+3Xe^{-0.12}+10Ye^{-0.40}=47197671.66
+$$
+
+Solving these equations using the unrounded values gives:
+
+$$
+X\approx5068116.78
+$$
+
+$$
+Y\approx5029332.30
+$$
+
+Therefore, the required payments at maturity are:
+
+| Asset | Payment at maturity |
+|---|---:|
+| Bond A | £5,068,116.78 |
+| Bond B | £5,029,332.30 |
+
+These payments ensure that both zero-order and 
+first-order immunisation are achieved.
+
+#### 3. Convexity and Redington immunisation
+
+The final condition for Redington immunisation requires 
+the convexity of the assets to be greater than or equal 
+to the convexity of the liability.
+
+$$
+c_A\geq c_L
+$$
+
+Since interest is continuously compounded, we use:
+
+$$
+c=\frac{\sum_{i=1}^{m}t_i^2C_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
+**Convexity of the liability**
+
+$$
+c_L=\frac{6^2(10000000)e^{-0.24}}{10000000e^{-0.24}}
+$$
+
+$$
+c_L=36
+$$
+
+**Convexity of the assets**
+
+$$
+c_A=\frac{3^2Xe^{-0.12}+10^2Ye^{-0.40}}
+{Xe^{-0.12}+Ye^{-0.40}}
+$$
+
+Substituting the calculated values of $X$ and $Y$:
+
+$$
+c_A\approx48
+$$
+
+Comparing the two convexities:
+
+$$
+48>36
+$$
+
+Since the convexity of the assets is greater than that 
+of the liability, all three conditions are satisfied.
+
+Therefore, **Redington immunisation is achieved**.
+
+#### 4. Effect of changes in interest rates
+
+To test whether immunisation protects the team's financial 
+position, we calculate the net present value of the assets 
+and liability at different interest rates, keeping the 
+bond payments fixed.
+
+$$
+V(r)=V_A(r)-V_L(r)
+$$
+
+**Interest rate increases to 5%**
+
+$$
+V_A(0.05)=Xe^{-0.05(3)}+Ye^{-0.05(10)}
+$$
+
+$$
+V_A(0.05)\approx7412612.78
+$$
+
+$$
+V_L(0.05)=10000000e^{-0.05(6)}
+$$
+
+$$
+V_L(0.05)\approx7408182.21
+$$
+
+Therefore:
+
+$$
+V(0.05)=7412612.78-7408182.21
+$$
+
+$$
+V(0.05)\approx4430.57
+$$
+
+The team has a positive net financial position of 
+**£4,430.57**.
+
+**Interest rate decreases to 3%**
+
+$$
+V_A(0.03)=Xe^{-0.03(3)}+Ye^{-0.03(10)}
+$$
+
+$$
+V_A(0.03)\approx8357730.99
+$$
+
+$$
+V_L(0.03)=10000000e^{-0.03(6)}
+$$
+
+$$
+V_L(0.03)\approx8352702.11
+$$
+
+Using unrounded values:
+
+$$
+V(0.03)\approx5028.87
+$$
+
+The team has a positive net financial position of 
+**£5,028.87**.
+
+**Summary of results**
+
+| Interest rate | PV of assets | PV of liability | Net financial position |
+|---|---:|---:|---:|
+| 3% | £8,357,730.99 | £8,352,702.11 | £5,028.87 |
+| 4% | £7,866,278.61 | £7,866,278.61 | £0.00 |
+| 5% | £7,412,612.78 | £7,408,182.21 | £4,430.57 |
+
+
 
 
 
