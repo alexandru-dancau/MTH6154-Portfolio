@@ -36,7 +36,10 @@ $$
 {\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-**Duration** is the average time it takes to receive future cash flows, weighted by their present values. It's measured in years, and lies between the first and last payment dates. A longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. The relationship between **duration and effective duration** 
+**Duration** is the average time it takes to receive future cash flows, weighted by their present values. It's measured in years, and lies between the first and last payment dates. A longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. $w_i=C_iD(t_i)$,
+
+
+The relationship between **duration and effective duration** 
 
 ### 
 
