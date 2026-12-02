@@ -474,5 +474,126 @@ $$
 c_L=12.43 (2dp)
 $$
 
+### Exercise 5
+
+Suppose that a company has assets that pay £2 million in one year's time and £14 million in two years' time, and liabilities of £9 million due in three years' and four years' time. Assume the nominal interest rate is 7.54%.
+
+| Year | Assets | Liabilities |
+|---|---:|---:|
+| 1 | £2,000,000 | £0 |
+| 2 | £14,000,000 | £0 |
+| 3 | £0 | £9,000,000 |
+| 4 | £0 | £9,000,000 |
+
+#### (a) Verify that the present values of the assets and liabilities are equal to three significant figures.
+
+Assuming annual compounding, the discount factor is:
+
+$$
+D(t)=\frac{1}{(1+r)^t}
+$$
+
+**Present value of assets**
+
+$$
+V_A(0.0754)=\frac{2000000}{1.0754}+\frac{14000000}{(1.0754)^2}
+$$
+
+$$
+V_A(0.0754)=13965419.15
+$$
+
+**Present value of liabilities**
+
+$$
+V_L(0.0754)=\frac{9000000}{(1.0754)^3}+\frac{9000000}{(1.0754)^4}
+$$
+
+$$
+V_L(0.0754)=13965747.74
+$$
+
+To three significant figures, both present values are 
+equal to £14.0 million.
+
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+Therefore, zero-order immunisation is approximately achieved.
+
+#### (b) Estimate the durations of the assets and liabilities and determine whether first-order immunisation is achieved.
+
+**Duration of assets**
+
+$$
+\tau_A=\frac{\frac{1(2000000)}{1.0754}+\frac{2(14000000)}{(1.0754)^2}}{13965419.15}
+$$
+
+$$
+\tau_A=1.8668
+$$
+
+**Duration of liabilities**
+
+$$
+\tau_L=\frac{\frac{3(9000000)}{(1.0754)^3}+\frac{4(9000000)}{(1.0754)^4}}{13965747.74}
+$$
+
+$$
+\tau_L=3.4818
+$$
+
+Since the durations are not equal:
+
+$$
+\tau_A\neq\tau_L
+$$
+
+First-order immunisation is not achieved.
+
+The liabilities have a longer duration than the assets, meaning their present value is relatively more sensitive to changes in interest rates.
+
+If interest rates increase slightly, the present value of the liabilities falls by more than the present value of the assets, improving the company's net financial position.
+
+However, if interest rates decrease slightly, the present value of the liabilities increases by more than that of the assets, worsening the company's net financial position.
+
+#### (c) Determine the profit or loss if the interest rate increases to 8%.
+
+We calculate the new present values using the increased interest rate of 8%.
+
+**Present value of assets**
+
+$$
+V_A(0.08)=\frac{2000000}{1.08}+\frac{14000000}{(1.08)^2}
+$$
+
+$$
+V_A(0.08)=13854595.34
+$$
+
+**Present value of liabilities**
+
+$$
+V_L(0.08)=\frac{9000000}{(1.08)^3}+\frac{9000000}{(1.08)^4}
+$$
+
+$$
+V_L(0.08)=13759758.84
+$$
+
+The new net financial position is:
+
+$$
+V(0.08)=V_A(0.08)-V_L(0.08)
+$$
+
+Using unrounded values:
+
+$$
+V(0.08)=94836.49
+$$
+
+This shows that the company has an approximate profit of **£94,836.49** following the increase in interest rate. 
 
 ## Spreadsheet
