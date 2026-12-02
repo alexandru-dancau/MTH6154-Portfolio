@@ -65,7 +65,7 @@ $$
 Where:
 
 - $\epsilon$ is the change in interest rate.
-- $-\nu\epsilon$ is the first-order correction (effective duration).
+- $\nu\epsilon$ is the first-order correction (effective duration).
 - $\frac{1}{2}c\epsilon^2$ is the second-order correction (convexity).
 
 
