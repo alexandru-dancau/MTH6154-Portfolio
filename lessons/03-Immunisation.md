@@ -89,7 +89,9 @@ $$
 c=\frac{1}{(1+r/n)^2}\frac{\sum_{i=1}^{m}t_i(t_i+1/n)C_iD(t_i)}{\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-#### Reddington I
+#### Reddington Immunisation 
+
+
 
 
 
