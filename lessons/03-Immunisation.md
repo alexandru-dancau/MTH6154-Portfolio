@@ -519,6 +519,7 @@ $$
 
 #### (b) Approximately estimate the durations of the assets and liabilities and determine whether first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
+Duration is the weighted average of payement times, we know that for assets duration must lie between 1 and 2 because payement is received in year 1 and 2. For liabilities we know durations must lie between 3 and 4 as thats when the outgoing payements are. 
 
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
