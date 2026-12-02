@@ -519,8 +519,7 @@ $$
 
 #### (b) Approximately estimate the durations of the assets and liabilities and determine whether first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
-Duration is the weighted average of payement times, we know that for assets duration must lie between 1 and 2 because payement is received in year 1 and 2. For liabilities we know durations must lie between 3 and 4 as thats when the outgoing payements are. 
-
+Duration is the weighted average of payement times and indicates how sensitive PV is to changes in interest rates. The Duration of assets lies between years 1 and 2, while the liabilities between 3 and 4. Since their durations are unequal, first order immunisation is not achieved. Therefore the longer duration of the liabilities (3-4 years) means their PV falls more than that of the assets when interest rates rises, creating a positive net profit for the company. A decrease would have the opposite effect.  
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
 
