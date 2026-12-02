@@ -36,8 +36,7 @@ $$
 {\sum_{i=1}^{m}C_iD(t_i)}
 $$
 
-**Duration** is the average time it takes to receive future cash flows, weighted by their present values. It's measured in years, and lies between the first and last payment dates. A longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. $w_i=C_iD(t_i)$,
-
+**Duration** is the average time it takes to receive future cash flows measured in years, weighted by their present values. Their respective weights are given by $w_i=C_iD(t_i)$, which explains the present values of each payment. Since weights are positive the duration lies between the first and last payment dates. The relationship between the effective duration $nu$ and duration $tau$ are essentially the same thing when continuously compounded $tau$=$nu$, this can change for different compounding: Annual $\nu=\frac{\tau}{1+r}$, $n$ times per year $\nu=\frac{\tau}{1+r/n}$. Therefore a longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. 
 
 The relationship between **duration and effective duration** 
 
