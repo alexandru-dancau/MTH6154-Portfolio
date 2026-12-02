@@ -95,8 +95,6 @@ $$
 
 To achieve Redington Immunisation three conditions must hold: 
 
-To achieve Redington immunisation, three conditions must be satisfied:
-
 | Condition | Formula | Description |
 |---|---|---|
 | Zero-order immunisation | $V_A(r_0)=V_L(r_0)$ | The present value of assets must equal the present value of liabilities at the current interest rate. |
