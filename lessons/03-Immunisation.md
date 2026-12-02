@@ -109,7 +109,7 @@ The final takeaway is that Redington immunisation only protects a financial posi
 
 A Formula 1 team is planning to build a new wind tunnel to improve the aerodynamic performance of its racing cars. The team has a contractual obligation to pay £10 million in six years' time for the facility.
 
-To protect its financial position against interest rate fluctuations, the team invests in two zero-coupon bonds:
+To protect its financial position against interest rate fluctuations, the team invests in two **zero-coupon bonds** (asset that pays a fixed amount at maturity without making any intermediate interest payments):
 
 | Asset | Maturity | Payment at maturity |
 |---|---|---|
