@@ -48,7 +48,19 @@ $$\nu=\frac{\tau}{1+r/n}$$
 
 Therefore a longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. 
 
-### Convexity 
+### Convexity: the second order correction 
+
+The main takeaway is that convexity improves our approximation of how present value changes with interest rates, because it captures the curvature (changes in slope) that duration alone misses, since duration only gives a linear approximation.
+
+$$
+c=\frac{V''(r)}{V(r)}
+$$
+
+
+
+
+
+
 
 ## My Example 
 
