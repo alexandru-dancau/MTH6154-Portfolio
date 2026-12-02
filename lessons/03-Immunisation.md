@@ -116,7 +116,10 @@ To protect its financial position against interest rate fluctuations, the team i
 | Bond A | 3 years | $X$ |
 | Bond B | 10 years | $Y$ |
 
-Assuming an interest rate of 4% per annum, compounded continuously: 1. Calculate the present value and duration of the liability.
+Assuming an interest rate of 4% per annum, compounded continuously: 
+
+1. Calculate the present value and duration of the liability.
+
 2. Determine the values of $X$ and $Y$ required to achieve zero-order and first-order immunisation.
 
 3. Calculate the convexity of the assets and liability to determine whether Redington immunisation is achieved.
