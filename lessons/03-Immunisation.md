@@ -384,7 +384,7 @@ $$
 V(0.04)=1366.58
 $$
 
-Therefore, the present value is **£1,366.58**.
+Therefore, the present value is **£1,370**.
 
 **Duration**
 
@@ -409,7 +409,7 @@ Therefore, the duration is approximately **2.32 years**.
 Under continuous compounding, duration and effective duration are equal.
 
 $$
-\nu=\tau\approx2.3245
+\nu=\tau=2.32(2dp)
 $$
 
 **Convexity**
@@ -431,8 +431,6 @@ $$
 
 #### (b) A liability that requires you to pay £1,500 at the end of years 3 and 4.
 
-We treat the liability payments as positive amounts when calculating the present value of the liability.
-
 **Present Value**
 
 $$
@@ -444,7 +442,7 @@ V_L(0.04)=2608.60
 $$
 
 Therefore, the present value of the liability is 
-**£2,608.60**.
+**£2,610**.
 
 **Duration**
 
@@ -485,7 +483,7 @@ Suppose that a company has assets that pay £2 million in one year's time and £
 | 3 | £0 | £9,000,000 |
 | 4 | £0 | £9,000,000 |
 
-#### (a) Verify that the present values of the assets and liabilities are equal to three significant figures.
+#### (a) Verify that the present values of the assets and liabilities of the company are equal to three significant figures.
 
 Assuming annual compounding, the discount factor is:
 
@@ -513,50 +511,15 @@ $$
 V_L(0.0754)=13,965,747.74
 $$
 
-To three significant figures, both present values are 
-equal to £14.0 million.
+To 3sf, both assets and liabilities present values are equal (zero-order immunisation) to £14.0 million.
 
 $$
 V_A(r_0)=V_L(r_0)
 $$
 
-Therefore, zero-order immunisation is approximately achieved.
+#### (b) Approximately estimate the durations of the assets and liabilities and determine whether first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
-#### (b) Estimate the durations of the assets and liabilities and determine whether first-order immunisation is achieved.
 
-**Duration of assets**
-
-$$
-\tau_A=\frac{\frac{1(2000000)}{1.0754}+\frac{2(14000000)}{(1.0754)^2}}{13965419.15}
-$$
-
-$$
-\tau_A=1.8668
-$$
-
-**Duration of liabilities**
-
-$$
-\tau_L=\frac{\frac{3(9000000)}{(1.0754)^3}+\frac{4(9000000)}{(1.0754)^4}}{13965747.74}
-$$
-
-$$
-\tau_L=3.4818
-$$
-
-Since the durations are not equal:
-
-$$
-\tau_A\neq\tau_L
-$$
-
-First-order immunisation is not achieved.
-
-The liabilities have a longer duration than the assets, meaning their present value is relatively more sensitive to changes in interest rates.
-
-If interest rates increase slightly, the present value of the liabilities falls by more than the present value of the assets, improving the company's net financial position.
-
-However, if interest rates decrease slightly, the present value of the liabilities increases by more than that of the assets, worsening the company's net financial position.
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
 
