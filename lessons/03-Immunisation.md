@@ -107,6 +107,22 @@ The final takeaway is that Redington immunisation only protects a financial posi
 
 ## My Example 
 
+A Formula 1 team is planning to build a new wind tunnel to improve the aerodynamic performance of its racing cars. The team has a contractual obligation to pay £10 million in six years' time for the facility.
+
+To protect its financial position against interest rate fluctuations, the team invests in two zero-coupon bonds:
+
+| Asset | Maturity | Payment at maturity |
+|---|---|---|
+| Bond A | 3 years | $X$ |
+| Bond B | 10 years | $Y$ |
+
+Assuming an interest rate of 4% per annum, compounded continuously: 1. Calculate the present value and duration of the liability.
+2. Determine the values of $X$ and $Y$ required to achieve zero-order and first-order immunisation.
+
+3. Calculate the convexity of the assets and liability to determine whether Redington immunisation is achieved.
+
+4. Calculate the team's net financial position (PV of assets minus PV of liabilities) if the interest rate increases to 5% or decreases to 3%, keeping the bond payments fixed. Comment on your results.
+
 
 
 
