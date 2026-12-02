@@ -101,6 +101,8 @@ To achieve Redington Immunisation three conditions must hold:
 | First-order immunisation | $\nu_A=\nu_L$ | The effective durations (or equv, the durations) of assets and liabilities must be equal, so they have the same sensitivity to small changes in interest rates. |
 | Convexity condition | $c_A\geq c_L$ | The convexity of assets must be greater than or equal to that of liabilities, providing second-order protection against interest rate changes. |
 
+Once all three conditions are met the net present value following a small change in interest rate can be approximated by: $V(r_0+\epsilon)\approx\frac{1}{2}V_A(r_0)(c_A-c_L)\epsilon^2$
+
 
 
 
