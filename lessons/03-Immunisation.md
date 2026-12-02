@@ -44,7 +44,7 @@ $$\nu=\frac{\tau}{1+r}$$
 
 - $n$ times per year 
 
-$$\nu=\frac{\tau}{1+r/n}$$. 
+$$\nu=\frac{\tau}{1+r/n}$$ 
 
 Therefore a longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. 
 
