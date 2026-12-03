@@ -69,6 +69,17 @@ $$
 + $P_0$ = Issue price 
 + $r$ = Bond yield (annual effective interest rate (IRR))
 
+### Term Structure of Interest Rates
+
+In reality, a 4 year deposit and a 15 year deposit may earn different rates; this relationship between interest rates and maturity is known as the **term structure**, which is influenced by the supply and demand for loans across different maturities.
+
+- #### Spot Rates
+
+
+
+
+
+
 ## My Example 
 
 ## Solved Exercises 
