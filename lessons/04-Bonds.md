@@ -87,7 +87,7 @@ $$
 
 #### Forward Rates 
 
-A forward rate $f_{n_1,n_2}$ is the fair (no-arbitrage) interest rate for borrowing or lending between future times $n_1$ to $n_2, determined entirely by todays spot rates. 
+A forward rate $f_{n_1,n_2}$ is the fair (no-arbitrage) interest rate for borrowing or lending from times $n_1$ to $n_2$, determined entirely by today's spot rates. 
 
 $$
 f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1
