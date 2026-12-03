@@ -22,6 +22,14 @@ Bonds are classified as **fixed income securities** because their cashflows are 
 
 ### Present Value of a bond 
 
+The present value of a bond is calculated by the total discounted value of its future coupon payments and redemption payment.
+
+$$
+PV=\sum_{i=1}^{n}C_i\,D(T_i)+RP\,D(T_n)
+$$
+
+
+
 
 
 
