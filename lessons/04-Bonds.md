@@ -22,9 +22,17 @@ Bonds are classified as **fixed income securities** because their cashflows are 
 
 ### Present Value of a bond 
 
-The present value of a bond is calculated by the total discounted value of its future coupon payments and redemption payment.
+The present value of a bond is the sum of the total discounted value of its future coupon payments and redemption payment.
 
 $$PV=\sum_{i=1}^{n}C_iD(T_i)+RP D(T_n)$$
+
+- $C_i$ = Coupon payment at time $T_i$.
+- $D(T_i)$ = Discount factor for time $T_i$.
+- $P$ = Face value of the bond.
+- $R$ = Redemption factor.
+- $T_n$ = Maturity of the bond.
+- $n$ = Total number of coupon payments.
+
 
 This is the general formula for the present value of bonds which is built directly from Week 2, given that bond pay coupons $C_1,...,C_n$ at times $T_1,...,T_n$. 
 
