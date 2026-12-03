@@ -81,6 +81,9 @@ $$
 s_T=(1+r_T T)^{\frac{1}{T}}-1
 $$
 
++$s_T$ = Annual effective spot rate for maturity $T$.
++$r_T$ = Quoted simple annualised interest rate for maturity $T$.
++$T$ = Time to maturity, measured in years.
 
 ## My Example 
 
