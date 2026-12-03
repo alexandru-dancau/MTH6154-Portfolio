@@ -97,9 +97,11 @@ $$
 + $s_{n_1}$ = Spot rate for maturity $n_1$.
 + $s_{n_2}$ = Spot rate for maturity $n_2$.
 
-To lock in this rate, two parties enter a contract known as a **Forward Rate Agreement (FRA)**, which obliges a party to deposit or borrow an amount $P$ at time $n_1$, at an effective interest rate $f$. At expiry (time $n_2$) this amount will have grown to $P(1+f)^{n_2-n_1}$. Furthermore, under the no-arbitrage principle, investing over consecutive periods must produce the same accumulated value as investing over the entire period at its corresponding forward rate. This is called **Chaining Forward Rates** which means that if your depositing money from year 1 to 3 and then reinvesting it from year 2 to year 3 this must produce the same final balance as a single deposit from year 1 to 3, at fair forward rate given by formula.
+To lock in this rate, two parties enter a contract known as a **Forward Rate Agreement (FRA)**, which obliges a party to deposit or borrow an amount $P$ at time $n_1$, at an effective interest rate $f$. At expiry (time $n_2$) this amount will have grown to $P(1+f)^{n_2-n_1}$. Furthermore, under the no-arbitrage principle, investing over consecutive periods must produce the same accumulated value as investing over the entire period at its corresponding forward rate. This is called **Chaining Forward Rates** which means that if you deposit money from year 1 to 2 and then reinvesting it from year 2 to year 3 this must produce the same final balance as a single deposit from year 1 to 3, at the fair forward rates given by the formula.
 
 $$(1+f_{n_1,n_2})^{n_2-n_1}(1+f_{n_2,n_3})^{n_3-n_2}=(1+f_{n_1,n_3})^{n_3-n_1}$$
+
+
 
 ## My Example 
 
