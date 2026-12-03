@@ -26,6 +26,7 @@ The present value of a bond is calculated by the total discounted value of its f
 
 $$PV=\sum_{i=1}^{n}C_iD(T_i)+RP D(T_n)$$
 
+This is the general formula for the present value of bonds which is built directly from Week 2, given that bond pay coupons $C_1,...,C_n$ at times $T_1,...,T_n$. 
 
 
 
