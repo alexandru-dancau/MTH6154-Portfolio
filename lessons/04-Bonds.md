@@ -141,6 +141,29 @@ $$PV=10,185.98 \quad \text{(2 d.p.)}$$
 
 Therefore, the no-arbitrage price of the bond is **£10,185.98**.
 
+2) Since the issue price (£9,900) is lower than the no-arbitrage price (£10,185.98), the bond is undervalued and an arbitrage opportunity exists.
+
+An investor could exploit this mispricing by:
+
+- Taking out a one-year loan of $\frac{500}{1.04}$, which requires a repayment of £500 in year 1.
+- Taking out a two-year loan of $\frac{10,700}{(1.05)^2}$, which requires a repayment of £10,700 in year 2.
+- Using £9,900 of the borrowed money to purchase the bond.
+
+The future payments received from the bond exactly cover the loan repayments.
+
+| Year | Bond Cash Flow (£) | Loan Cash Flow (£) | Net Cash Flow (£) |
+| :---: | ---: | ---: | ---: |
+| 0 | -9,900 | +10,185.98 | +285.98 |
+| 1 | +500 | -500 | 0 |
+| 2 | +10,700 | -10,700 | 0 |
+
+The investor makes an immediate risk-free profit of:
+
+$$
+10,185.98-9,900=285.98
+$$
+
+Therefore, the investor can make a **risk-free profit of £285.98** without committing any of their own money.
 
 
 ## Solved Exercises 
