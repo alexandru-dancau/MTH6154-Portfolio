@@ -46,7 +46,7 @@ To explain how a bond is fairly priced we begin with the **no-arbitrage principl
 | **Frictionless market** | A market where participants can freely create, buy and sell assets without restrictions or costs.|
 | **Law of one price** | Under the no-arbitrage assumption, financial instruments generating identical cash flows must have the same current price.|
 
-By the law of one price under no-arbitrage, the **fair price of a bond** is equal to the present value of its future cash flows.
+By the law of one price under no-arbitrage, the **fair price of a bond** is equal to the present value of its future cash flows. Which also implies the fact that NPV is equal to 0.
 
 $$
 P_0=PV
