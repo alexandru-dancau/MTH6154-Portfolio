@@ -204,6 +204,9 @@ Therefore, the forward rate is **6.01% (2 d.p.)**.
 
 This represents the fair annual effective interest rate that can be agreed today for borrowing or lending money between year 1 and year 2.
 
+```math
+r>5\%>4\%
+```
 
 ## Solved Exercises 
 
