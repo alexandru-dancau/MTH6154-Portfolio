@@ -75,10 +75,11 @@ In reality, a 4 year deposit and a 15 year deposit may earn different rates; thi
 
 #### Spot Rates
 
+The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specificed future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities. 
 
-
-
-
+$$
+s_T=(1+r_T T)^{\frac{1}{T}}-1
+$$
 
 
 ## My Example 
