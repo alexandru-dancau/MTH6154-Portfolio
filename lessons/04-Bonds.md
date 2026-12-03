@@ -6,6 +6,8 @@
 
 ### Introduction to Bonds
 
+Bonds are classified as **fixed income securities** because their cashflows are typically predetermined. In contrast variable income securities are things such as equity shares, foreign exchange (FX), and commodities. The following table outlines the key characteristics of a bond.
+
 | Key Term | Definition|
 | --- | --- |
 | **Issue price** | The amount an investor pays to purchase a bond when it is first issued.|
@@ -17,6 +19,8 @@
 | **Zero-coupon bond** | A bond that makes no coupon payments and only pays its redemption value at maturity. |
 | **Fixed-income security** | A financial instrument with predetermined cash flows.|
 | **Coupon payment** | A regular interest payment made to the investor.|
+
+#### Present Value
 
 
 ## My Example 
