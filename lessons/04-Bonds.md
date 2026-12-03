@@ -115,8 +115,7 @@ The annual effective spot rates are $s_1$ = 4% and $s_2$ = 5%. Assume a friction
 
 **4)** Calculate the forward rate $f_{1,2}$ and explain its financial meaning.
 
-1).  
-First, calculate the annual coupon payment:
+1). First, calculate the annual coupon payment:
 
 $$C=10,000\times 0.05=500$$
 
