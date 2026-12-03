@@ -115,7 +115,9 @@ The annual effective spot rates are $s_1$ = 4% and $s_2$ = 5%. Assume a friction
 
 **4)** Calculate the forward rate $f_{1,2}$ and explain its financial meaning.
 
-1). First, calculate the annual coupon payment:
+#### Question 1)
+
+First, calculate the annual coupon payment:
 
 $$C=10,000\times 0.05=500$$
 
@@ -141,7 +143,8 @@ $$PV=10,185.98 \quad \text{(2 d.p.)}$$
 
 Therefore, the no-arbitrage price of the bond is **£10,185.98**.
 
-2) Since the issue price (£9,900) is lower than the no-arbitrage price (£10,185.98), the bond is undervalued and an arbitrage opportunity exists.
+#### Question 2) 
+Since the issue price (£9,900) is lower than the no-arbitrage price (£10,185.98), the bond is undervalued and an arbitrage opportunity exists.
 
 An investor could exploit this mispricing by:
 
@@ -164,6 +167,42 @@ $$
 $$
 
 Therefore, the investor can make a **risk-free profit of £285.98** without committing any of their own money.
+
+#### Question 3)
+
+The bond yield is the interest rate $r$ that satisfies:
+
+$$9,900=\frac{500}{1+r}+\frac{10,700}{(1+r)^2}$$
+
+Without solving for $r$ exactly, we can calculate the present value of the bond using the highest spot rate of 5%.
+
+$$PV(0.05)=\frac{500}{1.05}+\frac{10,700}{(1.05)^2}$$
+
+$$PV(0.05)=10,181.41 \quad \text{(2 d.p.)}$$
+
+Since the present value of £10,181.41 is greater than the issue price of £9,900, a higher interest rate is required to reduce the present value to the issue price.
+
+Therefore:
+
+$$r>5\%>4\%$$
+
+The bond yield is greater than both spot rates, indicating that the bond is undervalued relative to the market rates. This supports the arbitrage opportunity identified in Solution 2.
+
+#### Question 4)
+
+Using the forward rate formula:
+
+$$f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1$$
+
+Substituting the given spot rates:
+
+$$f_{1,2}=\frac{(1.05)^2}{1.04}-1$$
+
+$$f_{1,2}=0.060096 \quad \text{(6 d.p.)}$$
+
+Therefore, the forward rate is **6.01% (2 d.p.)**.
+
+This represents the fair annual effective interest rate that can be agreed today for borrowing or lending money between year 1 and year 2.
 
 
 ## Solved Exercises 
