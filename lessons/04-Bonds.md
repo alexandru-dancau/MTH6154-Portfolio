@@ -41,7 +41,7 @@ To explain how a bond is fairly priced we begin with the **no-arbitrage principl
 
 | Key Term | Definition |
 | :--- | :--- |
-| **Arbitrage opportunity** | A portfolio requiring zero initial net investment ($P(0)=0$), whose future value satisfies $P(T)\geq 0$ under all outcomes and $P(T)>0$ under at least one outcome. So it an investment must guruantee a risk-free profit|
+| **Arbitrage opportunity** | A portfolio requiring zero initial net investment ($P(0)=0$), whose future value satisfies $P(T)\geq 0$ under all outcomes and $P(T)>0$ under at least one outcome. This means there is an opportunity to make a profit without any risk.|
 | **No-arbitrage principle** | The assumption that no arbitrage opportunities exist in a financial market.|
 | **Frictionless market** | A market where participants can freely create, buy and sell assets without restrictions or costs.|
 | **Law of one price** | Under the no-arbitrage assumption, financial instruments generating identical cash flows must have the same current price.|
