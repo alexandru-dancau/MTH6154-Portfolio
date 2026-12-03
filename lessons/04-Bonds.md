@@ -233,6 +233,24 @@ Suppose that the no-arbitrage price of 1,000 zero-coupon bonds each with maturit
 
 a) The spot rates $s_1$ and $s_2$
 
+#### Solution part a
+
+We first need to calculate the price of a single unit zero-coupon bond by dividing the total prices by 1,000.
+
+$$V_1=\frac{931}{1000}=0.931$$
+
+$$V_3=\frac{785}{1000}=0.785$$
+
+Since the price of a unit zero-coupon bond is equal to its corresponding discount factor, we can calculate the spot rates using:
+
+$$s_T=V_T^{-\frac{1}{T}}-1$$
+
+For the 1-year spot rate: $s_1=0.931^{-1}-1=0.0741$
+
+For the 3-year spot rate: $s_3=0.785^{-\frac{1}{3}}-1=0.0840$
+
+Therefore, the 1-year spot rate is **7.41%** and the 3-year spot rate is **8.40%** (2 d.p.).
+
 b) The 2-year forward rate $f_{1,3}$
 
 ## Spreadsheet
