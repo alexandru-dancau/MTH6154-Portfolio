@@ -75,7 +75,7 @@ In reality, a 4 year deposit and a 15 year deposit may earn different rates; thi
 
 #### Spot Rates
 
-The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specificed future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities. 
+The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specificed future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities $T$ (usually upward sloping). 
 
 $$
 s_T=(1+r_T T)^{\frac{1}{T}}-1
@@ -84,6 +84,10 @@ $$
 + $s_T$ = Annual effective spot rate for maturity $T$.
 + $r_T$ = Quoted simple annualised interest rate for maturity $T$.
 + $T$ = Time to maturity, measured in years.
+
+#### Forward Rates 
+
+A forward rate is a fair interest rate (no-arbitrage) $f_n1,n2$ from $n1$ to $n$ which is fixed entirley by todays spot rate. 
 
 ## My Example 
 
