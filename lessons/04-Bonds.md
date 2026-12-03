@@ -97,7 +97,7 @@ $$
 + $s_{n_1}$ = Spot rate for maturity $n_1$.
 + $s_{n_2}$ = Spot rate for maturity $n_2$.
 
-To lock in this rate, two parties enter a contract known as a **Forward Rate Agreement (FRA)**, which obliges a party to deposit or borrow an amount $P$ at time $n_1$, at an effective interest rate $f$. At expiry, time $n_2$ this amount will have grown to $P(1+f)^{n_2-n_1}$.
+To lock in this rate, two parties enter a contract known as a **Forward Rate Agreement (FRA)**, which obliges a party to deposit or borrow an amount $P$ at time $n_1$, at an effective interest rate $f$. At expiry (time $n_2$) this amount will have grown to $P(1+f)^{n_2-n_1}$.
 
 
 ## My Example 
