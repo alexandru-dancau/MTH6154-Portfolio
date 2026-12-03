@@ -225,6 +225,7 @@ C = 200{,}000 \times \frac{0.06}{2} = 6{,}000
 | Cash flow | £6,000 | £6,000 | £6,000 | £6,000 | £6,000 | **£206,000** |
 
 Since the bond is redeemable at par (R=1), the investor receives both the face value and the final coupon payment at maturity. Therefore, the cash-flow stream is:
+
 $$(6000, 6000, 6000, 6000, 6000, 206000)$$.
 
 ### Exercise 6 
