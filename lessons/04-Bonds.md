@@ -87,7 +87,16 @@ $$
 
 #### Forward Rates 
 
-A forward rate is a fair interest rate (no-arbitrage) $f_{n_1,n_2}$ from $n1$ to $n$ which is fixed entirley by todays spot rate. 
+A forward rate $f_{n_1,n_2}$ is the fair (no-arbitrage) interest rate for borrowing or lending between future times $n_1$ to $n_2, determined entirely by todays spot rates. 
+
+$$
+f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1
+$$
+
++ $f_{n_1,n_2}$ = Annual effective forward rate between times $n_1$ and $n_2$.
++ $s_{n_1}$ = Spot rate for maturity $n_1$.
++ $s_{n_2}$ = Spot rate for maturity $n_2$.
+
 
 ## My Example 
 
