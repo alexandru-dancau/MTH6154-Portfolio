@@ -47,9 +47,17 @@ To explain how a bond is fairly priced we begin with the **no-arbitrage principl
 | **Law of one price** | Under the no-arbitrage assumption, financial instruments generating identical cash flows must have the same current price.|
 | **Replicating portfolios** | Portfolios that generate identical cash-flow streams.|
 
+By the law of one price, the **fair price of a bond** is equal to the present value of its future cash flows.
 
+$$
+P_0=PV
+$$
 
+Furthermore, the price of a unit zero-coupon bond (a bond paying £1 at maturity) equals its corresponding discount factor:
 
+$$
+V_T=D(T)
+$$
 
 
 
