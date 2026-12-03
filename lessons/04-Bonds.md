@@ -188,6 +188,7 @@ Therefore:
 r>5\%>4\%
 ```
 
+
 The bond yield is greater than both spot rates, indicating that the bond is undervalued relative to the market rates. This supports the arbitrage opportunity identified in Solution 2.
 
 #### Question 4)
