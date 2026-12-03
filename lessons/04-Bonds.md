@@ -4,10 +4,18 @@
 
 ## Summary 
 
-### Introduction to Bonds terminologies
+### Introduction to Bonds
 
 | Key Term | Definition |
 | --- | --- |
+| **Issue price** | The amount an investor pays to purchase a bond when it is first issued. |
+| **Face value (Principal)** | The reference amount used to calculate the final redemption payement and also coupons. |
+| **Expiry** (or maturity) | This is the date of the last coupon and/or redemption payment made to an investor |
+| **Coupon frequency** | The number of coupon payments made per year. |
+| **Coupon rate** | The annual coupon amount expressed as a percentage of the face value. |
+| **Redemption value** | The agreed value repaid to the bondholder at expiry. Normally follows the formula R × Face Value, Where R can take many values depending on the type of bond (R=1,R<1,R>1).|
+| **Zero-coupon bond** | A bond that makes no coupon payments and only pays its redemption value at maturity. |
+| **Fixed-income security** | A financial instrument with predetermined cash flows. |
 
 ## My Example 
 
