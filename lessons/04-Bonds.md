@@ -224,8 +224,8 @@ C = 200{,}000 \times \frac{0.06}{2} = 6{,}000
 |---|---|---|---|---|---|---|
 | Cash flow | £6,000 | £6,000 | £6,000 | £6,000 | £6,000 | **£206,000** |
 
-Since the bond is redeemable at par (R=1), the investor receives both the face value and the final coupon payment at maturity. 
-Therefore, the cash-flow stream is $(6000, 6000, 6000, 6000, 6000, 206000)$.
+Since the bond is redeemable at par (R=1), the investor receives both the face value and the final coupon payment at maturity. Therefore, the cash-flow stream is:
+$$(6000, 6000, 6000, 6000, 6000, 206000)$$.
 
 ### Exercise 6 
 Suppose that the no-arbitrage price of 1,000 zero-coupon bonds each with maturity 1 year is £931 and that the no-arbitrage price of 1,000 zero-coupon bonds each with maturity 3 years is £785. Calculate:
