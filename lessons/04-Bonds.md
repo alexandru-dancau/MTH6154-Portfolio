@@ -218,6 +218,8 @@ Since the 6% is accumulated semi annually we will have interest of $\frac{0.06}{
 ```math
 C = 200{,}000 \times \frac{0.06}{2} = 6{,}000
 ```
+<br>
+
 | Time (years) | 0.5 | 1 | 1.5 | 2 | 2.5 | 3 |
 |---|---:|---:|---:|---:|---:|---:|
 | Cash flow | £6,000 | £6,000 | £6,000 | £6,000 | £6,000 | **£206,000** |
