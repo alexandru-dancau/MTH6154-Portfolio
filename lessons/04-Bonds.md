@@ -66,7 +66,7 @@ $$
 P_0=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{T_i}}+\frac{RP}{(1+r)^{T_n}}
 $$
 
-+ $P_0$
++ $P_0$ = Issue price 
 + $r$ = Bond yield (annual effective interest rate (IRR))
 
 ## My Example 
