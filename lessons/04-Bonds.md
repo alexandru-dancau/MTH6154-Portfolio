@@ -58,6 +58,10 @@ $$
 V_T=D(T)
 $$
 
+### Bond yield 
+
+#### Bond yield: 
+is the IRR of buying the bond at its issue price. 
 
 
 ## My Example 
