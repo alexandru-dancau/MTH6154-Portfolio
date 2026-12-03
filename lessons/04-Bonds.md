@@ -115,6 +115,34 @@ The annual effective spot rates are $s_1$ = 4% and $s_2$ = 5%. Assume a friction
 
 **4)** Calculate the forward rate $f_{1,2}$ and explain its financial meaning.
 
+1).  
+First, calculate the annual coupon payment:
+
+$$C=10,000\times 0.05=500$$
+
+The redemption payment is:
+
+$$RP=1.02\times 10,000=10,200$$
+
+Therefore, the cash-flow stream from the investor's perspective is:
+
+| Time (Years) | Cash Flow (£) |
+| :---: | ---: |
+| 0 | -9,900 |
+| 1 | +500 |
+| 2 | +10,700 |
+
+The final payment includes both the redemption payment and the final coupon.
+
+Using the given spot rates, the no-arbitrage price is calculated by discounting each future payment using its corresponding spot rate:
+
+$$PV=\frac{500}{1.04}+\frac{10,700}{(1.05)^2}$$
+
+$$PV=10,185.98 \quad \text{(2 d.p.)}$$
+
+Therefore, the no-arbitrage price of the bond is **£10,185.98**.
+
+
 
 ## Solved Exercises 
 
