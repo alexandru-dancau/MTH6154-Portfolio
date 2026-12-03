@@ -13,7 +13,7 @@
 | **Expiry** (or maturity) | This is the date of the last coupon and/or redemption payment made to an investor |
 | **Coupon frequency** | The number of coupon payments made per year.|
 | **Coupon rate** | The annual coupon amount expressed as a percentage of the face value.|
-| **Redemption value** | The agreed value repaid to the bondholder at expiry. Calculated as the formula **R × Face Value**, Where R can take many values depending on the type of bond $(R=1,R<1,R>1)$.|
+| **Redemption value** | The agreed value repaid to the bondholder at expiry. Calculated as the formula **R × Face Value**, where R $(R=1 (at par),R<1 (below par),R>1 (above par))$.|
 | **Zero-coupon bond** | A bond that makes no coupon payments and only pays its redemption value at maturity. |
 | **Fixed-income security** | A financial instrument with predetermined cash flows.|
 | **Coupon payment** | A regular interest payment made to the investor.|
