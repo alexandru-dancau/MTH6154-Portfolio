@@ -87,7 +87,7 @@ $$
 
 #### Forward Rates 
 
-A forward rate is a fair interest rate (no-arbitrage) $f_n1n2$ from $n1$ to $n$ which is fixed entirley by todays spot rate. 
+A forward rate is a fair interest rate (no-arbitrage) $f_{n_1,n_2}$ from $n1$ to $n$ which is fixed entirley by todays spot rate. 
 
 ## My Example 
 
