@@ -184,7 +184,9 @@ Since the present value of £10,181.41 is greater than the issue price of £9,90
 
 Therefore:
 
-$$r>5\%>4\%$$
+```math
+r>5\%>4\%
+```
 
 The bond yield is greater than both spot rates, indicating that the bond is undervalued relative to the market rates. This supports the arbitrage opportunity identified in Solution 2.
 
@@ -204,9 +206,6 @@ Therefore, the forward rate is **6.01% (2 d.p.)**.
 
 This represents the fair annual effective interest rate that can be agreed today for borrowing or lending money between year 1 and year 2.
 
-```math
-r>5\%>4\%
-```
 
 ## Solved Exercises 
 
