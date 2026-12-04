@@ -26,29 +26,29 @@ Varying interest rates model allows for interest rates to change year on year. S
 
 **Growth of a single deposit**
 
-Since now we have varying interest rate each year our calculations will be different, suppose an initial amount $P$ is being deposited at time zero. The rate $R_i$ is the random interest rate applicable from years $i$ to $i+1$. The growth factor after $n$ years is given by:
+Since interest rates can now vary each year, our calculations will be different. Suppose an initial amount $P$ is being deposited at time zero. Let rate $R_i$ be the random interest rate applicable between time $i$ to $i+1$. The growth factor after $n$ years is given by: 
 
 $$
 S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
 $$
 
-Therefore the accumulated value of of a deposit $P$ after $n$ years is : 
+Therefore the accumulated value of a deposit $P$ after $n$ years is: 
 
 $$
 PS_n=P\prod_{i=0}^{n-1}(1+R_i)
 $$
 
-The mean (expected) accumulated value of $PS_n$ and variance satisfies the equations:
+The mean (expected) accumulated value of $PS_n$ and variance satisfy the equations:
 
 $$E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])$$
 
-> This assumes that the interest rate is indepenent
+> This assumes that the interest rates are mutually independent
 
 $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
-> If the variance of the interest rates is zero, the accumulated value is deterministic. As the variance of the interest rates increases, so does the variance of the accumulated value.
+> If the variance of the interest rates is zero, the accumulated value is deterministic. Holding the mean interest rate constant, as the variance of the interest rates increases, so does the variance of the accumulated value.
 
-However if interest rates R_i are also iddentically distrbuted with common mean $\mu$ and variance $\sigma^2$ then we can write the formulas as:
+However if interest rates $R_i$ are also identically distributed with common mean $\mu$ and variance $\sigma^2$ then we can write the formulas as:
 
 $$E[PS_n]=P\prod_{i=0}^{n-1}(1+\mu)=P(1+\mu)^n$$
 
