@@ -65,6 +65,7 @@ If I deposit $P$ at the start of every year then the investment satisfies the re
 ### Log-Normal Interest Rates 
 
 Y (continous random variable) is log-normally distributed written as $Y\sim\text{LogNormal}(\mu,\sigma^2)$, if 
+
 $$
 \ln Y\sim\mathcal{N}(\mu,\sigma^2)
 $$
