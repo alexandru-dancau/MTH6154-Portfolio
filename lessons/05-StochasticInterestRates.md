@@ -10,6 +10,11 @@ The first model consists of a single random interest rate $R$ that applies to th
 
 $$ {E}[P(1+R)^n]=P{E}[(1+R)^n] $$
 
+Note that using the expected interest rate to calculate the accumulated value is not generally the same as calculating the expected accumulated value, as shown by Jensen's inequality:
+
+$$
+PE[(1+R)^n]\geq P(1+E[R])^n
+$$
 
 
 
