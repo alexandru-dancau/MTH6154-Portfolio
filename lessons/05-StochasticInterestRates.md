@@ -6,7 +6,10 @@
 
 ### Fixed Random Rate
 
-The first model consists of a single random interest rate R that applies to the whole term. If a deposit P earns a single random rate R for n years, its value will be $P(1+R)^n$
+The first model consists of a single random interest rate R that applies to the whole term. If a deposit P earns a single random rate R for n years, its value will be $P(1+R)^n$. The important distinction is that R remains constant throught the investment period but random initially. From this we can say that the expected accumulated value will be: 
+
+$$ {E}[P(1+R)^n]=P\mathbb{E}[(1+R)^n] $$
+
 
 
 ## My Example 
