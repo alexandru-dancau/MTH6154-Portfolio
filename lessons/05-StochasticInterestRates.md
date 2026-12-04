@@ -70,7 +70,7 @@ $$
 \ln Y\sim\mathcal{N}(\mu,\sigma^2)
 $$
 
->+ The important property is that Y is always positive, since the exponential function cant be negative, in addition this makes the distribution useful in modelling stock prices.
+>+ An important property is that Y is always positive, since the exponential function is strictly positive, in addition this makes the distribution useful in modelling stock prices.
 
 In the previous sections, we calculated the expectation and variance of the accumulated value without necessarily knowing its entire distribution. The advantage of log-normal is that we can determine the distribution of the growth factor itself. Firstly, we assume that the annual growth factors $1+R_i$ are i.i.d. log-normal random variables.
 
@@ -92,7 +92,7 @@ $$
 P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)
 $$
 
-where $\Phi$ is the cumulative distribution function of the standard normal distribution; Also, $x>0$ (assuming $\sigma>0$).
+where $\Phi$ is the cumulative distribution function of the standard normal distribution, with $x>0$ and $\sigma>0$.
 
 This allows us to calculate the probability of an investment reaching a particular target value.
 
