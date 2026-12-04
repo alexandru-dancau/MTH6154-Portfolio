@@ -62,7 +62,7 @@ If I deposit $P$ at the start of every year then the investment satisfies the re
 + $P_{n-1}$ = Deposit made at time n-1..
 + $R_{n-1}$ = Interest rate applicable over that year.
 
-## Log-Normal Interest Rates 
+### Log-Normal Interest Rates 
 
 
 
