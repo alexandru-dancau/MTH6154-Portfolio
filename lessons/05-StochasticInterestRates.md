@@ -32,10 +32,16 @@ $$
 S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
 $$
 
-Therefore calculating mean and variance of the accumulated value of $PS_n$: 
+Therefore the accumulated value of of a deposit $P$ after $n$ years is : 
 
 $$
 PS_n=P\prod_{i=0}^{n-1}(1+R_i)
+$$
+
+The mean (expected) accumulated value of $PS_n$ and variance satisfies the equations:
+
+$$
+E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])
 $$
 
 
