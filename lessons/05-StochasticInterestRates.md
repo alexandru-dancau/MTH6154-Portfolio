@@ -44,6 +44,7 @@ $$
 E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])
 $$
 
+> This assumes that the interest rate is indepenent
 
 
 
