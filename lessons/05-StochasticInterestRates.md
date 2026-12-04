@@ -70,6 +70,8 @@ $$
 \ln Y\sim\mathcal{N}(\mu,\sigma^2)
 $$
 
+>+ The important property is that Y is always positive, since the exponential function cant be negative, in addition this makes this distribution useful in modelling stock prices.
+
 
 
 
