@@ -56,6 +56,8 @@ $$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
 #### Growth of regular deposits
 
+-If I deposit P at the start of every year then the fund satisifies the recursive formula , assuming that at time $i \in \{0,1,\ldots,n-1\}$, we deposit an amount of £$P_i$.
+
 
 
 ## My Example 
