@@ -24,7 +24,7 @@ $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
 Varying interest rates model allows for interest rates to change year on year. Some key assumptions are that the interest rate $R_i$ is independent, hence one period does not influence the probability distribution of another periods rate. Second assumption is that interest rates $R_i$ are identically distributed meaning that every period follows the same probability distribution. Sometimes these assumptions may not be realisitic in real life but in this course we will use them.
 
-### Growth of a single deposit
+#### Growth of a single deposit
 
 Since interest rates can now vary each year, our calculations will be different. Suppose an initial amount $P$ is being deposited at time zero. Let rate $R_i$ be the random interest rate applicable between time $i$ and $i+1$. The growth factor after $n$ years is given by: 
 
