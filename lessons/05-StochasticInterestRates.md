@@ -84,6 +84,15 @@ $$
 S_n=\prod_{i=0}^{n-1}(1+R_i)\sim\text{LogNormal}(n\mu,n\sigma^2)
 $$
 
+The cumulative distribution function of the growth factor is given by:
+
+$$
+P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)
+$$
+
+where $\Phi$ is the cumulative distribution function of the standard normal distribution.
+
+This allows us to calculate the probability of an investment reaching a particular target value.
 
 
 ## My Example 
