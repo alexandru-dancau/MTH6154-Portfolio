@@ -78,6 +78,11 @@ $$
 1+R_i\sim\text{LogNormal}(\mu,\sigma^2)
 $$
 
+Since the product of independent log-normal random variables is also log-normally distributed, the growth factor after $n$ years has the distribution:
+
+$$
+S_n=\prod_{i=0}^{n-1}(1+R_i)\sim\text{LogNormal}(n\mu,n\sigma^2)
+$$
 
 
 
