@@ -26,7 +26,7 @@ Varying interest rates model allows for interest rates to change year on year. S
 
 **Growth of a single deposit**
 
-Since interest rates can now vary each year, our calculations will be different. Suppose an initial amount $P$ is being deposited at time zero. Let rate $R_i$ be the random interest rate applicable between time $i$ to $i+1$. The growth factor after $n$ years is given by: 
+Since interest rates can now vary each year, our calculations will be different. Suppose an initial amount $P$ is being deposited at time zero. Let rate $R_i$ be the random interest rate applicable between time $i$ and $i+1$. The growth factor after $n$ years is given by: 
 
 $$
 S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
@@ -46,14 +46,13 @@ $$E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])$$
 
 $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
-> If the variance of the interest rates is zero, the accumulated value is deterministic. Holding the mean interest rate constant, as the variance of the interest rates increases, so does the variance of the accumulated value.
-
 However if interest rates $R_i$ are also identically distributed with common mean $\mu$ and variance $\sigma^2$ then we can write the formulas as:
 
 $$E[PS_n]=P\prod_{i=0}^{n-1}(1+\mu)=P(1+\mu)^n$$
 
 $$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
+> If the variance of the interest rates is zero, the accumulated value is deterministic. Holding the mean interest rate constant, as the variance of the interest rates increases, so does the variance of the accumulated value.
 
 
 
