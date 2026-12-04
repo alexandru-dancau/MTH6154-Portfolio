@@ -46,6 +46,12 @@ $$E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])$$
 
 $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
+> If the variance of the interest rates is zero, the accumulated value is deterministic. As the variance of the interest rates increases, so does the variance of the accumulated value.
+
+However if interest rates R_i are also iddentically distrbuted with common mean $\mu$ and variance $\sigma^2$ then we can write the formulas as:
+
+$$\begin{aligned}E[PS_n] &= P\prod_{i=0}^{n-1}(1+\mu)=P(1+\mu)^n \\[10pt]\text{Var}(PS_n) &= P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)\end{aligned}$$
+
 
 
 
