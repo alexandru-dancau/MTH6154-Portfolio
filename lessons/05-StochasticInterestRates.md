@@ -56,7 +56,7 @@ $$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
 #### Growth of regular deposits
 
-If I deposit P at the start of every year then the investments satisifies the recursive formula $A_n=(A_{n-1}+P_{n-1})(1+R_{n-1})$, with $A_0 = 0$ which means that before the first deposit the accumulated balance is zero. The expected accumulated balance gives $E[A_n]=(E[A_{n-1}]+P)(1+\mu)$.
+If I deposit P at the start of every year then the investments satisifies the recursive formula $A_n=(A_{n-1}+P_{n-1})(1+R_{n-1})$, with $A_0 = 0$ which means that before the first deposit the accumulated balance is zero. Since the interest rates are independent and $A_{n-1}$ depends only on previous rates, the expected accumulated balance is given by:$E[A_n]=(E[A_{n-1}]+P)(1+\mu)$.
 
 + $A_n$ = Accumulated value at time $n$, before the next deposit.
 + $P_{n-1}$ = Deposit made at time $n-1$.
