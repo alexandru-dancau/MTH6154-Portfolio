@@ -18,7 +18,7 @@ $$
 
 Additionally to work out how spread out the possible accumlated values are we calculate the variance, let $S_n=(1+R)^n$ be the growth factor after $n$ years.
 
-$$\operatorname{Var}(PS_n)=P^2\left(E[S_n^2]-E[S_n]^2\right)$$
+$${Var}(PS_n)=P^2\left(E[S_n^2]-E[S_n]^2\right)$$
 
 ### Varying Interest Rate 
 
