@@ -50,8 +50,9 @@ $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
 However if interest rates R_i are also iddentically distrbuted with common mean $\mu$ and variance $\sigma^2$ then we can write the formulas as:
 
-$$\begin{aligned}E[PS_n] &= P\prod_{i=0}^{n-1}(1+\mu)=P(1+\mu)^n \\[10pt]\text{Var}(PS_n) &= P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)\end{aligned}$$
+$$E[PS_n]=P\prod_{i=0}^{n-1}(1+\mu)=P(1+\mu)^n$$
 
+$$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
 
 
