@@ -70,8 +70,13 @@ $$
 \ln Y\sim\mathcal{N}(\mu,\sigma^2)
 $$
 
->+ The important property is that Y is always positive, since the exponential function cant be negative, in addition this makes this distribution useful in modelling stock prices.
+>+ The important property is that Y is always positive, since the exponential function cant be negative, in addition this makes the distribution useful in modelling stock prices.
 
+In the previous sections, we calculated the expectation and variance of the accumulated value without necessarily knowing its entire distribution. The advantage of log-normal is that we can determine the distribution of the growth factor itself. Firstly, we assume that the annual growth factor of a single deposit is $1+R_i$, and is i.i.d. log-normal random variable.
+
+$$
+1+R_i\sim\text{LogNormal}(\mu,\sigma^2)
+$$
 
 
 
