@@ -92,9 +92,10 @@ $$
 P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)
 $$
 
-where $\Phi$ is the cumulative distribution function of the standard normal distribution. Furthermore, $\mu$ and $\sigma^2$ are the mean and variance of $\ln(1+R_i)$, rather than of $R_i$ itself as in the previous sections.
+where $\Phi$ is the cumulative distribution function of the standard normal distribution. Furthermore, $x>0$ (assuming $\sigma>0$)
 
 This allows us to calculate the probability of an investment reaching a particular target value.
+
 
 
 ## My Example 
