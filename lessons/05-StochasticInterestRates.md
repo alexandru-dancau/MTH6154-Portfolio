@@ -26,6 +26,14 @@ Varying interest rates model allows for interest rates to change year on year. S
 
 **Growth of a single deposit**
 
+Since now we have varying interest rate each year our calculations will be different, suppose an initial amount $P$ is being deposited at time zero. The rate $R_i$ is the random interest rate applicable from years $i$ to $i+1$. The growth factor after $n$ years is given by:
+
+$$
+S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
+$$
+
+
+
 
 
 
