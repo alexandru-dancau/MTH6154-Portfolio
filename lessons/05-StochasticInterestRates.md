@@ -40,11 +40,11 @@ $$
 
 The mean (expected) accumulated value of $PS_n$ and variance satisfies the equations:
 
-$$
-E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])
-$$
+$$E[PS_n]=P\prod_{i=0}^{n-1}(1+E[R_i])$$
 
 > This assumes that the interest rate is indepenent
+
+$$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
 
 
