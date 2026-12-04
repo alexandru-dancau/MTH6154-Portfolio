@@ -255,7 +255,7 @@ b) The 2-year forward rate $f_{1,3}$
 
 #### Solution part b:
 
-Since the price of a unit zero-coupon bond is equal to its discount factor, we know that $V_T=\frac{1}{(1+s_T)^T}$. Rearranging gives $(1+s_T)^T=\frac{1}{V_T}$. Substituting this into the original forward rate formula gives:
+Since the price of a unit zero-coupon bond is equal to its discount factor, we know that $V_T=\frac{1}{(1+s_T)^T}$. Rearranging gives $(1+s_T)^T=\frac{1}{V_T}$. Substituting this into the original forward rate formula ($f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1$) gives:
 
 $$f_{n_1,n_2}=\left(\frac{V_{n_1}}{V_{n_2}}\right)^{\frac{1}{n_2-n_1}}-1$$
 
