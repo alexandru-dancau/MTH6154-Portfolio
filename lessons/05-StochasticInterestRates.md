@@ -54,6 +54,7 @@ $$\text{Var}(PS_n)=P^2\left(((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right)$$
 
 > If the variance of the interest rates is zero, the accumulated value is deterministic. Holding the mean interest rate constant, as the variance of the interest rates increases, so does the variance of the accumulated value.
 
+#### Growth of regular deposits
 
 
 
