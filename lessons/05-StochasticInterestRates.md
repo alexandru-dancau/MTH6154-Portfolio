@@ -16,11 +16,17 @@ $$
 PE[(1+R)^n]\geq P(1+E[R])^n
 $$
 
-Additionally to work out how spread out the possible accumlated values are we calculate the variance, let $S_n=(1+R)^n$ be the growth factor after $n$ years.
+Additionally, to measure how spread out the possible accumulated values are, we calculate the variance. Let $S_n=(1+R)^n$ be the growth factor after $n$ years.
 
 $$\text{Var}(PS_n)=P^2\left(E[S_n^2]-(E[S_n])^2\right)$$
 
 ### Varying Interest Rate 
+
+Varying interest rates model allows for interest rates to change year on year. Some key assumptions are that the interest rate $R_i$ is independent, hence one period does not influence the probability distribution of another periods rate. Second assumption is that interest rates $R_i$ are identically distributed meaning that every period follows the same probability distribution. Sometimes these assumptions may not be realisitic in real life but in this course we will use them.
+
+**Growth of a single deposit**
+
+
 
 
 
