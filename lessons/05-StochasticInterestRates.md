@@ -32,9 +32,11 @@ $$
 S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
 $$
 
+Therefore calculating mean and variance of the accumulated value of $PS_N$
 
-
-
+$$
+PS_n=P\prod_{i=0}^{n-1}(1+R_i)
+$$
 
 
 
