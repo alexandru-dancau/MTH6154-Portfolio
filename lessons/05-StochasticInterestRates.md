@@ -66,8 +66,6 @@ If I deposit $P$ at the start of every year then the investment satisfies the re
 
 A continuous random variable $Y$ is said to be log-normally distributed, written as $Y\sim\text{LogNormal}(\mu,\sigma^2)$, if:
 
-Y (continous random variable) is log-normally distributed written as $Y\sim\text{LogNormal}(\mu,\sigma^2)$, if 
-
 $$
 \ln Y\sim\mathcal{N}(\mu,\sigma^2)
 $$
@@ -79,6 +77,8 @@ In the previous sections, we calculated the expectation and variance of the accu
 $$
 1+R_i\sim\text{LogNormal}(\mu,\sigma^2)
 $$
+
+> Note that here $\mu$ and $\sigma^2$ are the mean and variance of $\ln(1+R_i)$, rather than of $R_i$ itself as in the previous sections.
 
 Since the product of independent log-normal random variables is also log-normally distributed, the growth factor after $n$ years has the distribution:
 
