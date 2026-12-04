@@ -1,6 +1,6 @@
 # 5. Stochastic Interest Rates 
 
->In one sentence: 
+>**In one sentence**: 
 
 ## Summary 
 
