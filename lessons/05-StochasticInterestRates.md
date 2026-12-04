@@ -60,7 +60,7 @@ If I deposit P at the start of every year then the investments satisifies the re
 $E[A_n]=(E[A_{n-1}]+P)(1+\mu)$.
 
 + $A_n$ = Accumulated value at time $n$, before the next deposit.
-+ $P_{n-1}$ = Deposit made at time $n-1$.
++ $P_{n-1}$ = Deposit made at the start of each year.
 + $R_{n-1}$ = Interest rate applicable over that year.
 
 
