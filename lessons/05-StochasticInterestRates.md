@@ -330,7 +330,7 @@ $$
 
 Therefore, the expected growth factor is 1.034070 (6 d.p.).
 
-**solution Part d)**
+**Solution Part d)**
 
 No, as demonstrated by our answers in parts (b) and (c):
 
