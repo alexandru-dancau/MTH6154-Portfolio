@@ -53,7 +53,7 @@ This asssumes the underlying asset is not paying any dividends.
 
 ### Options
 
-An option is a derivative contract that gives the buyer the right, but not the obligation, to buy (call) or sell (put) an underlying asset at a specified strike price $K$, at or before the expiry date $T$, depending on the type of option. Unlike a forward contract, an option gives its holder the flexibility to decide whether to exercise the contract. In return for this flexibility, the buyer pays a premium.
+An option is a derivative contract that gives the buyer the right, but not the obligation, to buy (call) or sell (put) an underlying asset at a specified strike price $K$, at or before the expiry date $T$ , depending on the type of option. Unlike a forward contract, an option gives its holder the flexibility to decide whether to exercise the contract. In return for this flexibility, the buyer pays a premium.
 
 | Option type | Description |
 |---|---|
