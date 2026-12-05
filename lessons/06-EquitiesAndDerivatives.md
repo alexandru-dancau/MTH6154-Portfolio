@@ -24,7 +24,7 @@ Derivatives can be used for two main purposes:
 - **Hedging:** Reducing exposure to financial risk.
 - **Speculation:** Increasing exposure to financial risk in the hope of generating a profit.
 
-## Forwards
+### Forward Contracts
 
 
 ## My Example 
