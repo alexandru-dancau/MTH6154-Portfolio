@@ -116,7 +116,97 @@ $$
 
 **4)** Determine the minimum initial investment required for the company to have a 90% probability of covering the cost of the visual effects after four years. Interpret your result in the context of financial planning.
 
+**Question 1)**
 
+Since the annual growth factors are i.i.d. log-normal random variables, we can apply Theorem 4.8:
+
+$$S_n\sim\text{LogNormal}(n\mu,n\sigma^2)$$
+
+Substituting $n=4$, $\mu=0.04$ and $\sigma=0.06$:
+
+$$S_4\sim\text{LogNormal}(4(0.04),4(0.06^2))$$
+
+$$S_4\sim\text{LogNormal}(0.16,0.0144)$$
+
+Since the initial investment is £12,000, the accumulated value after four years is $A_4=12000S_4$. Therefore:
+
+$$A_4\sim12000\text{LogNormal}(0.16,0.0144)$$
+
+This distribution describes the possible accumulated values of the investment after four years.
+
+**Question 2)**
+
+We want to calculate the probability that the accumulated value is at least £14,500.
+
+$$P(A_4\geq14500)=P(12000S_4\geq14500)$$
+
+Dividing by the initial investment:
+
+$$=P\left(S_4\geq\frac{14500}{12000}\right)$$
+
+Using the cumulative distribution function of the log-normal growth factor:
+
+$$=1-\Phi\left(\frac{\ln(14500/12000)-4(0.04)}{\sqrt{4}(0.06)}\right)$$
+
+$$=1-\Phi(0.2437)$$
+
+$$=1-0.5963=0.4037$$
+
+Therefore, the company has approximately a **40.37% probability** of accumulating enough money to cover the cost of the visual effects.
+
+
+**Question 3)**
+
+The median $m$ is the value below which 50% of the possible outcomes lie.
+
+$$P(A_4\leq m)=0.5$$
+
+Using the cumulative distribution function:
+
+$$0.5=\Phi\left(\frac{\ln(m/12000)-0.16}{0.12}\right)$$
+
+Since $\Phi(0)=0.5$:
+
+$$\frac{\ln(m/12000)-0.16}{0.12}=0$$
+
+Rearranging:
+
+$$\ln(m/12000)=0.16$$
+
+$$m=12000e^{0.16}$$
+
+Therefore, the median accumulated value is **£14,082.13 (2 d.p.)**.
+
+Since the median is below the required £14,500, the company is more likely to fall short than to cover the cost. This explains why the probability calculated in question 2 is below 50%.
+
+**Question 4)**
+
+Let $P_0$ represent the required initial investment. We want a 90% probability of
+accumulating at least £14,500.
+
+$$P(P_0S_4\geq14500)=0.9$$
+
+Equivalently, the probability of falling short must be 10%:
+
+$$P\left(S_4<\frac{14500}{P_0}\right)=0.1$$
+
+Using the cumulative distribution function:
+
+$$\Phi\left(\frac{\ln(14500/P_0)-0.16}{0.12}\right)=0.1$$
+
+Since $\Phi^{-1}(0.1)\approx-1.28155$:
+
+$$\frac{\ln(14500/P_0)-0.16}{0.12}=-1.28155$$
+
+Rearranging:
+
+$$\ln(14500/P_0)=0.16-1.28155(0.12)$$
+
+$$P_0=\frac{14500}{e^{0.16-1.28155(0.12)}}$$
+
+Therefore, the minimum initial investment required is **£14,410.18 (2 d.p.)**.
+
+**Financial interpretation:** To achieve a 90% probability of covering the future cost, the company must initially invest almost the entire £14,500. This demonstrates that despite positive expected growth, uncertainty in interest rates limits how much the company can rely on investment returns. Even with this initial investment, a 10% probability of falling short remains.
 
 
 ## Solved Exercises 
