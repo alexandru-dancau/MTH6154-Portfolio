@@ -82,7 +82,7 @@ $$
 
 ### Model-independent pricing
 
-Although pricing an option generally requires a model for the future share price, certain pricing relationships can be established without a specific model by applying the no-arbitrage principle. Put-call parity is one of those relationship, describing the connection between the prices of European call and put options. It allows us to calculate the fair price of one option if we know the price of the other.
+Although pricing an option generally requires a model for the future share price, certain pricing relationships can be established without a specific model by applying the no-arbitrage principle. Put-call parity is one of those relationships, describing the connection between the prices of European call and put options. It allows us to calculate the fair price of one option if we know the price of the other.
 
 For this relationship to hold, both options must be written on the same non-dividend-paying share and have the same strike price $K$ and expiry date $T$.
 
