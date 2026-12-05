@@ -17,7 +17,7 @@ These assumptions are part of the **frictionless market hypothesis**.
 
 ### Derivatives 
 
-As stated earlier, a derivative is a financial instrument whose value is derived from one or more underlying assets; the two types of derivatives we will discuss is forwards and options.
+As stated earlier, a derivative is a financial instrument whose value is derived from one or more underlying assets; the two types of derivatives we will discuss are forwards and options.
 
 Derivatives can be used for two main purposes:
 
