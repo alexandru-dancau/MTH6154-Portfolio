@@ -216,8 +216,11 @@ Therefore, the minimum initial investment required is **£14,410.18 (2 d.p.)**.
 The interest rate applicable in one year's time for a one year deposit is modelled by the random variable
 
 $$
-R=\begin{cases}
-0.03 & \text{with probability } 0.3 \\0.035 & \text{with probability } 0.7\end{cases}
+R=\
+begin{cases}
+0.03 & \text{with probability } 0.3 \\
+0.035 & \text{with probability } 0.7
+\end{cases}
 $$
 
 You place a deposit of £$P$ in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
