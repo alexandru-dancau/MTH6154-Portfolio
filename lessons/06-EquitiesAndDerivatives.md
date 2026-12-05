@@ -111,8 +111,6 @@ Regardless of what happens to the share price, both portfolios will have the sam
 
 American options are worth at least as much as their European equivalents because they offer greater flexibility, allowing the holder to exercise before expiry. However, according to Theorem 5.13, it is never optimal to exercise an American call option early if the underlying share pays no dividends and interest rates are positive. In contrast, early exercise may be optimal for American put options. Consequently, when interest rates are positive and the underlying share pays no dividends, an American call option has the same value as its European equivalent.
 
-### Betting strategies, the risk-neutral pricing, and the arbitrage theorem
-
 ## My Example 
 
 ## Solved Exercises 
