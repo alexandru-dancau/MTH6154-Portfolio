@@ -196,12 +196,13 @@ $$
 
 If the share price falls below £100, the investor can exercise the put option and sell the share for £100. However, if the share price rises above £100, the investor can let the option expire and benefit from the increase in share price.
 
-The following graph compares the values of both portfolios at expiry, before accounting for the option premium.
+The following graph compares the values of both portfolios at expiry, illustrating the effect of the option premium and including the unhedged share for comparison.
 
 <img width="1690" height="1088" alt="image" src="https://github.com/user-attachments/assets/c7eb505c-5209-400c-b734-24ff8ad428a4" />
 
-
-
 ## Solved Exercises 
+
+
+
 
 ## Spreadsheet
