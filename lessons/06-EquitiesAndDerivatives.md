@@ -49,6 +49,12 @@ $$
 + $S(0)$ = Current price of the underlying asset (spot price).
 + $D(T)$ = Discount factor to time $T$.
 
+This asssumes the underlying asset is not paying any dividends. 
+
+### Options
+
+
+
 ## My Example 
 
 ## Solved Exercises 
