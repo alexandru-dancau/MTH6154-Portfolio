@@ -306,7 +306,7 @@ $$
 
 Therefore, the expected interest rate is 3.35%.
 
-Solution Part b)
+**Solution Part b)**
 
 Since the interest rate is continuously compounded, we substitute the expected interest rate calculated in part (a) into the exponential function.
 
@@ -316,7 +316,7 @@ $$
 
 The growth factor using the expected interest rate is 1.034067 (6 d.p.).
 
-Solution Part c)
+**Solution Part c)**
 
 Unlike in part (b), we first calculate the growth factor for each possible interest rate and then take their weighted average.
 
@@ -330,7 +330,7 @@ $$
 
 Therefore, the expected growth factor is 1.034070 (6 d.p.).
 
-solution Part d)
+**solution Part d)**
 
 No, as demonstrated by our answers in parts (b) and (c):
 
