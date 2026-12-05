@@ -6,7 +6,7 @@
 
 ### Shares
 
-The fundamental financial instrument within the equity asset class is the **share** (stock), which represents a unit of ownership of a company. These shares are normally traded on a stock exchange such as the NYSE and LSE. The main thing about shares is that the future price is uncertain so analyst in banks can make forecasts about the prices in the futures through looking at a companies fundamentals and seeing how well a company is doing financiallly. Furthermore, shares can be benefitial for the owners as they can sometimes be entitled to dividends depending on earnings of a company, this is basically cash payements made by the company to its shareholders, however for simplicity we will assume we are dealing with non-dividend paying shares. 
+The fundamental financial instrument within the equity asset class is the **share** (stock), which represents a unit of ownership of a company. These shares are normally traded on a stock exchange such as the NYSE and LSE. Since the future price of a share is uncertain, equity analysts attempt to forecast it by analysing a company's fundamentals, such as its earnings and financial health. However, the no arbitrage pricing approach studied in this module does not rely on such forecasts.Furthermore, shares can be benefitial for the owners as they can sometimes be entitled to dividends depending on earnings of a company, this is basically cash payements made by the company to its shareholders, however for simplicity we will assume we are dealing with non-dividend paying shares. 
 
 We make the following assumptions when trading shares:
 
