@@ -26,6 +26,12 @@ Derivatives can be used for two main purposes:
 
 ### Forward Contracts
 
+A forward contract is an agreement made between two parties to trade an underlying asset (buy or sell) at a future date $T$ (settlement date) for a price $F$ (the forward price) agreed today.
+
+| Position | Obligation at time $T$ | Payoff at time $T$ |
+|---|---|---|
+| Long | Buy the asset for $F$ | $S(T)-F$ |
+| Short | Sell the asset for $F$ | $F-S(T)$ |
 
 ## My Example 
 
