@@ -40,7 +40,7 @@ As with all derivatives, forward contracts can be used for both hedging and spec
 - **Hedging:** A Chinese plastics manufacturer expecting to purchase crude oil in six months' time can enter into a long forward contract to lock in the purchase price, protecting itself against rising oil prices and unexpected increases in production costs.
 - **Speculation:** An investment bank expecting oil prices to rise can enter into a long forward contract, generating a profit if the market price at settlement exceeds the agreed forward price.
 
-**Fair forward price** is a formula used to price forward contract fairly
+**Fair forward price** is the price agreed today for the future purchase or sale of an underlying asset, such that no arbitrage opportunity exists.
 
 $$
 F=\frac{S(0)}{D(T)}
