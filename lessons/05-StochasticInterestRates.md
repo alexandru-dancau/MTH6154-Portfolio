@@ -273,5 +273,28 @@ $$
 
 Therefore, the expected growth of the initial deposit is 3.35%, which is slightly lower than under continuous compounding using the same quoted rates.
 
+### Exercise 2
+
+Take the same random interest rate $R$ as in Exercise 1,
+
+```math
+R=
+\begin{cases}
+3\% & \text{with probability } 0.3\\
+3.5\% & \text{with probability } 0.7,
+\end{cases}
+```
+<br>
+
+and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor $\exp(R)$.
+
+**(a)** Find the expected rate $E[R]$.
+
+**(b)** Find $\exp(E[R])$, the growth factor of your deposit using the expected rate.
+
+**(c)** Find $E[\exp(R)]$, the expected growth factor.
+
+**(d)** Should $E[\exp(R)]$ not be the same as $\exp(E[R])$?
+
 
 ## Spreadsheet
