@@ -314,7 +314,7 @@ $$
 \exp(E[R])=e^{0.0335}=1.034067
 $$
 
-The growth factor using the expected interest rate is 1.034067 (6 d.p.).
+The growth factor using the expected interest rate is 1.034 (3 d.p.).
 
 **Solution Part c)**
 
@@ -328,7 +328,7 @@ $$
 =1.034070
 $$
 
-Therefore, the expected growth factor is 1.034070 (6 d.p.).
+Therefore, the expected growth factor is 1.034 (3 d.p.).
 
 **Solution Part d)**
 
