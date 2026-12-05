@@ -232,5 +232,22 @@ You place a deposit of £ $P$ in a year's time for one year. Find how much money
 
 **Solution part a)**
 
+Since interest is compounded continuously, the accumulated value after one year is $Pe^R$. As the interest rate is random, there are two possible outcomes:
+
+```math
+Pe^R=
+\begin{cases}
+Pe^{0.03}\approx1.030455P & \text{with probability }0.3\\
+Pe^{0.035}\approx1.035620P & \text{with probability }0.7
+\end{cases}
+```
+<vb>
+
+To calculate the expected accumulated value, we multiply each possible outcome by its corresponding probability and add them together.
+
+$$
+E[Pe^R]=P(0.3e^{0.03}+0.7e^{0.035})
+$$
+
 
 ## Spreadsheet
