@@ -53,13 +53,13 @@ This asssumes the underlying asset is not paying any dividends.
 
 ### Options
 
-An option is a right but not the obligation to buy (call) or sell (put) an underlying asset for a specific strike price $K$, so unlike the forward it has a premium which is expensive. The main difference between an option and a forward contract is that a option gives the owner a choice to either buy or sell an underlying asset for the specified price $K$.
+An option is a derivative contract that gives the buyer the right but not the obligation to buy (call) or sell (put) an underlying asset at a specified strike price $K$, at or before the expiry date $T$, depending on the type of option. Unlike forward contract, an option gives its holder the flexibility to decide whether to exercise the contract. In return for this flexibility, the buyer pays a premium. The main difference between an option and a forward contract is that a option gives the owner a right to either buy or sell an underlying asset for the specified price $K$.
 
 | Option type | Description |
 |---|---|
 | Call option | Right to buy the underlying asset at the strike price. |
 | Put option | Right to sell the underlying asset at the strike price. |
-| European option | Can only be exercised at expiry only |
+| European option | Can only be exercised at expiry |
 | American option | Can be exercised at any time up to and including expiry. |
 
 
