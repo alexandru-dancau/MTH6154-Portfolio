@@ -62,19 +62,21 @@ An option is a derivative contract that gives the buyer the right, but not the o
 | European option | Can only be exercised at expiry |
 | American option | Can be exercised at any time up to and including expiry. |
 
-The payoff of a European call option is:
+#### Payoffs of a European Options
+
+The payoff of a European option depends on the relationship between the market price at expiry $S(T)$ and the strike price $K$, excluding the initial premium.
+
+**Call option:** Exercised if $S(T)>K$, allowing the holder to buy the asset below its market value.
 
 $$
-\text{Payoff}=(S(T)-K)^+=\max(S(T)-K,0)
+\text{Payoff}=(S(T)-K)^+
 $$
 
-The payoff of a European put option is:
+**Put option:** Exercised if $S(T)<K$, allowing the holder to sell the asset above its market value.
 
 $$
-\text{Payoff}=(K-S(T))^+=\max(K-S(T),0)
+\text{Payoff}=(K-S(T))^+
 $$
-
-where $S(T)$ is the market price at expiry and $K$ is the strike price.
 
 ## My Example 
 
