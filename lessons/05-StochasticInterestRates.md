@@ -237,8 +237,8 @@ Since interest is compounded continuously, the accumulated value after one year 
 ```math
 Pe^R=
 \begin{cases}
-Pe^{0.03}\approx1.030455P & \text{with probability }0.3\\
-Pe^{0.035}\approx1.035620P & \text{with probability }0.7
+Pe^{0.03}=1.030455P & \text{with probability }0.3\\
+Pe^{0.035}=1.035620P & \text{with probability }0.7
 \end{cases}
 ```
 <vb>
