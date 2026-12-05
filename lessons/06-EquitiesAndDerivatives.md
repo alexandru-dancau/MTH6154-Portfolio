@@ -181,7 +181,7 @@ V_A(T)=S(T)+(F-S(T))=F
 $$
 
 $$
-V_A(T)\approx106.38
+V_A(T)=106.38
 $$
 
 Therefore, the portfolio guarantees a value of approximately £106.38 at expiry, regardless of the future share price.
