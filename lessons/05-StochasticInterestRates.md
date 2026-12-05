@@ -223,7 +223,7 @@ R=
 \end{cases}
 $$
 
-A deposit of £$P$ is made in one year's time for a period of one year. Determine the accumulated value at the end of the deposit term and its expected value under the following conventions:
+A deposit of £ $P$ is made in one year's time for a period of one year. Determine the accumulated value at the end of the deposit term and its expected value under the following conventions:
 
 **(a)** $R$ is the continuously compounded rate, so the growth factor is $\exp(R)$.
 
