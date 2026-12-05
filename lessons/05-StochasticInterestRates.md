@@ -251,5 +251,27 @@ $$
 
 Therefore, the expected accumulated value is $1.034070P$, representing an expected growth of approximately 3.407%.
 
+**Solution part b)**
+
+When $R$ is the effective interest rate, the accumulated value after one year is $P(1+R)$.
+
+The two possible accumulated values are:
+
+$$
+P(1+R)=
+\begin{cases}
+1.03P & \text{with probability }0.3\\
+1.035P & \text{with probability }0.7
+\end{cases}
+$$
+
+Using the same weighted average approach as in part (a):
+
+$$
+E[P(1+R)]=P(0.3(1.03)+0.7(1.035)) = 1.0335P
+$$
+
+Therefore, the expected growth of the initial deposit is 3.35%, which is slightly lower than under continuous compounding using the same quoted rates.
+
 
 ## Spreadsheet
