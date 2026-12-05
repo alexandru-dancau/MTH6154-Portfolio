@@ -246,8 +246,10 @@ Pe^{0.035}=1.035620P & \text{with probability }0.7
 To calculate the expected accumulated value, we multiply each possible outcome by its corresponding probability and add them together.
 
 $$
-E[Pe^R]=P(0.3e^{0.03}+0.7e^{0.035})
+E[Pe^R]=P(0.3e^{0.03}+0.7e^{0.035}) = 1.034070P
 $$
+
+Therefore, the expected accumulated value is $1.034070P$, representing an expected growth of approximately 3.407%.
 
 
 ## Spreadsheet
