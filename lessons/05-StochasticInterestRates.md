@@ -296,5 +296,48 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 **(d)** Should $E[\exp(R)]$ not be the same as $\exp(E[R])$?
 
+**Solution Part a)**
+
+To find the expected interest rate, we multiply each possible interest rate by its corresponding probability and add them together.
+
+$$
+E[R]=0.3\times0.03+0.7\times0.035=0.0335
+$$
+
+Therefore, the expected interest rate is 3.35%.
+
+Solution Part b)
+
+Since the interest rate is continuously compounded, we substitute the expected interest rate calculated in part (a) into the exponential function.
+
+$$
+\exp(E[R])=e^{0.0335}=1.034067
+$$
+
+The growth factor using the expected interest rate is 1.034067 (6 d.p.).
+
+Solution Part c)
+
+Unlike in part (b), we first calculate the growth factor for each possible interest rate and then take their weighted average.
+
+$$
+E[\exp(R)]=0.3e^{0.03}+0.7e^{0.035}
+$$
+
+$$
+=1.034070
+$$
+
+Therefore, the expected growth factor is 1.034070 (6 d.p.).
+
+solution Part d)
+
+No, as demonstrated by our answers in parts (b) and (c):
+
+$$
+E[\exp(R)]>\exp(E[R])
+$$
+
+This is explained by Jensen's inequality, since the exponential function is strictly convex. Calculating the growth factor using the expected interest rate is not the same as calculating the expected growth factor. Although the difference is small, using the expected interest rate underestimates the expected growth factor.
 
 ## Spreadsheet
