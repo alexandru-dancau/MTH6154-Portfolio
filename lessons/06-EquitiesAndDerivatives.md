@@ -115,7 +115,7 @@ American options are worth at least as much as their European equivalents becaus
 
 An investor owns shares in an electric bicycle manufacturer that is launching a new range of racing e-bikes next year. Concerned about a potential fall in the share price if the launch is unsuccessful, the investor considers using derivatives to protect their investment.
 
-The shares currently trade at £100 and pay no dividends. The one-year discount factor is $D(1)=0.87$, and a European call option with strike price £100 and expiry of one year costs £9.50.
+The shares currently trade at £100 and pay no dividends. The one-year discount factor is $D(1)=0.94$, and a European call option with strike price £100 and expiry of one year costs £9.50.
 
 **(a)** Calculate the fair one-year forward price.
 
