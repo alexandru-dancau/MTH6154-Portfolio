@@ -109,36 +109,7 @@ To understand why this relationship holds, consider two portfolios:
 
 Regardless of what happens to the share price, both portfolios will have the same value at expiry. Therefore, according to the law of one price, they must also have the same value today; otherwise, an arbitrage opportunity would exist.
 
-
-
-
-
-
-## Space
-
-
-
-
-
-
-Put-call parity establishes a relationship between the prices of European call and put options on the same non-dividend-paying share, with identical strike prices and expiry dates.
-
-$$
-S(0)+P=C+KD(T)
-$$
-
-where $S(0)$ is the current share price, $P$ is the put price, $C$ is the call price, $K$ is the strike price and $D(T)$ is the discount factor.
-
-Under continuous compounding:
-
-$$
-S(0)+P=C+Ke^{-rT}
-$$
-
-This relationship follows from the law of one price. A portfolio containing one share and one put option has the same value at expiry as a portfolio containing one call option and a deposit of $KD(T)$. Therefore, their initial prices must be equal to prevent arbitrage.
-
-American options are worth at least as much as their European equivalents because they offer greater flexibility. However, it is never optimal to exercise an American call option early on a non-dividend-paying share when interest rates are positive.
-
+American options are worth at least as much as their European equivalents because they offer greater flexibility, allowing the holder to exercise before expiry. However, according to Theorem 5.13, it is never optimal to exercise an American call option early if the underlying share pays no dividends and interest rates are positive. In contrast, early exercise may be optimal for American put options.
 
 ## My Example 
 
