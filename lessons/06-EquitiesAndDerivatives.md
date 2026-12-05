@@ -82,6 +82,45 @@ $$
 
 ### Model-independent pricing
 
+Put-call parity describes the relationship between the prices of European call and put options. It allows us to calculate the fair price of one option if we know the price of the other.
+
+For this relationship to hold, both options must be written on the same non-dividend-paying share and have the same strike price $K$ and expiry date $T$.
+
+$$
+S(0)+P=C+KD(T)
+$$
+
+- $S(0)$ = Current share price.
+- $P$ = Price of the European put option.
+- $C$ = Price of the European call option.
+- $K$ = Strike price.
+- $D(T)$ = Discount factor to time $T$.
+
+If interest is continuously compounded, we can substitute $D(T)=e^{-rT}$ into the formula:
+
+$$
+S(0)+P=C+Ke^{-rT}
+$$
+
+To understand why this relationship holds, consider two portfolios:
+
+- **Portfolio A:** Buying one share and one European put option.
+- **Portfolio B:** Buying one European call option and depositing an amount $KD(T)$, which grows to $K$ at expiry.
+
+Regardless of what happens to the share price, both portfolios will have the same value at expiry. Therefore, according to the law of one price, they must also have the same value today; otherwise, an arbitrage opportunity would exist.
+
+
+
+
+
+
+## Space
+
+
+
+
+
+
 Put-call parity establishes a relationship between the prices of European call and put options on the same non-dividend-paying share, with identical strike prices and expiry dates.
 
 $$
