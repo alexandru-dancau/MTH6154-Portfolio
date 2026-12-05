@@ -26,7 +26,7 @@ Derivatives can be used for two main purposes:
 
 ### Forward Contracts
 
-A forward contract is an agreement made between two parties to trade an underlying asset (buy or sell) at a future date $T$ (settlement date) for a price $F$ (the forward price) agreed today.
+A **forward contract** is an agreement made between two parties to trade an underlying asset (buy or sell) at a future date $T$ (settlement date) for a price $F$ (the forward price) agreed today.
 
 | Position | Obligation at time $T$ | Payoff at time $T$ |
 |---|---|---|
@@ -39,6 +39,12 @@ As with all derivatives, forward contracts can be used for both hedging and spec
 
 - **Hedging:** A Chinese plastics manufacturer expecting to purchase crude oil in six months' time can enter into a long forward contract to lock in the purchase price, protecting itself against rising oil prices and unexpected increases in production costs.
 - **Speculation:** An investment bank expecting oil prices to rise can enter into a long forward contract, generating a profit if the market price at settlement exceeds the agreed forward price.
+
+**Fair forward price** is a formula used to price forward contract fairly
+
+$$
+F=\frac{S(0)}{D(T)}
+$$
 
 ## My Example 
 
