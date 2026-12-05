@@ -222,7 +222,7 @@ R=
 3.5\% & \text{with probability } 0.7
 \end{cases}
 ```
-<br>
+<vb>
 
 You place a deposit of £ $P$ in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
 
