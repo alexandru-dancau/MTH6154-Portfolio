@@ -46,6 +46,9 @@ $$
 F=\frac{S(0)}{D(T)}
 $$
 
++ $S(0)$ = Current price of the underlying asset (spot price).
++ $D(T)$ = Discount factor to time $T$.
+
 ## My Example 
 
 ## Solved Exercises 
