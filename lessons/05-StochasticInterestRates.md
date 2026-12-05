@@ -100,6 +100,25 @@ This allows us to calculate the probability of an investment reaching a particul
 
 ## My Example 
 
+An independent film production company plans to produce a science-fiction short film in four years' time. To fund the visual effects (VFX) and CGI required for the film, the company invests £12,000 today. The visual effects will cost £14,500 in four years' time.
+
+The annual growth factors $1+R_i$ are assumed to be independent and identically distributed, with:
+
+$$
+1+R_i\sim\text{LogNormal}(0.04,0.06^2)
+$$
+
+**1)** Determine the distribution of the growth factor and the accumulated value of the investment after four years.
+
+**2)** Calculate the probability that the company will accumulate enough money to cover the cost of the visual effects.
+
+**3)** Calculate the median accumulated value and use it to explain your answer to part (b).
+
+**4)** Determine the minimum initial investment required for the company to have a 90% probability of covering the cost of the visual effects after four years. Interpret your result in the context of financial planning.
+
+
+
+
 ## Solved Exercises 
 
 ## Spreadsheet
