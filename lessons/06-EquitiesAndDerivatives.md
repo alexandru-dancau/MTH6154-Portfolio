@@ -80,6 +80,9 @@ $$
 
 > The superscript $+$ means that the payoff equals the value inside the brackets if positive, and zero otherwise.
 
+### Model-independent pricing
+
+
 ## My Example 
 
 ## Solved Exercises 
