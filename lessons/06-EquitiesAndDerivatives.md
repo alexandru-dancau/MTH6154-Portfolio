@@ -113,6 +113,21 @@ American options are worth at least as much as their European equivalents becaus
 
 ## My Example 
 
+An investor owns shares in an electric bicycle manufacturer that is launching a new range of racing e-bikes next year. Concerned about a potential fall in the share price if the launch is unsuccessful, the investor considers using derivatives to protect their investment.
+
+The shares currently trade at £100 and pay no dividends. The one-year discount factor is $D(1)=0.87$, and a European call option with strike price £100 and expiry of one year costs £9.50.
+
+**(a)** Calculate the fair one-year forward price.
+
+**(b)** Using put-call parity, calculate the price of the equivalent European put option.
+
+**(c)** Plot and compare the values at expiry of the following portfolios:
+
+- Portfolio A: One share and a short forward contract entered into at the fair forward price.
+- Portfolio B: One share and one European put option.
+
+Explain the advantages and disadvantages of each hedging strategy, taking the option premium into account.
+
 ## Solved Exercises 
 
 ## Spreadsheet
