@@ -82,7 +82,7 @@ $$
 
 ### Model-independent pricing
 
-Put-call parity describes the relationship between the prices of European call and put options. It allows us to calculate the fair price of one option if we know the price of the other.
+Although pricing an option generally requires a model for the future share price, certain pricing relationships can be established without a specific model by applying the no-arbitrage principle. Put-call parity is one of those relationship, describing the connection between the prices of European call and put options. It allows us to calculate the fair price of one option if we know the price of the other.
 
 For this relationship to hold, both options must be written on the same non-dividend-paying share and have the same strike price $K$ and expiry date $T$.
 
@@ -109,7 +109,7 @@ To understand why this relationship holds, consider two portfolios:
 
 Regardless of what happens to the share price, both portfolios will have the same value at expiry. Therefore, according to the law of one price, they must also have the same value today; otherwise, an arbitrage opportunity would exist.
 
-American options are worth at least as much as their European equivalents because they offer greater flexibility, allowing the holder to exercise before expiry. However, according to Theorem 5.13, it is never optimal to exercise an American call option early if the underlying share pays no dividends and interest rates are positive. In contrast, early exercise may be optimal for American put options.
+American options are worth at least as much as their European equivalents because they offer greater flexibility, allowing the holder to exercise before expiry. However, according to Theorem 5.13, it is never optimal to exercise an American call option early if the underlying share pays no dividends and interest rates are positive. In contrast, early exercise may be optimal for American put options. Consequently, when interest rates are positive and the underlying share pays no dividends, an American call option has the same value as its European equivalent.
 
 ## My Example 
 
