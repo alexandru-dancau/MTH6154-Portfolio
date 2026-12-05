@@ -198,6 +198,9 @@ If the share price falls below £100, the investor can exercise the put option a
 
 The following graph compares the values of both portfolios at expiry, before accounting for the option premium.
 
+<img width="1690" height="1088" alt="image" src="https://github.com/user-attachments/assets/c7eb505c-5209-400c-b734-24ff8ad428a4" />
+
+
 
 ## Solved Exercises 
 
