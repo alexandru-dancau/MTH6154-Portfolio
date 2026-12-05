@@ -117,16 +117,87 @@ An investor owns shares in an electric bicycle manufacturer that is launching a 
 
 The shares currently trade at £100 and pay no dividends. The one-year discount factor is $D(1)=0.94$, and a European call option with strike price £100 and expiry of one year costs £9.50.
 
-**(a)** Calculate the fair one-year forward price.
+**1)** Calculate the fair one-year forward price.
 
-**(b)** Using put-call parity, calculate the price of the equivalent European put option.
+**2)** Using put-call parity, calculate the price of the equivalent European put option.
 
-**(c)** Plot and compare the values at expiry of the following portfolios:
+**3)** Plot and compare the values at expiry of the following portfolios:
 
 - Portfolio A: One share and a short forward contract entered into at the fair forward price.
 - Portfolio B: One share and one European put option.
 
 Explain the advantages and disadvantages of each hedging strategy, taking the option premium into account.
+
+**Solution Question 1)**
+
+Using the no-arbitrage principle, the fair forward price is calculated as:
+
+$$
+F=\frac{S(0)}{D(T)}
+$$
+
+Substituting the current share price and the one-year discount factor:
+
+$$
+F=\frac{100}{0.94}=106.38 \quad \text{(2 d.p.)}
+$$
+
+Therefore, the investor can enter into a short forward contract today to lock in a selling price of £106.38 per share in one year's time, regardless of future share price fluctuations.
+
+**Solution Question 2)**
+
+Since both European options have the same underlying share, strike price and expiry date, we can apply put-call parity:
+
+$$
+S(0)+P=C+KD(T)
+$$
+
+Rearranging to find the put option price:
+
+$$
+P=C+KD(T)-S(0)
+$$
+
+Substituting the given values:
+
+$$
+P=9.50+100(0.94)-100
+$$
+
+$$
+P=3.50
+$$
+
+Therefore, the fair premium of the European put option is £3.50 per share.
+
+**Solution Question 3)**
+
+**Portfolio A – One share and a short forward contract**
+
+The value of the share at expiry is $S(T)$, while the payoff from the short forward contract is $F-S(T)$. Combining these gives:
+
+$$
+V_A(T)=S(T)+(F-S(T))=F
+$$
+
+$$
+V_A(T)\approx106.38
+$$
+
+Therefore, the portfolio guarantees a value of approximately £106.38 at expiry, regardless of the future share price.
+
+**Portfolio B – One share and a European put option**
+
+Combining the value of the share with the payoff of the put option gives:
+
+$$
+V_B(T)=S(T)+(100-S(T))^+
+$$
+
+If the share price falls below £100, the investor can exercise the put option and sell the share for £100. However, if the share price rises above £100, the investor can let the option expire and benefit from the increase in share price.
+
+The following graph compares the values of both portfolios at expiry, before accounting for the option premium.
+
 
 ## Solved Exercises 
 
