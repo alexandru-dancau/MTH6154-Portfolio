@@ -218,8 +218,8 @@ The interest rate applicable in one year's time for a one year deposit is modell
 $$
 R=
 \begin{cases}
-0.03 & \text{with probability } 0.3 \\
-0.035 & \text{with probability } 0.7
+0.03\% & \text{with probability } 0.3 \\
+0.035\% & \text{with probability } 0.7
 \end{cases}
 $$
 
