@@ -64,7 +64,7 @@ An option is a derivative contract that gives the buyer the right, but not the o
 
 #### Payoffs of European Options
 
-The payoff of a European option depends on the relationship between the market price at expiry $S(T)$ and the strike price $K$, excluding the initial premium.
+The payoff of a European option depends on the relationship between the market price at expiry $S(T)$ and the strike price $K$. The payoff does not account for the initial premium paid. 
 
 **Call option:** Exercised if $S(T)>K$, allowing the holder to buy the asset below its market value.
 
