@@ -202,7 +202,53 @@ The following graph compares the values of both portfolios at expiry, illustrati
 
 ## Solved Exercises 
 
+### Exercise 1
 
+Explain briefly what is meant by:
+
+**a)** A forward contract.
+
+**b)** A European call option.
+
+**c)** An American put option.
+
+**Solution part a)**
+
+A forward contract is an agreement between two parties to buy and sell an underlying asset at a price agreed today, with the transaction taking place at a future date $T$. Both parties are obliged to complete the transaction, regardless of the market price at settlement.
+
+**Solution part b)**
+
+A European call option gives the holder the right, but not the obligation, to buy an underlying asset at a predetermined strike price $K$. The option can only be exercised on the expiry date $T$.
+
+**Solution part c)**
+
+An American put option gives the holder the right, but not the obligation, to sell an underlying asset at a predetermined strike price $K$. Unlike a European option, it can be exercised at any time up to and including the expiry date $T$.
+
+### Exercise 3
+
+Write down an expression of 'put-call parity' if interest is continuously-compounded.
+
+**Solution**
+
+The general expression for put-call parity is:
+
+$$
+C-P=S(0)-KD(T)
+$$
+
+where $C$ and $P$ are the prices of European call and put options on the same non-dividend-paying share, with strike price $K$ and expiry date $T$.
+
+Under continuous compounding at a constant interest rate $r$, the discount factor is:
+
+$$
+D(T)=e^{-rT}
+$$
+
+Substituting this into the original formula gives:
+
+$$
+C-P=S(0)-Ke^{-rT}
+$$
 
 
 ## Spreadsheet
