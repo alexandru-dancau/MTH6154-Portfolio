@@ -211,4 +211,25 @@ Therefore, the minimum initial investment required is **£14,410.18 (2 d.p.)**.
 
 ## Solved Exercises 
 
+### Exercise 1
+
+The interest rate applicable in one year's time for a one-year deposit is modelled by the random variable:
+
+$$
+R=
+\begin{cases}
+0.03 & \text{with probability } 0.3 \\
+0.035 & \text{with probability } 0.7
+\end{cases}
+$$
+
+A deposit of £$P$ is made in one year's time for a period of one year. Determine the accumulated value at the end of the deposit term and its expected value under the following conventions:
+
+**(a)** $R$ is the continuously compounded rate, so the growth factor is $\exp(R)$.
+
+**(b)** $R$ is the effective (spot) rate, so the growth factor is $1+R$.
+
+>Solution part a
+
+
 ## Spreadsheet
