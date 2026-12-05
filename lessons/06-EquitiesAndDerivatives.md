@@ -33,7 +33,12 @@ A forward contract is an agreement made between two parties to trade an underlyi
 | Long | Buy the asset for $F$ | $S(T)-F$ |
 | Short | Sell the asset for $F$ | $F-S(T)$ |
 
-+ $S(T)$ is the asset's market price at time T. 
++ $S(T)$ is the asset's market price at time T.
+
+Forward contracts can be used for both hedging and speculation:
+
+- **Hedging:** A Chinese plastics manufacturer expecting to purchase crude oil in six months' time can enter into a long forward contract to lock in the purchase price, protecting itself against rising oil prices and unexpected increases in production costs.
+- **Speculation:** An investment bank expecting oil prices to rise can enter into a long forward contract, generating a profit if the market price at settlement exceeds the agreed forward price.
 
 ## My Example 
 
