@@ -6,7 +6,7 @@
 
 ### Shares
 
-The fundamental financial instrument within the equity asset class is the **share** (stock), which represents a unit of ownership in a company. Shares in publicly listed companies are typically traded on stock exchanges such as the NYSE or the LSE. Since the future price of a share is uncertain, equity analysts attempt to forecast it by analysing a company's fundamentals, such as its earnings and financial health. However, the no-arbitrage pricing approach studied in this module does not rely on such forecasts. Furthermore, shareholders may benefit from receiving **dividends**,  which are cash payments made by the company to its shareholders. However for simplicity we will assume we are dealing with non-dividend paying shares. 
+The fundamental financial instrument within the equity asset class is the **share** (stock), which represents a unit of ownership in a company. Shares in publicly listed companies are typically traded on stock exchanges such as the NYSE or the LSE. Since the future price of a share is uncertain, equity analysts attempt to forecast it by analysing a company's fundamentals, such as its earnings and financial health. However, the no-arbitrage pricing approach studied in this module does not rely on such forecasts. Furthermore, shareholders may benefit from receiving **dividends**,  which are cash payments made by the company to its shareholders. For simplicity, however, we assume  the shares pay no dividends. 
 
 We make the following assumptions when trading shares:
 
