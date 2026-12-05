@@ -33,6 +33,8 @@ A forward contract is an agreement made between two parties to trade an underlyi
 | Long | Buy the asset for $F$ | $S(T)-F$ |
 | Short | Sell the asset for $F$ | $F-S(T)$ |
 
++ $S(T)$ is the asset's market price at time T. 
+
 ## My Example 
 
 ## Solved Exercises 
