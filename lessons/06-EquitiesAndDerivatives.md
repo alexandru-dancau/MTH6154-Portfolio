@@ -62,7 +62,7 @@ An option is a derivative contract that gives the buyer the right, but not the o
 | European option | Can only be exercised at expiry |
 | American option | Can be exercised at any time up to and including expiry. |
 
-#### Payoffs of a European Options
+#### Payoffs of European Options
 
 The payoff of a European option depends on the relationship between the market price at expiry $S(T)$ and the strike price $K$, excluding the initial premium.
 
@@ -77,6 +77,8 @@ $$
 $$
 \text{Payoff}=(K-S(T))^+
 $$
+
+> The superscript $+$ means that the payoff equals the value inside the brackets if positive, and zero otherwise.
 
 ## My Example 
 
