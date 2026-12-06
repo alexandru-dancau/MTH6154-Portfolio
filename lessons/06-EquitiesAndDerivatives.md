@@ -1,6 +1,6 @@
 # 6. Equities and Derivatives
 
-[&larr; Previous: Stochastic Interest Rates](04-StochasticInterestRates.md) &middot; [Back to contents](../README.md) 
+[&larr; Previous: Stochastic Interest Rates](05-StochasticInterestRates.md) &middot; [Back to contents](../README.md) 
 >**In one sentence**: In previous chapters, we considered fixed-income securities; Week 6 introduces equities and derivatives, whose values depend on market fluctuations, and explores how derivatives can be used to manage finnancial risk and how fair prices are determined.
 
 ## Summary 
