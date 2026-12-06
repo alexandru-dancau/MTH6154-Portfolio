@@ -127,8 +127,6 @@ The shares currently trade at £100 and pay no dividends. The one-year discount 
 - Portfolio A: One share and a short forward contract entered into at the fair forward price.
 - Portfolio B: One share and one European put option.
 
-Explain the advantages and disadvantages of each hedging strategy, taking the option premium into account.
-
 **Solution Question 1)**
 
 Using the no-arbitrage principle, the fair forward price is calculated as:
