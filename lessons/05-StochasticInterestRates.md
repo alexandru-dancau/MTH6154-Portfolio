@@ -1,5 +1,6 @@
 # 5. Stochastic Interest Rates 
 
+[&larr; Previous: Bonds](04-Bonds.md) &middot; [Back to contents](../README.md) &middot; [Next: Equities and Derivatives &rarr;](05-EquitiesAndDerivatives.md)
 >**In one sentence**: Up until now we have studied interest rates that are known in advance (deterministic); Week 5 treats future interest rates as uncertain (stochastic), modelling them as random variables to calculate the expected value and variance of an investments future value. 
 
 ## Summary 
