@@ -27,15 +27,11 @@ Varying interest rates model allows for interest rates to change year on year. S
 
 Since interest rates can now vary each year, our calculations will be different. Suppose an initial amount $P$ is being deposited at time zero. Let rate $R_i$ be the random interest rate applicable between time $i$ and $i+1$. The growth factor after $n$ years is given by: 
 
-$$
-S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})
-$$
+$$S_n=(1+R_0)(1+R_1)\cdots(1+R_{n-1})$$
 
 Therefore the accumulated value of a deposit $P$ after $n$ years is: 
 
-$$
-PS_n=P\prod_{i=0}^{n-1}(1+R_i)
-$$
+$$PS_n=P\prod_{i=0}^{n-1}(1+R_i)$$
 
 The mean (expected) accumulated value of $PS_n$ and variance satisfy the equations:
 
@@ -65,31 +61,23 @@ If I deposit $P$ at the start of every year then the investment satisfies the re
 
 A continuous random variable $Y$ is said to be log-normally distributed, written as $Y\sim\text{LogNormal}(\mu,\sigma^2)$, if:
 
-$$
-\ln Y\sim\mathcal{N}(\mu,\sigma^2)
-$$
+$$\ln Y\sim\mathcal{N}(\mu,\sigma^2)$$
 
 >+ An important property is that Y is always positive, since the exponential function is strictly positive, in addition this makes the distribution useful in modelling stock prices.
 
 In the previous sections, we calculated the expectation and variance of the accumulated value without necessarily knowing its entire distribution. The advantage of log-normal is that we can determine the distribution of the growth factor itself. Firstly, we assume that the annual growth factors $1+R_i$ are i.i.d. log-normal random variables.
 
-$$
-1+R_i\sim\text{LogNormal}(\mu,\sigma^2)
-$$
+$$1+R_i\sim\text{LogNormal}(\mu,\sigma^2)$$
 
 > Note that here $\mu$ and $\sigma^2$ are the mean and variance of $\ln(1+R_i)$, rather than of $R_i$ itself as in the previous sections.
 
 Since the product of independent log-normal random variables is also log-normally distributed, the growth factor after $n$ years has the distribution:
 
-$$
-S_n=\prod_{i=0}^{n-1}(1+R_i)\sim\text{LogNormal}(n\mu,n\sigma^2)
-$$
+$$S_n=\prod_{i=0}^{n-1}(1+R_i)\sim\text{LogNormal}(n\mu,n\sigma^2)$$
 
 The cumulative distribution function of the growth factor is given by:
 
-$$
-P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)
-$$
+$$P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)$$
 
 where $\Phi$ is the cumulative distribution function of the standard normal distribution, with $x>0$ and $\sigma>0$.
 
@@ -103,9 +91,7 @@ An independent film production company plans to produce a science-fiction short 
 
 The annual growth factors $1+R_i$ are assumed to be independent and identically distributed, with:
 
-$$
-1+R_i\sim\text{LogNormal}(0.04,0.06^2)
-$$
+$$1+R_i\sim\text{LogNormal}(0.04,0.06^2)$$
 
 **1)** Determine the distribution of the growth factor and the accumulated value of the investment after four years.
 
@@ -244,9 +230,7 @@ Pe^{0.035}=1.035620P & \text{with probability }0.7
 
 To calculate the expected accumulated value, we multiply each possible outcome by its corresponding probability and add them together.
 
-$$
-E[Pe^R]=P(0.3e^{0.03}+0.7e^{0.035}) = 1.034070P
-$$
+$$E[Pe^R]=P(0.3e^{0.03}+0.7e^{0.035}) = 1.034070P$$
 
 Therefore, the expected accumulated value is $1.034070P$, representing an expected growth of approximately 3.407%.
 
@@ -266,9 +250,7 @@ $$
 
 Using the same weighted average approach as in part (a):
 
-$$
-E[P(1+R)]=P(0.3(1.03)+0.7(1.035)) = 1.0335P
-$$
+$$E[P(1+R)]=P(0.3(1.03)+0.7(1.035)) = 1.0335P$$
 
 Therefore, the expected growth of the initial deposit is 3.35%, which is slightly lower than under continuous compounding using the same quoted rates.
 
@@ -299,9 +281,7 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 To find the expected interest rate, we multiply each possible interest rate by its corresponding probability and add them together.
 
-$$
-E[R]=0.3\times0.03+0.7\times0.035=0.0335
-$$
+$$E[R]=0.3\times0.03+0.7\times0.035=0.0335$$
 
 Therefore, the expected interest rate is 3.35%.
 
@@ -309,9 +289,7 @@ Therefore, the expected interest rate is 3.35%.
 
 Since the interest rate is continuously compounded, we substitute the expected interest rate calculated in part (a) into the exponential function.
 
-$$
-\exp(E[R])=e^{0.0335}=1.034067
-$$
+$$\exp(E[R])=e^{0.0335}=1.034067$$
 
 The growth factor using the expected interest rate is 1.034 (3 d.p.).
 
@@ -319,13 +297,9 @@ The growth factor using the expected interest rate is 1.034 (3 d.p.).
 
 Unlike in part (b), we first calculate the growth factor for each possible interest rate and then take their weighted average.
 
-$$
-E[\exp(R)]=0.3e^{0.03}+0.7e^{0.035}
-$$
+$$E[\exp(R)]=0.3e^{0.03}+0.7e^{0.035}$$
 
-$$
-=1.034070
-$$
+$$=1.034070$$
 
 Therefore, the expected growth factor is 1.034 (3 d.p.).
 
@@ -333,9 +307,7 @@ Therefore, the expected growth factor is 1.034 (3 d.p.).
 
 No, as demonstrated by our answers in parts (b) and (c):
 
-$$
-E[\exp(R)]>\exp(E[R])
-$$
+$$E[\exp(R)]>\exp(E[R])$$
 
 This is explained by Jensen's inequality, since the exponential function is strictly convex. Calculating the growth factor using the expected interest rate is not the same as calculating the expected growth factor. Although the difference is small, using the expected interest rate underestimates the expected growth factor.
 
