@@ -43,9 +43,7 @@ As with all derivatives, forward contracts can be used for both hedging and spec
 
 **Fair forward price** is the price agreed today for the future purchase or sale of an underlying asset, such that no arbitrage opportunity exists.
 
-$$
-F=\frac{S(0)}{D(T)}
-$$
+$$F=\frac{S(0)}{D(T)}$$
 
 + $S(0)$ = Current price of the underlying asset (spot price).
 + $D(T)$ = Discount factor to time $T$.
@@ -69,15 +67,11 @@ The payoff of a European option depends on the relationship between the market p
 
 **Call option:** Exercised if $S(T)>K$, allowing the holder to buy the asset below its market value.
 
-$$
-\text{Payoff}=(S(T)-K)^+
-$$
+$$\text{Payoff}=(S(T)-K)^+$$
 
 **Put option:** Exercised if $S(T)<K$, allowing the holder to sell the asset above its market value.
 
-$$
-\text{Payoff}=(K-S(T))^+
-$$
+$$\text{Payoff}=(K-S(T))^+$$
 
 > The superscript $+$ means that the payoff equals the value inside the brackets if positive, and zero otherwise.
 
@@ -87,9 +81,7 @@ Although pricing an option generally requires a model for the future share price
 
 For this relationship to hold, both options must be written on the same non-dividend-paying share and have the same strike price $K$ and expiry date $T$.
 
-$$
-S(0)+P=C+KD(T)
-$$
+$$S(0)+P=C+KD(T)$$
 
 - $S(0)$ = Current share price.
 - $P$ = Price of the European put option.
@@ -99,9 +91,7 @@ $$
 
 If interest is continuously compounded, we can substitute $D(T)=e^{-rT}$ into the formula:
 
-$$
-S(0)+P=C+Ke^{-rT}
-$$
+$$S(0)+P=C+Ke^{-rT}$$
 
 To understand why this relationship holds, consider two portfolios:
 
@@ -131,15 +121,11 @@ The shares currently trade at £100 and pay no dividends. The one-year discount 
 
 Using the no-arbitrage principle, the fair forward price is calculated as:
 
-$$
-F=\frac{S(0)}{D(T)}
-$$
+$$F=\frac{S(0)}{D(T)}$$
 
 Substituting the current share price and the one-year discount factor:
 
-$$
-F=\frac{100}{0.94}=106.38 \quad \text{(2 d.p.)}
-$$
+$$F=\frac{100}{0.94}=106.38 \quad \text{(2 d.p.)}$$
 
 Therefore, the investor can enter into a short forward contract today to lock in a selling price of £106.38 per share in one year's time, regardless of future share price fluctuations.
 
@@ -147,25 +133,17 @@ Therefore, the investor can enter into a short forward contract today to lock in
 
 Since both European options have the same underlying share, strike price and expiry date, we can apply put-call parity:
 
-$$
-S(0)+P=C+KD(T)
-$$
+$$S(0)+P=C+KD(T)$$
 
 Rearranging to find the put option price:
 
-$$
-P=C+KD(T)-S(0)
-$$
+$$P=C+KD(T)-S(0)$$
 
 Substituting the given values:
 
-$$
-P=9.50+100(0.94)-100
-$$
+$$P=9.50+100(0.94)-100$$
 
-$$
-P=3.50
-$$
+$$P=3.50$$
 
 Therefore, the fair premium of the European put option is £3.50 per share.
 
@@ -175,13 +153,9 @@ Therefore, the fair premium of the European put option is £3.50 per share.
 
 The value of the share at expiry is $S(T)$, while the payoff from the short forward contract is $F-S(T)$. Combining these gives:
 
-$$
-V_A(T)=S(T)+(F-S(T))=F
-$$
+$$V_A(T)=S(T)+(F-S(T))=F$$
 
-$$
-V_A(T)=106.38
-$$
+$$V_A(T)=106.38$$
 
 Therefore, the portfolio guarantees a value of approximately £106.38 at expiry, regardless of the future share price.
 
@@ -189,9 +163,7 @@ Therefore, the portfolio guarantees a value of approximately £106.38 at expiry,
 
 Combining the value of the share with the payoff of the put option gives:
 
-$$
-V_B(T)=S(T)+(100-S(T))^+
-$$
+$$V_B(T)=S(T)+(100-S(T))^+$$
 
 If the share price falls below £100, the investor can exercise the put option and sell the share for £100. However, if the share price rises above £100, the investor can let the option expire and benefit from the increase in share price.
 
@@ -231,23 +203,17 @@ Write down an expression of 'put-call parity' if interest is continuously-compou
 
 The general expression for put-call parity is:
 
-$$
-C-P=S(0)-KD(T)
-$$
+$$C-P=S(0)-KD(T)$$
 
 where $C$ and $P$ are the prices of European call and put options on the same non-dividend-paying share, with strike price $K$ and expiry date $T$.
 
 Under continuous compounding at a constant interest rate $r$, the discount factor is:
 
-$$
-D(T)=e^{-rT}
-$$
+$$D(T)=e^{-rT}$$
 
 Substituting this into the original formula gives:
 
-$$
-C-P=S(0)-Ke^{-rT}
-$$
+$$C-P=S(0)-Ke^{-rT}$$
 
 
 ## Spreadsheet
