@@ -110,35 +110,24 @@ Assuming an effective market interest rate of 5%:
 
 #### 1.(PV) and (NPV)
 
-$$
-PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}
-$$
+$$PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
 Substituting our values:
 
-$$
-PV=\frac{15000}{1.05}+\frac{13000}{(1.05)^2}
-$$
+$$PV=\frac{15000}{1.05}+\frac{13000}{(1.05)^2}$$
 
-$$
-PV\approx 26077.10
-$$
+$$PV\approx 26077.10$$
 
 Therefore, the present value of the future cash flows is £26,077.10.
 
 To calculate the NPV, we subtract the initial investment from the present value of the future cash flows.
 
-$$
-NPV=PV-P
-$$
+$$NPV=PV-P$$
 
-$$
-NPV=26077.10-20000
-$$
+$$NPV=26077.10-20000$$
 
-$$
-NPV=6077.10
-$$
+
+$$NPV=6077.10$$
 
 Therefore, the net present value is £6,077.10.
 
@@ -146,31 +135,21 @@ Therefore, the net present value is £6,077.10.
 
 To calculate the IRR, we need to find the interest rate at which the present value of the future cash flows equals the initial investment.
 
-$$
-20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}
-$$
+$$20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}$$
 
 Rearraging and simplifying gives:
 
-$$
-20r^2+25r-8=0
-$$
+$$20r^2+25r-8=0$$
 
 Solving:
 
-$$
-r=\frac{-25\pm\sqrt{25^2-4(20)(-8)}}{2(20)}
-$$
+$$r=\frac{-25\pm\sqrt{25^2-4(20)(-8)}}{2(20)}$$
 
-$$
-r=\frac{-25\pm\sqrt{1265}}{40}
-$$
+$$r=\frac{-25\pm\sqrt{1265}}{40}$$
 
 This gives us two solutions:
 
-$$
-r\approx0.26417 \quad \text{or} \quad r\approx-1.51417
-$$
+$$r\approx0.26417 \quad \text{or} \quad r\approx-1.51417$$
 
 We discard the negative solution since the effective interest rate must be $r>-1$ and so -151.42% is below -100%. Therefore, the IRR is approximately **26.42%**.
 
@@ -187,45 +166,32 @@ Calculate the internal rate of return of an investment that, for an initial £1,
 
 Using the IRR equation:
 
-$$
-P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}
-$$
+$$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
 Substituting the initial investment and future cash flows:
 
-$$
-1000=\frac{500}{(1+r)^2}+\frac{750}{(1+r)^4}
-$$
+$$1000=\frac{500}{(1+r)^2}+\frac{750}{(1+r)^4}$$
 
 Let $x=(1+r)^2$. Therefore:
 
-$$
-1000=\frac{500}{x}+\frac{750}{x^2}
-$$
+$$1000=\frac{500}{x}+\frac{750}{x^2}$$
 
 Simplifying and rearranging gives:
 
-$$
-x^2-0.5x-0.75=0
-$$
+$$x^2-0.5x-0.75=0$$
 
 Using the quadratic formula:
 
-$$
-x\approx-0.651388 \quad \text{or} \quad x\approx1.151388
-$$
+$$x\approx-0.651388 \quad \text{or} \quad x\approx1.151388$$
 
 Since $x=(1+r)^2>0$, we reject the negative solution.
 
 Substituting back:
 
-$$
-(1+r)^2=1.151388
-$$
+$$(1+r)^2=1.151388$$
 
-$$
-r=\sqrt{1.151388}-1
-$$
+
+$$r=\sqrt{1.151388}-1$$
 
 Therefore, the **IRR is approximately 7.30%**.
 
@@ -239,34 +205,26 @@ c) the first payement is in 10 years.
 #### a)
 The Present Value of A perpetuity is $C/r$ as there is infinite payements.
 
-$$
-PV=\frac{C}{r}=\frac{2500}{0.04}=62500
-$$
+$$PV=\frac{C}{r}=\frac{2500}{0.04}=62500$$
 
 Therefore, the present value is **£62,500**.
 
 #### b)
  Since the first payment is today $(t=0)$ so we already have £2500 therefore the present value is: 
 
- $$
- PV = 2,500+62,5000 = £65,000
- $$
+ $$PV = 2,500+62,5000 = £65,000$$
 
 #### c)
 The first payment of the perpetuity is in year 10, followed by another 2500 every year. 
 
 The perpetuity formula assumes the first payment is received one year after the valuation date. Therefore, since payments begin in year 10, we first calculate the value of the perpetuity in year 9:
 
-$$
-V_9=\frac{2500}{0.04}=62500
-$$
+$$V_9=\frac{2500}{0.04}=62500$$
 
 To find what this amount is worth today, we discount 
 it back 9 years using the present value formula:
 
-$$
-PV=\frac{62500}{(1.04)^9}\approx43911.67
-$$
+$$PV=\frac{62500}{(1.04)^9}\approx43911.67$$
 
 Therefore, the present value is **£43,911.67**.
 
