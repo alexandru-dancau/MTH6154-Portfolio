@@ -49,23 +49,17 @@ To explain how a bond is fairly priced we begin with the **no-arbitrage principl
 
 By the law of one price under no-arbitrage, the **fair price of a bond** is equal to the present value of its future cash flows. Which also implies the fact that NPV is equal to 0.
 
-$$
-P_0=PV
-$$
+$$P_0=PV$$
 
 Furthermore, the price of a unit zero-coupon bond (a bond paying £1 at maturity) equals its corresponding discount factor:
 
-$$
-V_T=D(T)
-$$
+$$V_T=D(T)$$
 
 ### Bond yield 
 
 Bond yield is the internal rate of return (IRR) of purchasing a bond at its issue price. Unlike pricing a bond, here the price is known and we solve for the interest rate that makes the present value of the cash flows equal to it. 
 
-$$
-P_0=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{T_i}}+\frac{RP}{(1+r)^{T_n}}
-$$
+$$P_0=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{T_i}}+\frac{RP}{(1+r)^{T_n}$$
 
 + $P_0$ = Issue price 
 + $r$ = Bond yield (annual effective interest rate (IRR))
@@ -78,9 +72,7 @@ In reality, a 4 year deposit and a 15 year deposit may earn different rates; thi
 
 The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specificed future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities $T$ (usually upward sloping). 
 
-$$
-s_T=(1+r_T T)^{\frac{1}{T}}-1
-$$
+$$s_T=(1+r_T T)^{\frac{1}{T}}-1$$
 
 + $s_T$ = Annual effective spot rate for maturity $T$.
 + $r_T$ = Quoted simple annualised interest rate for maturity $T$.
@@ -90,9 +82,7 @@ $$
 
 A forward rate $f_{n_1,n_2}$ is the fair (no-arbitrage) interest rate for borrowing or lending from times $n_1$ to $n_2$, determined entirely by today's spot rates. 
 
-$$
-f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1
-$$
+$$f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2-n_1}}-1$$
 
 + $f_{n_1,n_2}$ = Annual effective forward rate between times $n_1$ and $n_2$.
 + $s_{n_1}$ = Spot rate for maturity $n_1$.
@@ -163,9 +153,7 @@ The future payments received from the bond exactly cover the loan repayments.
 
 The investor makes an immediate risk-free profit of:
 
-$$
-10,185.98-9,900=285.98
-$$
+$$10,185.98-9,900=285.98$$
 
 Therefore, the investor can make a **risk-free profit of £285.98** without committing any of their own money.
 
