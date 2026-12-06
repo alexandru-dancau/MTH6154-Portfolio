@@ -13,9 +13,7 @@ $$ {E}[P(1+R)^n]=P{E}[(1+R)^n] $$
 
 Note that using the expected interest rate to calculate the accumulated value is not generally the same as calculating the expected accumulated value, as shown by Jensen's inequality:
 
-$$
-PE[(1+R)^n]\geq P(1+E[R])^n
-$$
+$$PE[(1+R)^n]\geq P(1+E[R])^n$$
 
 Additionally, to measure how spread out the possible accumulated values are, we calculate the variance. Let $S_n=(1+R)^n$ be the growth factor after $n$ years.
 
