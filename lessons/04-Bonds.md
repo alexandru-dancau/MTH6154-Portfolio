@@ -59,7 +59,7 @@ $$V_T=D(T)$$
 
 Bond yield is the internal rate of return (IRR) of purchasing a bond at its issue price. Unlike pricing a bond, here the price is known and we solve for the interest rate that makes the present value of the cash flows equal to it. 
 
-$$P_0=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{T_i}}+\frac{RP}{(1+r)^{T_n}$$
+$$P_0=\sum_{i=1}^{n}\frac{C_i}{(1+r)^{T_i}}+\frac{RP}{(1+r)^{T_n}}$$
 
 + $P_0$ = Issue price 
 + $r$ = Bond yield (annual effective interest rate (IRR))
