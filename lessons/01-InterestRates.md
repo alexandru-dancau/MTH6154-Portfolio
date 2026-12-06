@@ -18,9 +18,7 @@ Some other common cases include: $n=1$ yearly, $n=2$ semi-annual, $n=4$ quartely
 ### Normal vs Effective interest rates
 Because interest is also earned (or paid) on previously accumulated interest, how often interest is added affects how much money actually grows. Therefore, the **nominal interest rate** (the quoted annual rate) alone can be misleading. To compare interest fairly, we convert them into **effective interest rates**, which measures the actual percentage growth over one year, taking compounding into account.
 
-$$
-r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1
-$$
+$$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 
 -Where amount after one year is $P(1+r/n)^n$ 
 The **effective rate** measures the overall effect of interest over one year. This is the number UK lenders publish (APR), to help borrowers understand the true cost of borrowing. 
@@ -36,9 +34,7 @@ $. Therefore if interest is continously compounded n times a year, $P(e^r)^T = P
 ### Variable interest Rates
 Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is know as the **instantenous rate** at time t, assuming continous compunding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
 
-$$
-P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)
-$$
+$$P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)$$
 
 where $P(0)$ is the inital amount deposited. 
 The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The efffective rate now depends on time T, how long you deposited/loaned, and this is equal to $r_{\text{eff}}(T)=e^{\bar{r}(T)}-1$.
@@ -46,9 +42,7 @@ The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $
 ### Inflation 
 Over time the purchasing power of money decreases due to inflation eroding the value of money, hence pices increasing. So we factor this in through **inflation adjusted interest rate**
 
-$$
-r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}
-$$
+$$r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}$$
 
 Depending on the question asked we either use the effective interest rate ($r_{\text{eff}}$) or the nominal interest rate ($r$) to calculate inflation adjusted interest rate. 
 
@@ -114,9 +108,7 @@ The yield curve represents the average instatenous interest rate between time (0
 
 Using the yield curve, the accumulated bank balance at time $t$ is:
 
-$$
-P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s)\,ds\right)
-$$
+$$P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s)\,ds\right)$$
 
 where $P$ is the initial amount deposited.
 
@@ -125,21 +117,15 @@ Credit card company A charges a $23.4%$ nominal rate compounded daily, credit ca
 
 **Company A — Daily compounding**
 
-$$
-r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\\%
-$$
+$$r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\\%$$
 
 **Company B — Monthly compounding**
 
-$$
-r_{\text{eff}}=\left(1+\frac{0.235}{12}\right)^{12}-1= 26.2\\%
-$$
+$$r_{\text{eff}}=\left(1+\frac{0.235}{12}\right)^{12}-1= 26.2\\%$$
 
 **Company C — Annual compounding**
 
-$$
-r_{\text{eff}}=(1+0.242)-1=24.2\\%
-$$
+$$r_{\text{eff}}=(1+0.242)-1=24.2\\%$$
 
 >Therefore Company C offers the best credit card since it has the lowest effective interest rate.
 
