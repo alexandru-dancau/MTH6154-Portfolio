@@ -118,13 +118,13 @@ An investor owns shares in an electric bicycle manufacturer that is launching a 
 
 The shares currently trade at £100 and pay no dividends. The one-year discount factor is $D(1)=0.94$, and a European call option with strike price £100 and expiry of one year costs £9.50.
 
-**1)** Calculate the fair one-year forward price.
+**1)** Calculate the fair one-year forward price?
 
-**2)** Using put-call parity, calculate the price of the equivalent European put option.
+**2)** Using put-call parity, calculate the price of the equivalent European put option?
 
-**3)** Plot and compare the values at expiry of the following portfolios:
+**3)** Plot the values of portfolios A and B at expiry?
 
-- Portfolio A: One share and a short forward contract entered into at the fair forward price.
+- Portfolio A: One share and a short forward contract.
 - Portfolio B: One share and one European put option.
 
 **Solution Question 1)**
