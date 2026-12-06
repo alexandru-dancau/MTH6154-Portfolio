@@ -9,9 +9,7 @@
 
 The Present Value of a cash flow stream varies as the interest rate $r$ changes. To analyse this relationship, we express present value as a function of interest rate. 
 
-$$
-V(r)=\sum_{i=1}^{m}C_iD(t_i;r)
-$$
+$$V(r)=\sum_{i=1}^{m}C_iD(t_i;r)$$
 
 + $V(r)$ is the present value of the cash flow stream
 + $C_(i)$ is the amount of the cash flow at time i.
@@ -24,18 +22,13 @@ This means that when interest rates rise, the present values of both assets and 
 
 **Effective Duration** measures how sensitive the present value of a cash flow stream is to changes in interest rates. The slope $V'(r)$ tells us how fast $V$ changes. Dividing by $V(r)$ we standardise $V'(r)$ to remove the monetary units so we measure the relative change in present value. 
 
-$$
-\nu=-\frac{V'(r)}{V(r)}
-$$
+$$\nu=-\frac{V'(r)}{V(r)}$$
 
 The minus sign is included to counteract the negative derivative of present value, ensuring that effective duration is positive for a positive cash flow stream.
 
 #### Duration 
 
-$$
-\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}
-{\sum_{i=1}^{m}C_iD(t_i)}
-$$
+$$\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}{\sum_{i=1}^{m}C_iD(t_i)}$$
 
 **Duration** is the average time it takes to receive future cash flows measured in years, weighted by their present values. Their respective weights are given by $w_i=C_iD(t_i)$, which represents the present values of each payment. For positive cash flows, all weights are positive, so the duration lies between the first and last payment dates. Duration ($\tau$) and effective duration ($\nu$) are equal when interest is continuously compounded ($\tau=\nu$). However, their relationship depends on the compounding method:
 
