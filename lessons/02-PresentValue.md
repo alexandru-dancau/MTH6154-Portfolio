@@ -1,7 +1,7 @@
 # 2. Present Value
 
 [&larr; Previous: Interest Rates](01-InterestRates.md) &middot; [Back to contents](../README.md) &middot; [Next: Immunisation &rarr;](03-Immunisation.md)
->**In short**: Present values is a key topic in our studies it allows us to express future payements(cashflows) in todays money, enabling us to compare cash flows occuring at different times and determine whether financial investments are benefitial.
+>**In one sentence**: Present values is a key topic in our studies it allows us to express future payements(cashflows) in todays money, enabling us to compare cash flows occuring at different times and determine whether financial investments are benefitial.
 
 ## Summary 
 ### Present Value and Cashflows: 
