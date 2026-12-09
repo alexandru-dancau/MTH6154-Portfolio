@@ -215,5 +215,8 @@ Substituting this into the original formula gives:
 
 $$C-P=S(0)-Ke^{-rT}$$
 
-
 ## Spreadsheet
+
+[06-EquitiesAndDerivatives.xlsx](https://github.com/user-attachments/files/36096507/06-EquitiesAndDerivatives.xlsx)
+
+
