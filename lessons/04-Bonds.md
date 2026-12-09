@@ -257,5 +257,7 @@ $$f_{1,3}=0.0890$$
 
 Therefore, the 2-year forward rate is **8.90%** (2 d.p.). This is the fair annual effective interest rate that can be agreed today for borrowing or lending money from year 1 to year 3.
 
-
 ## Spreadsheet
+
+[04-Bonds.xlsx](https://github.com/user-attachments/files/36096425/04-Bonds.xlsx)
+
