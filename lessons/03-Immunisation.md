@@ -105,7 +105,7 @@ Assuming an interest rate of 4% per annum, compounded continuously:
 
 3. Calculate the convexity of the assets and liability to determine whether Redington immunisation is achieved.
 
-4. Calculate the team's net financial position (PV of assets minus PV of liability) if the interest rate increases to 5% or decreases to 3%, keeping the bond payments fixed. Comment on your results.
+4. Calculate the team's net financial position (PV of assets minus PV of liability) if the interest rate increases to 5% or decreases to 3%, keeping the bond payments fixed.
 
 #### 1. Present value and duration of the liability
 
