@@ -18,4 +18,4 @@ module MTH6154 Financial Mathematics I.
 - Help setting up the GitHub repository and uploading the template.
 - Checking for grammatical errors and accuracy.
 - Debugging Excel formula errors.
-- Help understand module content.
+- Help understanding module content.
