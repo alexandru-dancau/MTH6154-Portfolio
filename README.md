@@ -15,4 +15,7 @@ module MTH6154 Financial Mathematics I.
 | 6 | Equities and derivatives | [notes](lessons/06-EquitiesAndDerivatives.md) | [xlsx](spreadsheets/06-EquitiesAndDerivatives.xlsx) |
 
 ## AI use
-- Claude: help setting up the GitHub repository and uploading the template.
+- Help setting up the GitHub repository and uploading the template.
+- Checking for grammatical errors and accuracy.
+- Debugging Excel formula errors.
+- Help understand module content.
