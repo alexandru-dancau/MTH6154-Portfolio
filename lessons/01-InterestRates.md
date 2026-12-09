@@ -1,4 +1,5 @@
-# 1. Interest rates
+# 1. Interest rates[01-InterestRates.xlsx](https://github.com/user-attachments/files/36096294/01-InterestRates.xlsx)
+
 
 [Back to contents](../README.md) &middot; [Next: Present Value &rarr;](02-PresentValue.md)
 >**In one sentence**: £100 today is usually worth more than £100 next year. Understanding compounding, nominal and effective interest rates, how rates change over time, and inflation allows us to compare financial opportunities on a consistent basis and understand the true value of money over time.
@@ -131,5 +132,6 @@ $$r_{\text{eff}}=(1+0.242)-1=24.2\\%$$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[01-InterestRates.xlsx](https://github.com/user-attachments/files/36096315/01-InterestRates.xlsx) 
+: what it
 does, which cells to change and what to look at.
