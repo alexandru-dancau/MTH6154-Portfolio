@@ -210,9 +210,9 @@ Since the convexity of the assets is greater than that of the liability, all thr
 
 Therefore, we have **Redington immunisation**.
 
-#### 4. Effect of changes in interest rates
+#### 4. Effect of changes in interest rates (Immunisation)
 
-To test whether immunisation protects the team's financial position, we calculate the net present value of the assets and liability at different interest rates, keeping the bond payments fixed.
+To see how movements in interest rates affect the team's financial position, we calculate the net present value of the assets and liability at different interest rates, keeping the bond payments fixed.
 
 $$V(r)=V_A(r)-V_L(r)$$
 
@@ -248,7 +248,7 @@ Using unrounded values:
 
 $$V(0.03)=5028.87$$
 
-The team has a positive net financial position of **£5,028.87**.
+From this example, we see how immunisation protects the team's net financial position against small changes in interest rate, because  when interest rate decrease to 3%, the team has a positive net financial position of $**£5,028.87**$, and when rates increase to 5% the position remains positive at $**£4,430.57**$.
 
 **Summary of results**
 
