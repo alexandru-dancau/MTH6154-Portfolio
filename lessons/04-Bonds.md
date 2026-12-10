@@ -18,7 +18,7 @@ Bonds are classified as **fixed income securities** because their cashflows are 
 | **Coupon rate** | The annual coupon amount expressed as a percentage of the face value.|
 | **Redemption value** | The agreed value repaid to the bondholder at expiry. Calculated as the formula $R × Face Value$, where R is the redemption factor: $R=1$ (at par), $R<1$ (below par), $R>1$ (above par).|
 | **Zero-coupon bond** | A bond that makes no coupon payments and only pays its redemption value at maturity. |
-| **Fixed-income security** | A financial instrument with predetermined cash flows.|
+| **Fixed-income security** | A security with predetermined cash flows.|
 | **Coupon payment** | A regular interest payment made to the investor.|
 
 ### Present Value of a bond 
