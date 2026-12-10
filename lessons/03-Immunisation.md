@@ -248,7 +248,7 @@ Using unrounded values:
 
 $$V(0.03)=5028.87$$
 
-From this example, we see how immunisation protects the team's net financial position against small changes in interest rate, because  when interest rate decrease to 3%, the team has a positive net financial position of **£5,028.87**, and when rates increase to 5% the position remains positive at **£4,430.57**.
+From this example, we see how immunisation protects the team's net financial position against small changes in interest rates, because when the interest rate decreases to 3%, the team has a positive net financial position of **£5,028.87**, and when rates increase to 5% the position remains positive at **£4,430.57**.
 
 **Summary of results**
 
