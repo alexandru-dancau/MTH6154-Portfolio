@@ -124,15 +124,15 @@ Therefore, the cash-flow stream from the investor's perspective is:
 | 1 | +500 |
 | 2 | +10,700 |
 
-The final payment includes both the redemption payment and the final coupon.
+As we can see from the table abovve the final payment includes both the redemption payment and the final coupon.
 
-Using the given spot rates, the no-arbitrage price is calculated by discounting each future payment using its corresponding spot rate:
+Using the spot rates, the no-arbitrage price is calculated by discounting each future cashflow using its corresponding spot rate:
 
 $$PV=\frac{500}{1.04}+\frac{10,700}{(1.05)^2}$$
 
 $$PV=10,185.98 \quad \text{(2 d.p.)}$$
 
-Therefore, the no-arbitrage price of the bond is **£10,185.98**.
+Price of the bond is **£10,185.98**.
 
 #### Question 2) 
 Since the issue price (£9,900) is lower than the no-arbitrage price (£10,185.98), the bond is undervalued and an arbitrage opportunity exists.
