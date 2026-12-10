@@ -115,9 +115,9 @@ Plugging in our values:
 
 $$V_L(0.04)=10000000e^{-0.04(6)}$$
 
-$$V_L(0.04)\approx7866278.61$$
+$$V_L(0.04)=7866278.61$$
 
-Therefore, the present value of the liability is **£7,866,278.61**.
+Present value of the liability is **£7,866,278.61**.
 
 Since the liability consists of a single payment in six years' time, its duration is simply:
 
