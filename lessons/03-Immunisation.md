@@ -12,7 +12,7 @@ The Present Value of a cash flow stream varies as the interest rate $r$ changes.
 $$V(r)=\sum_{i=1}^{m}C_iD(t_i;r)$$
 
 + $V(r)$ is the present value of the cash flow stream
-+ $C_(i)$ is the amount of the cash flow at time i.
++ $C_i$ is the amount of the cash flow at time i.
 + $D(t_i;r)$ is the discount factor for time t_i at interest rate r
 + m is the total number of cashflows
 
