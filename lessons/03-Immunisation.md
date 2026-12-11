@@ -407,7 +407,8 @@ This shows that the company has an approximate profit of **£94,836.49** followi
 
 ## Spreadsheet
 
-[03-Immunisation.xlsx](https://github.com/user-attachments/files/36096396/03-Immunisation.xlsx)
+[Download Week 3 Excel spreadsheet](../spreadsheets/03-Immunisation.xlsx)
+
 
 
 
