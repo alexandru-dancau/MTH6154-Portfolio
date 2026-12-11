@@ -313,7 +313,7 @@ This is explained by Jensen's inequality, since the exponential function is stri
 
 ## Spreadsheet
 
-[Download Week 5 Excel spreadsheet](../spreadsheets/05-StochasticInterestRates.xlsx)
+[Download Week 5 Excel spreadsheet](../spreadsheets/05-StochasticInterestRates.xlsx). For the Week 5 spreadsheet, we simulate 10,000 possible outcomes for a £50,000 investment to see the possible final investment values. Each year's growth factor is random and log-normally distributed. Overall, this estimates the chance of reaching the target of £65,000 required to buy a TV production truck. Change the turquoise cells to see how the probability of reaching the target changes. Pressing F9 generates new simulations and updates the histogram. 
 
 
 
