@@ -259,5 +259,5 @@ Therefore, the 2-year forward rate is **8.90%** (2 d.p.). This is the fair annua
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](https://github.com/user-attachments/files/36096425/04-Bonds.xlsx)
+[Download Week 4 Excel spreadsheet](../spreadsheets/04-Bonds.xlsx)
 
