@@ -131,6 +131,4 @@ $$r_{\text{eff}}=(1+0.242)-1=24.2\\%$$
 
 ## Spreadsheet
 
-[Download Week 1 Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx)
-: what it
-does, which cells to change and what to look at.
+[Download Week 1 Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx). In the first tab of this spreadsheet (Accounts), we compare three savings accounts which have different compounding frequencies and we see how the effective rates, real rates, and the final balances change with different cell inputs. For the second worksheet (Growth), we have a graph showcasing the investment growth of a principal amount over a period of twenty years and showing how it grows with different interest and compounding methods. The turquoise cells can be changed in both worksheets.
