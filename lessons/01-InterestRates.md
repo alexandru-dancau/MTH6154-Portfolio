@@ -131,6 +131,6 @@ $$r_{\text{eff}}=(1+0.242)-1=24.2\\%$$
 
 ## Spreadsheet
 
-[Download Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx)
+[Download Week 1 Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx)
 : what it
 does, which cells to change and what to look at.
