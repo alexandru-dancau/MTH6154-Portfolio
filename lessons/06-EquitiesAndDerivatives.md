@@ -217,6 +217,5 @@ $$C-P=S(0)-Ke^{-rT}$$
 
 ## Spreadsheet
 
-[Download Week 6 Excel spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
-
+[Download Week 6 Excel spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx). In the first tab of this spreadsheet (Forward vs put), we compare two ways of hedging against falling share prices: a short forward and a put option. It uses put-call parity to price the put. You can change the turquoise cells to observe how prices and portfolio values change. For the second tab (Payoff Explorer), we can select one of four strategies from the dropdown menu to observe the selected strategy's payoff, profit, and break-even price.
 
