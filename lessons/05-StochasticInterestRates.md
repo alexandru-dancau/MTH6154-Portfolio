@@ -312,3 +312,8 @@ $$E[\exp(R)]>\exp(E[R])$$
 This is explained by Jensen's inequality, since the exponential function is strictly convex. Calculating the growth factor using the expected interest rate is not the same as calculating the expected growth factor. Although the difference is small, using the expected interest rate underestimates the expected growth factor.
 
 ## Spreadsheet
+
+[Download Excel spreadsheet](../spreadsheets/05-StochasticInterestRates.xlsx)
+
+
+
