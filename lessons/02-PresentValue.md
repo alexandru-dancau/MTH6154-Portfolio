@@ -230,7 +230,7 @@ Therefore, the present value is **£43,911.67**.
 
 ## Spreadsheet
 
-[Download Week 2 Excel spreadsheet](../spreadsheets/02-PresentValue.xlsx)
+[Download Week 2 Excel spreadsheet](../spreadsheets/02-PresentValue.xlsx). For Week 2, the spreadsheet calculates the present value of future cashflows, NPV, and IRR in order to determine if an investment in a wrestling promotion is worthwhile. 
 
 
 
