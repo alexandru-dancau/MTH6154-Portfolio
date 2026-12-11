@@ -217,6 +217,6 @@ $$C-P=S(0)-Ke^{-rT}$$
 
 ## Spreadsheet
 
-[Download Excel spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
+[Download Week 6 Excel spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
 
 
