@@ -230,7 +230,7 @@ Therefore, the present value is **£43,911.67**.
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](https://github.com/user-attachments/files/36096355/02-PresentValue.xlsx)
+[Download Week 2 Excel spreadsheet](../spreadsheets/02-PresentValue.xlsx)
 
 
 
