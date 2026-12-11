@@ -407,7 +407,7 @@ This shows that the company has an approximate profit of **£94,836.49** followi
 
 ## Spreadsheet
 
-[Download Week 3 Excel spreadsheet](../spreadsheets/03-Immunisation.xlsx)
+[Download Week 3 Excel spreadsheet](../spreadsheets/03-Immunisation.xlsx). In the first tab of Week 3 we have Bond plan, we carry on with the same theme of the wrestling promotion example used earlier but now calculates how much to invest to achieve Redington Immunisation and ensure that the £500,000 can be paid in full while protecting against small changes in interest rates. For tab 2 (Checks), we are checking whether the three conditions of Redington Immunisation are satisfied and also show a graph of the interest rates against surplus. The turquoise cells in the first worksheet can be changed. 
 
 
 
