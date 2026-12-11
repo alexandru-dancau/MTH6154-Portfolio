@@ -259,5 +259,4 @@ Therefore, the 2-year forward rate is **8.90%** (2 d.p.). This is the fair annua
 
 ## Spreadsheet
 
-[Download Week 4 Excel spreadsheet](../spreadsheets/04-Bonds.xlsx). In this spreadsheet we compare three bonds by calculating their fair prices and yields to maturity 
-
+[Download Week 4 Excel spreadsheet](../spreadsheets/04-Bonds.xlsx). In this spreadsheet, we compare three bonds by calculating their fair prices and yields to maturity. Change the turquoise cells to see how the results change and observe the relationship between bond prices and yields in the graph.
