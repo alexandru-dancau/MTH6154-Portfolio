@@ -1,49 +1,49 @@
 # 2. Present Value
 
 [&larr; Previous: Interest Rates](01-InterestRates.md) &middot; [Back to contents](../README.md) &middot; [Next: Immunisation &rarr;](03-Immunisation.md)
->**In one sentence**: Present value is a key topic in our studies as it allows us to express future payements(cashflows) in today's money, enabling us to compare cash flows occurring at different times and determine whether financial investments are benefitial.
+>**In one sentence**: Present value is a key topic in our studies as it allows us to express future payments (cashflows) in today's money, enabling us to compare cash flows occurring at different times and determine whether financial investments are beneficial.
 
 ## Summary 
-### Present Value and Cashflows: 
-**Cash Flow**= This is a payement received or made at a particular point in time, whereas a **cash flow stream** is a sequence of payements (for instance twice per year).
+### Present Value and Cash flows: 
+**Cash Flow**= This is a payment received or made at a particular point in time, whereas a **cash flow stream** is a sequence of payments (for instance twice per year).
 
-**Present Value** of a single future payement $V$ is defined by 
+**Present Value** of a single future payment $V$ is defined by 
 
 $$PV(V)= \frac{V}{(1+r)^t}$$
 
-+ $t$ is the number of years until payement is received
++ $t$ is the number of years until payment is received
 
-+ $r$ is the annual interest rate (assuming compounded annually)
++ $r$ is the annual interest rate (assuming annual compounding)
 
 + $V$ is the amount received in the future  
 
 $$PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$$
 
->This represents the present value of a single future payement received in t years, where interest is compounded n times per year. 
+>This represents the present value of a single future payment received in t years, where interest is compounded n times per year. 
 
-**PV of a cash-flow stream**: Same idea applies but now we have a **stream of cashflows** (many future payements) we receive not just one single future payement. 
+**PV of a cash-flow stream**: Same idea applies but now we have a **stream of cash flows** (many future payments) we receive not just one single future payment. 
 
 $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
-+ $a_i$ is the payement received at the end of each year i. 
++ $a_i$ is the payment received at the end of each year i. 
 
-+ r is the annual interest rate assuming its compounded annually.
++ r is the annual interest rate assuming it is compounded annually.
 
-+ n is the total number of payements
++ n is the total number of payments
  
 ### Perpetuities
-A **Perpetuity** pays its owner an amount $a>0$ at the end of every year indefinitely which means that the sequence of payements continues forever.
+A **Perpetuity** pays its owner an amount $a>0$ at the end of every year indefinitely which means that the sequence of payments continues forever.
 
 $$ PV(a)=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i} $$
 $$ \boxed{PV(a)=\frac{a}{r}} $$
 
-As we can see using the infinite sum of a gemoetric series we get the Present value of a **perpetuity** $\boxed{PV(a)=\frac{a}{r}}$. One key thing to note is that even though pereptuities last forever their present value can still be finite due to future payements are worth less today. 
+As we can see using the infinite sum of a geometric series we get the Present value of a **perpetuity** $\boxed{PV(a)=\frac{a}{r}}$. One key thing to note is that even though perpetuities last forever their present value can still be finite because future payments are worth less today. 
 
 ### Discount Factors
 
-This allows us to simplify our calulation when writing the Present Value of a cash flow stream using a **discount factor $(D(T))$**. 
+This allows us to simplify our calculation when writing the Present Value of a cash flow stream using a **discount factor $(D(T))$**. 
 
-| Coumpounding method | Discount factor |
+| Compounding method | Discount factor |
 |---|---|
 | Annually | $D(T)=\frac{1}{(1+r)^T}$ |
 | $n$ times per year | $D(T)=\left(1+\frac{r}{n}\right)^{-nT}$ |
@@ -51,7 +51,7 @@ This allows us to simplify our calulation when writing the Present Value of a ca
 | Variable (instantaneous) interest rates | $D(T)=e^{-\bar{r}(T)T}$ |
 | Using the effective rate | $D(T)=\frac{1}{(1+r_{\text{eff}})^T}$ |
 
-If a cash-flow stream consists of payements $a1,a2,...,an$ occuring at different times $t1,t2,...tn$, we can calculate their total present value by $PV=\sum_{i=1}^{n}D(t_i)a_i$.
+If a cash-flow stream consists of payments $a1,a2,...,an$ occuring at different times $t1,t2,...tn$, we can calculate their total present value by $PV=\sum_{i=1}^{n}D(t_i)a_i$.
 
 
 ### Balancing present values 
@@ -73,7 +73,7 @@ Suppose we have an investment of $P$ after T years it becomes $P_{final}$. We ca
 | Rate of Return | $R=\frac{P_{final}-P}{P}$ |
 | Annualised rate of return | $\bar{r}=\frac{R}{T}$ |
 
-The one thing that the Rate of Return doesnt account for is how much time it took for the investment to accrue its value, therefore we can use Annualised rate of return to figure the returns in a year but a more standardised result is the **equivalent effective interest rate**.
+The one thing that the Rate of Return doesn't account for is how much time it took for the investment to accrue its value, therefore we can use Annualised rate of return to figure the returns in a year but a more standardised result is the **equivalent effective interest rate**.
 
 $$
 r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
@@ -89,7 +89,7 @@ $$P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 + $n$ is the total number of payments.
 + $r$ is the internal rate of return (IRR) that satisfies the equation.
 
-This tells us the effective interest rate at which the PV of the future cashflows equals the initial investment. An investment is worthwhile if the IRR exceeds the base market rate (effective interest rate).
+This tells us the effective interest rate at which the PV of the future cash flows equals the initial investment. An investment is worthwhile if the IRR exceeds the base market rate (effective interest rate).
 
 ## My Example 
 
@@ -116,7 +116,7 @@ Substituting our values:
 
 $$PV=\frac{15000}{1.05}+\frac{13000}{(1.05)^2}$$
 
-$$PV\approx 26077.10$$
+$$PV\approx26077.10$$
 
 Therefore, the present value of the future cash flows is £26,077.10.
 
@@ -137,7 +137,7 @@ To calculate the IRR, we need to find the interest rate at which the present val
 
 $$20000=\frac{15000}{1+r}+\frac{13000}{(1+r)^2}$$
 
-Rearraging and simplifying gives:
+Rearranging and simplifying gives:
 
 $$20r^2+25r-8=0$$
 
@@ -190,24 +190,23 @@ Substituting back:
 
 $$(1+r)^2=1.151388$$
 
-
 $$r=\sqrt{1.151388}-1$$
 
 Therefore, the **IRR is approximately 7.30%**.
 
 ### Exercise 4
-A perpetuity pay £2500 every year. The effective annual interest rate is 4%. Calculate its Present Value if:
+A perpetuity pays £2500 every year. The effective annual interest rate is 4%. Calculate its Present Value if:
 
-a) the first payement is in one years time. 
-b) the first payement is today.
-c) the first payement is in 10 years.
+a) the first payment is in one year's time. 
+b) the first payment is today.
+c) the first payment is in 10 years.
 
 #### a)
-The Present Value of A perpetuity is $C/r$ as there is infinite payements.
+The Present value of a perpetuity is $C/r$ as there are infinitely many payments.
 
 $$PV=\frac{C}{r}=\frac{2500}{0.04}=62500$$
 
-Therefore, the present value is **£62,500**.
+Therefore, the PV is **£62,500**.
 
 #### b)
  Since the first payment is today $(t=0)$ so we already have £2500 therefore the present value is: 
@@ -221,12 +220,11 @@ The perpetuity formula assumes the first payment is received one year after the 
 
 $$V_9=\frac{2500}{0.04}=62500$$
 
-To find what this amount is worth today, we discount 
-it back 9 years using the present value formula:
+To find what this amount is worth today, we discount it back 9 years using the present value formula:
 
 $$PV=\frac{62500}{(1.04)^9}\approx43911.67$$
 
-Therefore, the present value is **£43,911.67**.
+Therefore, the PV is **£43,911.67**.
 
 ## Spreadsheet
 
