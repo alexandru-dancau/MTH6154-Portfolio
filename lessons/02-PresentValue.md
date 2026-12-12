@@ -29,7 +29,7 @@ $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
 + r is the annual interest rate assuming its compounded annually.
 
-+ n is the total amounts of payements
++ n is the total number of payements
  
 ### Perpetuities
 A **Perpetuity** pays its owner an amount $a>0$ at the end of every year indefinitely which means that the sequence of payements continues forever.
