@@ -20,8 +20,7 @@ Because interest is also earned (or paid) on previously accumulated interest, ho
 
 $$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 
--Where amount after one year is $P(1+r/n)^n$ 
-The **effective rate** measures the overall effect of interest over one year. This is the number UK lenders publish (APR), to help borrowers understand the true cost of borrowing. 
+Where amount after one year is $P(1+r/n)^n$. The **effective rate** measures the overall effect of interest over one year. This is the number UK lenders publish (APR), to help borrowers understand the true cost of borrowing. 
 
 ### Continous Compounding
 If interest is compounded infinitely then in the limiting case we have $n \to \infty$.
