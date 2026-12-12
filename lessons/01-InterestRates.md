@@ -30,7 +30,7 @@ $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 Effective rate for continuously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. Therefore if interest is continuously compounded over T years, $P(e^r)^T = Pe^{rT}$. The **doubling time** follows $T = ln(2) / r$.
 
 ### Variable interest Rates
-Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is known as the **instantanenous rate** at time t, assuming continuous compounding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
+Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is known as the **instantaneous rate** at time t, assuming continuous compounding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
 
 $$P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)$$
 
@@ -96,7 +96,7 @@ Write down an expression, in terms of $r(t)$, for:
 
 $$\bar{r}(t) = \frac{1}{t}\int_0^t r(s)\,ds$$
 
-The yield curve represents the average instantanenous interest rate between time (0,t).       
+The yield curve represents the average instantaneous interest rate between time (0,t).       
 
 (b) The bank balance at time $t$.
 
