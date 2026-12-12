@@ -94,7 +94,7 @@ Write down an expression, in terms of $r(t)$, for:
 
 (a) The yield curve $\bar{r}(t)$.
 
-$$\bar{r}(t) = \frac{1}{t}\int_0^t r(s)\,ds$$
+$$\bar{r}(t) = \frac{1}{t}\int_0^t r(s) ds$$
 
 The yield curve represents the average instantaneous interest rate between time (0,t).       
 
@@ -102,7 +102,7 @@ The yield curve represents the average instantaneous interest rate between time 
 
 Using the yield curve, the accumulated bank balance at time $t$ is:
 
-$$P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s)\,ds\right)$$
+$$P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s) ds\right)$$
 
 where $P$ is the initial amount deposited.
 
