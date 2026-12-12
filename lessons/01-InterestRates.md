@@ -42,7 +42,7 @@ Over time the purchasing power of money decreases due to inflation eroding the v
 
 $$r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}$$
 
-Depending on the question asked we either use the effective interest rate ($r_{\text{eff}}$) or the nominal interest rate ($r$) to calculate inflation adjusted interest rate. 
+Depending on the question asked, we use the effective annual interest rate ($r_{\text{eff}}$) to calculate the inflation adjusted interest rate. The nominal rate can only be used directly when interest is compounded annualy, since the two rates are then equal.
 
 ## My example
 
@@ -83,11 +83,7 @@ B) $r_a=\frac{0.04854788-0.029}{1+0.029}\approx1.8997\$%
 
 C) $r_a=\frac{0.04812201-0.029}{1+0.029}\approx1.8583\$%
 
-Despite Account A offering the highest nominal interest rate, Account B provides the highest effective interest rate and accumulated balance after three years, earning an additional £180.62 compared to Account A. 
-
-All three accounts have positive inflation-adjusted interest rates, meaning the purchasing power of the student's savings increases over time. 
-
-This example demonstrates why comparing nominal interest rates alone can be misleading and highlights the importance of accounting for both compounding frequency and inflation.
+Despite Account A offering the highest nominal interest rate, Account B provides the highest effective interest rate and accumulated balance after three years, earning an additional £180.62 compared to Account A. All three accounts have positive inflation-adjusted interest rates, meaning the purchasing power of the student's savings increases over time. This example demonstrates why comparing nominal interest rates alone can be misleading and highlights the importance of accounting for both compounding frequency and inflation.
 
 ## Solved exercises
 
