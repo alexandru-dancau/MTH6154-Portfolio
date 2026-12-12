@@ -28,7 +28,7 @@ If interest is compounded infinitely then in the limiting case we have $n \to \i
 
 $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 
-Effective rate for continously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. Therefore if interest is continously compounded over T years, $P(e^r)^T = Pe^{rT}$. The **doubling time** follows $T = In(2) / r$.
+Effective rate for continously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. Therefore if interest is continously compounded over T years, $P(e^r)^T = Pe^{rT}$. The **doubling time** follows $T = ln(2) / r$.
 
 ### Variable interest Rates
 Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is know as the **instantenous rate** at time t, assuming continous compunding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
