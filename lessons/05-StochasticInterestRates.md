@@ -97,7 +97,7 @@ $$1+R_i\sim\text{LogNormal}(0.04,0.06^2)$$
 
 **2)** Calculate the probability that the company will accumulate enough money to cover the cost of the visual effects.
 
-**3)** Calculate the median accumulated value and use it to explain your answer to part (b).
+**3)** Calculate the median accumulated value and use it to explain your answer to question 2.
 
 **4)** Determine the minimum initial investment required for the company to have a 90% probability of covering the cost of the visual effects after four years. Interpret your result in the context of financial planning.
 
