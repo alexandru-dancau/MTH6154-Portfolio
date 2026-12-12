@@ -63,13 +63,13 @@ A continuous random variable $Y$ is said to be log-normally distributed, written
 
 $$\ln Y\sim\mathcal{N}(\mu,\sigma^2)$$
 
->+ An important property is that Y is always positive, since the exponential function is strictly positive, in addition this makes the distribution useful in modelling stock prices.
+>+ An important property is that Y is always positive, since the exponential function is strictly positive. In addition this makes the distribution useful in modelling stock prices.
 
-In the previous sections, we calculated the expectation and variance of the accumulated value without necessarily knowing its entire distribution. The advantage of log-normal is that we can determine the distribution of the growth factor itself. Firstly, we assume that the annual growth factors $1+R_i$ are i.i.d. log-normal random variables.
+In the previous sections, we calculated the expectation and variance of the accumulated value without necessarily knowing its entire distribution. The advantage of the log-normal distribution is that we can determine the distribution of the growth factor itself. Firstly, we assume that the annual growth factors $1+R_i$ are i.i.d. log-normal random variables.
 
 $$1+R_i\sim\text{LogNormal}(\mu,\sigma^2)$$
 
-> Note that here $\mu$ and $\sigma^2$ are the mean and variance of $\ln(1+R_i)$, rather than of $R_i$ itself as in the previous sections.
+> Note that here $\mu$ and $\sigma^2$ are the mean and variance of $\ln(1+R_i)$, rather than those of $R_i$ itself as in the previous sections.
 
 Since the product of independent log-normal random variables is also log-normally distributed, the growth factor after $n$ years has the distribution:
 
@@ -82,7 +82,6 @@ $$P(S_n\leq x)=\Phi\left(\frac{\ln x-n\mu}{\sqrt{n}\sigma}\right)$$
 where $\Phi$ is the cumulative distribution function of the standard normal distribution, with $x>0$ and $\sigma>0$.
 
 This allows us to calculate the probability of an investment reaching a particular target value.
-
 
 
 ## My Example 
