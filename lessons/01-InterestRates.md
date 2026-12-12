@@ -6,39 +6,39 @@
 ## Summary
 ### Principal, interest rates and compounding
 
-Lets say we borrow an amount $$P$$ $$(Principal)$$, at a **nominal annual innterest rate** $r$. If interest is added once a year, we would have to repay our lender $P(1+r)$ after one year, where $rP$ is the interest charged. The same principle applies when making a deposit, except that we can earn interest rather than pay it.  
+Let's say we borrow an amount $$P$$ $$(Principal)$$, at a **nominal annual interest rate** $r$. If interest is added once a year, we would have to repay our lender $P(1+r)$ after one year, where $rP$ is the interest charged. The same principle applies when making a deposit, except that we can earn interest rather than pay it.  
 
 ### Compounding 
 Sometimes interest can be added more than once in a year, this can be **compounded** $n$ times a year, then every $1/n$ of a year I am charged $r/n$ on everything owed so far, including interest already added. 
 
 $$P\left(1+\frac{r}{n}\right)^{n}$$
 
-Some other common cases include: $n=1$ yearly, $n=2$ semi-annual, $n=4$ quartely, $n=12$ monthly, $n=365$ daily. Also after $T$ years $P\left(1+\frac{r}{n}\right)^{nT}$.
+Some other common cases include: $n=1$ yearly, $n=2$ semi-annually, $n=4$ quarterly, $n=12$ monthly, $n=365$ daily. Also after $T$ years $P\left(1+\frac{r}{n}\right)^{nT}$.
 
 ### Nominal vs Effective interest rates
 Because interest is also earned (or paid) on previously accumulated interest, how often interest is added affects how much money actually grows. Therefore, the **nominal interest rate** (the quoted annual rate) alone can be misleading. To compare interest fairly, we convert them into **effective interest rates**, which measures the actual percentage growth over one year, taking compounding into account.
 
 $$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 
-Where amount after one year is $P(1+r/n)^n$. The **effective rate** measures the overall effect of interest over one year. This is the number UK lenders publish (APR), to help borrowers understand the true cost of borrowing. 
+Where the amount after one year is $P(1+r/n)^n$. The **effective rate** measures the overall effect of interest over one year. This is the number UK lenders publish (APR), to help borrowers understand the true cost of borrowing. 
 
-### Continous Compounding
+### Continuous Compounding
 If interest is compounded infinitely then in the limiting case we have $n \to \infty$.
 
 $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 
-Effective rate for continously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. Therefore if interest is continously compounded over T years, $P(e^r)^T = Pe^{rT}$. The **doubling time** follows $T = ln(2) / r$.
+Effective rate for continously-compounded interest: $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. Therefore if interest is continuously compounded over T years, $P(e^r)^T = Pe^{rT}$. The **doubling time** follows $T = ln(2) / r$.
 
 ### Variable interest Rates
-Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is know as the **instantenous rate** at time t, assuming continous compunding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
+Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is known as the **instantanenous rate** at time t, assuming continuous compounding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
 
 $$P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)$$
 
-where $P(0)$ is the inital amount deposited. 
-The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The efffective rate now depends on time T, how long you deposited/loaned, and this is equal to $r_{\text{eff}}(T)=e^{\bar{r}(T)}-1$.
+where $P(0)$ is the initial amount deposited. 
+The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The effective rate now depends on time T, how long you deposited/loaned, and this is equal to $r_{\text{eff}}(T)=e^{\bar{r}(T)}-1$.
 
 ### Inflation 
-Over time the purchasing power of money decreases due to inflation eroding the value of money, hence pices increasing. So we factor this in through **inflation adjusted interest rate**
+Over time the purchasing power of money decreases due to inflation eroding the value of money, hence prices increasing. So we factor this in through **inflation adjusted interest rate**
 
 $$r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}$$
 
@@ -46,14 +46,14 @@ We use the effective annual interest rate ($r_{\text{eff}}$) to calculate the in
 
 ## My example
 
-A student has £100,000 to deposit for three years and is considering three saving accounts to choose from. 
+A student has £100,000 to deposit for three years and is considering three savings accounts to choose from. 
 | Account | Nominal annual rate | Compounding |
 |---|---|---|
 | A | 4.80% | Annually |
 | B | 4.75% | Monthly |
 | C | 4.70% | Continuously |
 
-Assuming inflation of 2.9%, caculate: 
+Assuming inflation of 2.9%, calculate: 
 1. The **effective annual interest rate** for each account.
 2. Total balance at the end of the 3 years. 
 3. The **inflation adjusted interest rate** for each account.
@@ -96,7 +96,7 @@ Write down an expression, in terms of $r(t)$, for:
 
 $$\bar{r}(t) = \frac{1}{t}\int_0^t r(s)\,ds$$
 
-The yield curve represents the average instatenous interest rate between time (0,t).       
+The yield curve represents the average instantanenous interest rate between time (0,t).       
 
 (b) The bank balance at time $t$.
 
@@ -121,7 +121,7 @@ $$r_{\text{eff}}=\left(1+\frac{0.235}{12}\right)^{12}-1= 26.2\\%$$
 
 $$r_{\text{eff}}=(1+0.242)-1=24.2\\%$$
 
->Therefore Company C offers the best credit card since it has the lowest effective interest rate.
+>Therefore, Company C offers the best credit card since it has the lowest effective interest rate.
 
 ## Spreadsheet
 
