@@ -1,7 +1,7 @@
 # 3. Immunisation
 
 [&larr; Previous: Present Value](02-PresentValue.md) &middot; [Back to contents](../README.md) &middot; [Next: Bonds &rarr;](04-Bonds.md)
->**In one sentence**: If an individual or organisation expects payments coming in (assets) and payments going out (liabilities) in the future, a change in interest rate changes what both are worth today (PV); Week 3 shows how to arrange your cashflows of assets and liabilities so that when the rates move, both sides change together and small rate changes don't leave you worse off - a strategy called **Redington Immunisation**. 
+>**In one sentence**: If an individual or organisation expects payments coming in (assets) and payments going out (liabilities) in the future, a change in interest rates changes what both are worth today (PV); Week 3 shows how to arrange your cashflows of assets and liabilities so that when the rates move, both sides change together and small rate changes don't leave you worse off - a strategy called **Redington Immunisation**. 
 
 ## Summary 
 
@@ -14,13 +14,13 @@ $$V(r)=\sum_{i=1}^{m}C_iD(t_i;r)$$
 + $V(r)$ is the present value of the cash flow stream
 + $C_i$ is the amount of the cash flow at time i.
 + $D(t_i;r)$ is the discount factor for time t_i at interest rate r
-+ m is the total number of cashflows
++ m is the total number of cash flows
 
-This means that when interest rates rise, the present values of both assets and liabilities fall, assuming fixed positive payment amounts. However this introduces the fact that they can fall by different amounts. If the value of assets falls more than the liabilities, the individual’s net financial position worsens. Reducing this risk is called **hedging**. To measure how sensitive present values are to changes in interest rates we introduce **duration** and **convexity**. 
+This means that when interest rates rise, the present values of both assets and liabilities fall, assuming fixed positive payment amounts. However, they can fall by different amounts. If the value of assets falls more than the liabilities, the individual’s net financial position worsens. Reducing this risk is called **hedging**. To measure how sensitive present values are to changes in interest rates we introduce **duration** and **convexity**. 
 
 ### Effective duration and duration 
 
-**Effective Duration** measures how sensitive the present value of a cash flow stream is to changes in interest rates. The slope $V'(r)$ tells us how fast $V$ changes. Dividing by $V(r)$ we standardise $V'(r)$ to remove the monetary units so we measure the relative change in present value. 
+**Effective Duration** measures how sensitive the present value of a cash flow stream is to changes in interest rates. The slope $V'(r)$ tells us how fast $V$ changes. Dividing by $V(r)$ we standardise $V'(r)$ to remove the monetary units so that we measure the relative change in present value. 
 
 $$\nu=-\frac{V'(r)}{V(r)}$$
 
@@ -40,7 +40,7 @@ $$\nu=\frac{\tau}{1+r}$$
 
 $$\nu=\frac{\tau}{1+r/n}$$ 
 
-Therefore a longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. 
+Therefore, a longer duration means greater sensitivity to changes in interest rates as payments further into the future are affected by discounting over a longer period. 
 
 ### Convexity: the second order correction 
 
@@ -48,7 +48,7 @@ The main takeaway is that convexity improves our approximation of how present va
 
 $$c=\frac{V''(r)}{V(r)}$$
 
-$V''(r)$ is the second derivative of the present value with respect to the interest rate, measuring how the slope changes. Dividing by V(r) removes the monetary units, allowing us to measure convexity relative to PV. Therefore by including convexity, we obtain a more accurate approximation of present value following a small change in interest rates:
+$V''(r)$ is the second derivative of the present value with respect to the interest rate, measuring how the slope changes. Dividing by V(r), removes the monetary units, allowing us to measure convexity relative to PV. Therefore, by including convexity, we obtain a more accurate approximation of present value following a small change in interest rates:
 
 $$V(r+\epsilon)\approx V(r)\left(1-\nu\epsilon+\frac{1}{2}c\epsilon^2\right)$$
 
@@ -117,7 +117,7 @@ $$V_L(0.04)=10000000e^{-0.04(6)}$$
 
 $$V_L(0.04)=7866278.61$$
 
-Present value of the liability is **£7,866,278.61**.
+The Present value of the liability is **£7,866,278.61**.
 
 Since the liability consists of a single payment in six years' time, its duration is simply:
 
@@ -379,7 +379,7 @@ $$V_A(r_0)=V_L(r_0)$$
 
 #### (b) Approximately estimate the durations of the assets and liabilities and determine whether first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
-Duration is the weighted average of payement times and indicates how sensitive PV is to changes in interest rates. The Duration of assets lies between years 1 and 2, while the liabilities between 3 and 4. Since their durations are unequal, first order immunisation is not achieved. Therefore the longer duration of the liabilities (3-4 years) means their PV falls more than that of the assets when interest rates rises, creating a positive net profit for the company. A decrease would have the opposite effect.  
+Duration is the weighted average of payment times and indicates how sensitive PV is to changes in interest rates. The Duration of assets lies between years 1 and 2, while the liabilities between 3 and 4. Since their durations are unequal, first order immunisation is not achieved. Therefore the longer duration of the liabilities (3-4 years) means their PV falls more than that of the assets when interest rates rises, creating a positive net profit for the company. A decrease would have the opposite effect.  
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
 
