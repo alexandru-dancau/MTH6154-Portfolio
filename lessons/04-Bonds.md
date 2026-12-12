@@ -70,7 +70,7 @@ In reality, a 4 year deposit and a 15 year deposit may earn different rates; thi
 
 #### Spot Rates
 
-The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specificed future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities $T$ (usually upward sloping). 
+The Spot rate is the (annualised) effective interest rate for an investment that start today and ends at a specified future date. The function $s_T$ is the spot curve and forms the relationship between spot rates and their corresponding maturities $T$ (usually upward sloping). 
 
 $$s_T=(1+r_T T)^{\frac{1}{T}}-1$$
 
@@ -146,7 +146,7 @@ An investor could exploit this mispricing by:
 The future payments received from the bond exactly cover the loan repayments.
 
 | Year | Bond Cash Flow (£) | Loan Cash Flow (£) | Net Cash Flow (£) |
-| :---: | ---: | ---: | ---: |
+| --- | --- | --- | --- |
 | 0 | -9,900 | +10,185.98 | +285.98 |
 | 1 | +500 | -500 | 0 |
 | 2 | +10,700 | -10,700 | 0 |
@@ -178,7 +178,7 @@ r>5\%>4\%
 ```
 <br>
 
-The bond yield is greater than both spot rates, indicating that the bond is undervalued relative to the market rates. This supports the arbitrage opportunity identified in Solution 2.
+The bond yield is greater than both spot rates, indicating that the bond is undervalued relative to the market rates. This supports the arbitrage opportunity identified in Question 2.
 
 #### Question 4)
 
