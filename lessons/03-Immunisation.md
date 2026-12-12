@@ -334,7 +334,7 @@ $$\tau_L=3.49 $$
 
 Therefore, the duration is approximately **3.49 years**.
 
-**Effective Duration** (Countinously compounded so equal to duration)
+**Effective Duration** (Continuously compounded so equal to duration)
 
 $$\nu_L=\tau_L=3.49 (2dp)$$
 
@@ -379,7 +379,7 @@ $$V_A(r_0)=V_L(r_0)$$
 
 #### (b) Approximately estimate the durations of the assets and liabilities and determine whether first-order immunised? What would happen to this company if rates unpredictably varied a bit.
 
-Duration is the weighted average of payment times and indicates how sensitive PV is to changes in interest rates. The Duration of assets lies between years 1 and 2, while the liabilities between 3 and 4. Since their durations are unequal, first order immunisation is not achieved. Therefore the longer duration of the liabilities (3-4 years) means their PV falls more than that of the assets when interest rates rises, creating a positive net profit for the company. A decrease would have the opposite effect.  
+Duration is the weighted average of payment times and indicates how sensitive PV is to changes in interest rates. The Duration of assets lies between years 1 and 2, while the liabilities between 3 and 4. Since their durations are unequal, first order immunisation is not achieved. Therefore the longer duration of the liabilities (3-4 years) means their PV falls more than that of the assets when interest rates rise, creating a positive net profit for the company. A decrease would have the opposite effect.  
 
 #### (c) Determine the profit or loss if the interest rate increases to 8%.
 
