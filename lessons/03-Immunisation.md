@@ -332,7 +332,7 @@ $$\tau_L=\frac{3(1500)e^{-0.12}+4(1500)e^{-0.16}}{1500e^{-0.12}+1500e^{-0.16}}$$
 
 $$\tau_L=3.49 $$
 
-Therefore, the duration is approximately **3.49 years**.
+Therefore, the duration is **3.49 years**.
 
 **Effective Duration** (Continuously compounded so equal to duration)
 
