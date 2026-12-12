@@ -32,7 +32,7 @@ Effective rate for continuously-compounded interest: $r_{\text{eff}} = \frac{Pe^
 ### Variable interest Rates
 Interest rates may change over time, so instead of treating the interest rates as a constant, we express them as a function of time, $r(t)$. This is known as the **instantaneous rate** at time t, assuming continuous compounding. Over a small time interval $h$, the interest earned is approximately $P(t)r(t)h$, where $P(t)$ is the bank balance at time $t$. Therefore, the bank balance at time $t+h$ is approximately $P(t) + P(t)r(t)h$. This gives us a differential equation $P'(t) = P(t)r(t)$ as h approaches zero and hence,
 
-$$P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)$$
+$$P(t)=P(0)\exp\left(\int_0^t r(u) du\right)$$
 
 where $P(0)$ is the initial amount deposited. 
 The function $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$ is the **yield curve**, $\bar{r}(t)$ is defined as the average rate up to time t. The effective rate now depends on time T, how long you deposited/loaned, and this is equal to $r_{\text{eff}}(T)=e^{\bar{r}(T)}-1$.
