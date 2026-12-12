@@ -19,7 +19,7 @@ $$PV(V)= \frac{V}{(1+r)^t}$$
 
 $$PV(V)= \frac{V}{\left(1+\frac{r}{n}\right)^{nt}}$$
 
-This represents the present value of a single future payement received in t years, where interest is compounded n times per year, denoted by $n/t$. 
+>This represents the present value of a single future payement received in t years, where interest is compounded n times per year. 
 
 **PV of a cash-flow stream**: Same idea applies but now we have a **stream of cashflows** (many future payements) we receive not just one single future payement. 
 
