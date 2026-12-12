@@ -78,9 +78,9 @@ To achieve Redington Immunisation three conditions must hold:
 
 | Condition | Formula | Definition |
 |---|---|---|
-| Zero-order immunisation | $V_A(r_0)=V_L(r_0)$ | The present value of assets and liabilities are equal. |
-| First-order immunisation | $\nu_A=\nu_L$ | The effective durations (or equv, the durations) of assets and liabilities must be equal. |
-| Convexity condition | $c_A\geq c_L$ | The convexity of assets must be greater than or equal to that of liabilities. |
+| Zero-order immunisation | $V_A(r_0)=V_L(r_0)$ | The present value of assets and liabilities are equal.|
+| First-order immunisation | $\nu_A=\nu_L$ | The effective durations (or equivalently, the durations) of assets and liabilities must be equal.|
+| Convexity condition | $c_A\geq c_L$ | The convexity of assets must be greater than or equal to that of liabilities.|
 
 Once all three conditions are met the net present value following a small change in interest rate can be approximated by: $V(r_0+\epsilon)\approx\frac{1}{2}V_A(r_0)(c_A-c_L)\epsilon^2$.
 
