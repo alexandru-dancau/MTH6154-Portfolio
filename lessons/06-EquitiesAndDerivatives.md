@@ -1,7 +1,7 @@
 # 6. Equities and Derivatives
 
 [&larr; Previous: Stochastic Interest Rates](05-StochasticInterestRates.md) &middot; [Back to contents](../README.md) 
->**In one sentence**: In previous chapters, we considered fixed-income securities; Week 6 introduces equities and derivatives, whose values depend on market fluctuations, and explores how derivatives can be used to manage finnancial risk and how fair prices are determined.
+>**In one sentence**: In previous chapters, we considered fixed-income securities; Week 6 introduces equities and derivatives, whose values depend on market fluctuations, and explores how derivatives can be used to manage financial risk and how fair prices are determined.
 
 ## Summary 
 
@@ -18,7 +18,7 @@ These assumptions are part of the **frictionless market hypothesis**.
 
 ### Derivatives 
 
-As stated earlier, a derivative is a financial instrument whose value is derived from one or more underlying assets; the two types of derivatives we will discuss are forwards and options.
+A derivative is a financial instrument whose value is derived from one or more underlying assets; the two types of derivatives we will discuss are forwards and options.
 
 Derivatives can be used for two main purposes:
 
@@ -48,18 +48,18 @@ $$F=\frac{S(0)}{D(T)}$$
 + $S(0)$ = Current price of the underlying asset (spot price).
 + $D(T)$ = Discount factor to time $T$.
 
-This asssumes the underlying asset is not paying any dividends. 
+This assumes the underlying asset is not paying any dividends. 
 
 ### Options
 
 An option is a derivative contract that gives the buyer the right, but not the obligation, to buy (call) or sell (put) an underlying asset at a specified strike price $K$, at or before the expiry date $T$ depending on the type of option. Unlike a forward contract, an option gives its holder the flexibility to decide whether to exercise the contract. In return for this flexibility, the buyer pays a premium.
 
-| Option type | Description |
+| Option type | Description|
 |---|---|
-| Call option | Right to buy the underlying asset at the strike price. |
-| Put option | Right to sell the underlying asset at the strike price. |
-| European option | Can only be exercised at expiry |
-| American option | Can be exercised at any time up to and including expiry. |
+| Call option | Right to buy the underlying asset at the strike price.|
+| Put option | Right to sell the underlying asset at the strike price.|
+| European option | Can only be exercised at expiry.|
+| American option | Can be exercised at any time up to and including expiry.|
 
 #### Payoffs of European Options
 
