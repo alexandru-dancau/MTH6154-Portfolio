@@ -298,7 +298,7 @@ $$\tau=\frac{2(1000)e^{-0.08}+3(500)e^{-0.12}}{1000e^{-0.08}+500e^{-0.12}}$$
 
 $$\tau=2.32(2dp)$$
 
-Therefore, the duration is approximately **2.32 years**.
+Therefore, the duration is **2.32 years**.
 
 **Effective Duration**
 
