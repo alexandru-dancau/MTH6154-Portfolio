@@ -42,7 +42,7 @@ Over time the purchasing power of money decreases due to inflation eroding the v
 
 $$r_a=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}$$
 
-Depending on the question asked, we use the effective annual interest rate ($r_{\text{eff}}$) to calculate the inflation adjusted interest rate. The nominal rate can only be used directly when interest is compounded annualy, since the two rates are then equal.
+We use the effective annual interest rate ($r_{\text{eff}}$) to calculate the inflation-adjusted interest rate. The nominal rate can only be used directly when interest is compounded annually, since the two rates are then equal.
 
 ## My example
 
@@ -111,7 +111,7 @@ Credit card company A charges a $23.4%$ nominal rate compounded daily, credit ca
 
 **Company A — Daily compounding**
 
-$$r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\\%$$
+$$r_{\text{eff}}=\left(1+\frac{0.234}{365}\right)^{365}-1= 26.4\\$$
 
 **Company B — Monthly compounding**
 
