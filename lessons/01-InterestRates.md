@@ -107,7 +107,7 @@ $$P(t)=Pe^{\bar{r}(t)t}=P\exp\left(\int_0^t r(s)\,ds\right)$$
 where $P$ is the initial amount deposited.
 
 ### Exercise 6 
-Credit card company A charges a $23.4%$ nominal rate compounded daily, credit card company B charges a $23.5%$ nominal rate compounded monthly, and credit card company C charges a $24.2%$ nominal rate compounded annually. Which company offers the best deal?
+Credit card company A charges a $23.4\\%$ nominal rate compounded daily, credit card company B charges a $23.5\\%$ nominal rate compounded monthly, and credit card company C charges a $24.2\\%$ nominal rate compounded annually. Which company offers the best deal?
 
 **Company A — Daily compounding**
 
